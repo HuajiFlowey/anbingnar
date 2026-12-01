@@ -1,0 +1,6 @@
+setup_vision_haless = yes
+government = republic
+government_rank = 3
+primary_culture = republic_yanshen
+religion = zhengdao_path
+technology_group = tech_halessi

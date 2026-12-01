@@ -1,3 +1,4 @@
+# 本文件的设计说明/改动记录已迁出：skill eu4-mod-dev/references/comment-archive.md §6
 anbi_faceless_queen_modifier = {
     cavalry_power = 0.1
 	siege_ability = 0.1
@@ -476,9 +477,6 @@ Y91_runsukhi_aid = {
 Y91_general_propaganda = {
 	manpower_recovery_speed = 0.10
 }
-Y91_gowon_rebellion = {
-	global_supply_limit_modifier = -0.10
-}
 Y91_admin_betrayal = {
 	administrative_efficiency = -0.1
 	country_admin_power = -1
@@ -516,11 +514,6 @@ Y91_plagued_by_face_eaters = {
 	supply_limit_modifier = -0.25
 	local_development_cost = 0.5
 	min_local_autonomy = 30
-}
-
-Y91_defeated_by_facestealers = {
-	land_morale = -0.10
-	prestige = -0.5
 }
 
 Y91_birb_logistics = {
@@ -680,13 +673,6 @@ Y98_siocain_sil_daxugo_mod = {
 Y98_daxug_administrators = {
 	local_governing_cost = -1.5
 	min_local_autonomy = -5
-}
-
-Y91_rung_igedch_fanwang = {
-	min_local_autonomy = 5
-	local_state_maintenance_modifier = -0.25
-	local_unrest = -2
-	local_missionary_strength = 0.01
 }
 
 Y91_tuiista_jaal_fanwang = {
@@ -879,27 +865,6 @@ Y91_birb_sabotage = {
 	local_defensiveness = -0.25
 }
 
-Y91_jiangyang_pacified = {
-	development_cost = -0.05
-}
-
-Y91_beikling_pacified = {
-	production_efficiency = 0.1
-}
-
-Y91_jiangszun_pacified = {
-	trade_efficiency = 0.1
-}
-
-Y91_gangim_pacified = {
-	heavy_ship_power = 0.1
-	blockade_impact_on_siege_in_fleet_modifier = 1
-}
-
-Y91_naamjyut_pacified = {
-	build_cost = -0.10
-}
-
 #新buff
 anbi_shuvuush_terror_stampede = {
 	raze_power_gain = 0.5
@@ -930,6 +895,7 @@ anbi_Y91_empire_buff1 = {
 	cavalry_shock = 0.25
 	land_forcelimit = 20
 	manpower_in_true_faith_provinces = 0.25
+	global_unrest = -5
 }
 
 anbi_Y91_empire_buff2 = {
@@ -939,13 +905,14 @@ anbi_Y91_empire_buff2 = {
 	colonist_placement_chance = 0.2
 	global_colonial_growth = 50
 	range = -0.75
+	global_unrest = -5
 }
 
 anbi_Y91_empire_buff3 = {
 	global_tax_income = 120
 	technology_cost = -0.1
 	idea_cost = -0.1
-	global_unrest = -2
+	global_unrest = -5
 	global_tax_modifier = -0.25
 	num_accepted_cultures = 5
 }
@@ -1060,30 +1027,39 @@ anbi_Y91_coastal_yan_pacified = {
 	global_unrest = -0.1
 	trade_efficiency = 0.1
 }
-#---- marriage_1 专属独立冷却（2026-08-31 新增）：仅婚配行动一（marriage_1）使用；该冷却同时充当后宫行动周期的总闸（有冷却 = 本轮开启，冷却到期 = 本轮关闭、等待下一次选妃）----
+#---- marriage_1 专属独立冷却：仅婚配行动一（marriage_1）使用；该冷却同时充当后宫行动周期的总闸（有冷却 = 本轮开启，冷却到期 = 本轮关闭、等待下一次选妃）----
+#维稳政策（效果待填）
+anbi_daxugo_harem_stability_autonomy_grant = {
+}
+anbi_daxugo_harem_stability_riot_suppression = {
+}
+anbi_daxugo_harem_stability_northern_exile = {
+}
+anbi_daxugo_harem_stability_eunuch_oversight = {
+}
+anbi_daxugo_harem_stability_trade_charter = {
+}
+anbi_daxugo_harem_stability_guard_promotion = {
+}
+anbi_daxugo_harem_stability_corruption_probe = {
+}
+anbi_daxugo_harem_stability_terror_bird_purge = {
+}
 anbi_daxugo_harem_yanshen_marriage_1_cooldown = {
-	#冷却标记：神召宫 婚姻行动一冷却中（可在行动脚本中检查，或在此添加冷却期间修正）
 }
 anbi_daxugo_harem_kai_marriage_1_cooldown = {
-	#冷却标记：华盖宫 婚姻行动一冷却中（可在行动脚本中检查，或在此添加冷却期间修正）
 }
 anbi_daxugo_harem_tanxiang_marriage_1_cooldown = {
-	#冷却标记：檀香宫 婚姻行动一冷却中（可在行动脚本中检查，或在此添加冷却期间修正）
 }
 anbi_daxugo_harem_jinan_marriage_1_cooldown = {
-	#冷却标记：极南宫 婚姻行动一冷却中（可在行动脚本中检查，或在此添加冷却期间修正）
 }
 anbi_daxugo_harem_rahen_marriage_1_cooldown = {
-	#冷却标记：罗祆宫 婚姻行动一冷却中（可在行动脚本中检查，或在此添加冷却期间修正）
 }
 anbi_daxugo_harem_harimari_marriage_1_cooldown = {
-	#冷却标记：虎人宫 婚姻行动一冷却中（可在行动脚本中检查，或在此添加冷却期间修正）
 }
 anbi_daxugo_harem_khet_marriage_1_cooldown = {
-	#冷却标记：赫特宫 婚姻行动一冷却中（可在行动脚本中检查，或在此添加冷却期间修正）
 }
 anbi_daxugo_harem_burwar_marriage_1_cooldown = {
-	#冷却标记：布勒宫 婚姻行动一冷却中（可在行动脚本中检查，或在此添加冷却期间修正）
 }
 
 #tooltip
@@ -1127,3 +1103,316 @@ anbi_daxugo_harem_menu_yanshen_fort = {
 	local_defensiveness = 0.5
 	province_trade_power_value = 5
 }
+#填表落地 2026-12-01：婚姻行动宫廷修正（kai/tanxiang/jinan 限时、khet 十年法令六件套互斥、burwar 十年）
+anbi_daxugo_harem_menu_kai_m3 = {
+	spy_network_construction = 0.10
+}
+anbi_daxugo_harem_menu_kai_m4 = {
+	technology_cost = -0.05
+}
+anbi_daxugo_harem_menu_kai_m5 = {
+	vassal_income = 0.10
+	liberty_desire = -10
+}
+anbi_daxugo_harem_menu_kai_m6 = {
+	build_cost = -0.05
+}
+anbi_daxugo_harem_menu_kai_m7 = {
+	defensiveness = 0.10
+	siege_ability = 0.05
+}
+anbi_daxugo_harem_menu_kai_m8 = {
+	mages_estate_experience_mod = 0.1
+	mages_ruler_experience_mod = 0.1
+}
+anbi_daxugo_harem_menu_tanxiang_m3 = {
+	global_trade_power = 0.10
+}
+anbi_daxugo_harem_menu_tanxiang_m4 = {
+	own_territory_dice_roll_bonus = 1
+}
+anbi_daxugo_harem_menu_tanxiang_m5 = {
+	development_cost = -0.05
+	land_attrition = -0.25
+}
+anbi_daxugo_harem_menu_tanxiang_m6 = {
+	monthly_anbi_daxugo_pleasure = 0.75
+}
+anbi_daxugo_harem_menu_tanxiang_m7 = {
+	mercenary_cost = -0.05
+	mercenary_discipline = 0.05
+	merc_maintenance_modifier = -0.10
+}
+anbi_daxugo_harem_menu_tanxiang_m8 = {
+	trade_steering = 0.25
+}
+anbi_daxugo_harem_menu_jinan_m3 = {
+	colonist_placement_chance = 0.25
+	free_land_leader_pool = 1
+}
+anbi_daxugo_harem_menu_jinan_m4 = {
+	development_cost = -0.05
+	land_attrition = -0.25
+}
+anbi_daxugo_harem_menu_jinan_m5 = {
+	mages_monthly_experience = 0.5
+}
+anbi_daxugo_harem_menu_jinan_m6 = {
+	range = 1
+	colonial_range = 1
+	global_settler_increase = 20
+}
+anbi_daxugo_harem_menu_jinan_m8 = {
+	colonists = 1
+	global_tax_income = -120
+}
+anbi_daxugo_harem_menu_khet_m3 = {
+	goods_produced_modifier = 0.10
+	global_tax_modifier = 0.10
+}
+anbi_daxugo_harem_menu_khet_m4 = {
+	development_cost = -0.10
+	build_time = -0.20
+	global_prosperity_growth = 0.75
+}
+anbi_daxugo_harem_menu_khet_m5 = {
+	global_unrest = -2
+	yearly_absolutism = 2
+	monthly_autonomy_change = -0.1
+}
+anbi_daxugo_harem_menu_khet_m6 = {
+	attrition_for_enemies = 2
+	garrison_size = 0.25
+}
+anbi_daxugo_harem_menu_khet_m7 = {
+	monthly_anbi_daxugo_pleasure = 1
+}
+anbi_daxugo_harem_menu_khet_m8 = {
+	war_exhaustion = -0.1
+	years_of_separatism = -10
+}
+anbi_daxugo_harem_menu_burwar_m3 = {
+	discipline = 0.10
+}
+anbi_daxugo_harem_menu_burwar_m4 = {
+	missionaries = 1
+}
+anbi_daxugo_harem_menu_burwar_m5 = {
+	movement_speed = 0.20
+	land_leader_maneuver = 2
+}
+anbi_daxugo_harem_menu_burwar_m6 = {
+	governing_capacity_modifier = 0.25
+}
+anbi_daxugo_harem_menu_burwar_m7 = {
+	extra_manpower_at_religious_war = yes
+}
+anbi_daxugo_harem_menu_burwar_m8 = {
+	administrative_efficiency = 0.05
+}
+anbi_daxugo_harem_menu_rahen_m4 = {
+	culture_conversion_cost = -0.10
+	culture_conversion_time = -0.10
+}
+anbi_daxugo_harem_menu_rahen_m5 = {
+	cavalry_cost = -0.10
+	cavalry_power = 0.10
+}
+anbi_daxugo_harem_menu_rahen_m6 = {
+	merchants = 1
+}
+anbi_daxugo_harem_menu_rahen_m7 = {
+	trade_company_investment_cost = -0.10
+}
+anbi_daxugo_harem_menu_rahen_m8 = {
+	global_missionary_strength = 0.03
+}
+
+
+#后宫工程建设修正（2026-11-21）
+anbi_daxugo_harem_building_yanshen_2_prov = {
+	local_production_efficiency = 0.2
+	province_trade_power_value = 5
+}
+anbi_daxugo_harem_building_yanshen_3_prov = {
+	local_build_cost = -0.1
+}
+anbi_daxugo_harem_building_yanshen_5_prov = {
+	local_production_efficiency = 0.25
+}
+anbi_daxugo_harem_building_kai_1_prov = {
+	local_manpower_modifier = 0.15
+	local_unrest = -1
+}
+anbi_daxugo_harem_building_kai_2_prov = {
+	local_defensiveness = 0.25
+	local_manpower_modifier = 0.2
+}
+anbi_daxugo_harem_building_kai_3_prov = {
+	local_production_efficiency = 0.25
+}
+anbi_daxugo_harem_building_kai_4_prov = {
+	local_build_cost = -0.1
+}
+anbi_daxugo_harem_building_tanxiang_1_prov = {
+	local_build_cost = -0.15
+	local_production_efficiency = 0.15
+}
+anbi_daxugo_harem_building_tanxiang_3_prov = {
+	local_production_efficiency = 0.2
+}
+anbi_daxugo_harem_building_tanxiang_4_prov = {
+	local_production_efficiency = 0.25
+}
+anbi_daxugo_harem_building_tanxiang_5_prov = {
+	local_production_efficiency = 0.2
+}
+anbi_daxugo_harem_building_jinan_1_prov = {
+	local_defensiveness = 0.15
+	province_trade_power_value = 5
+}
+anbi_daxugo_harem_building_jinan_2_prov = {
+	local_production_efficiency = 0.2
+	local_manpower_modifier = 0.2
+}
+anbi_daxugo_harem_building_rahen_1_prov = {
+	local_unrest = -3
+}
+anbi_daxugo_harem_building_rahen_2_prov = {
+	local_production_efficiency = 0.25
+}
+anbi_daxugo_harem_building_rahen_3_prov = {
+	local_unrest = -3
+}
+anbi_daxugo_harem_building_harimari_1_prov = {
+	local_unrest = -2
+}
+anbi_daxugo_harem_building_khet_1_prov = {
+	local_build_cost = -0.15
+}
+anbi_daxugo_harem_building_khet_2_prov = {
+	local_production_efficiency = 0.2
+}
+anbi_daxugo_harem_building_burwar_1_prov = {
+	local_build_cost = -0.1
+}
+anbi_daxugo_harem_building_burwar_2_prov = {
+	local_production_efficiency = 0.15
+}
+anbi_daxugo_harem_building_burwar_3_prov = {
+	local_production_efficiency = 0.25
+}
+anbi_daxugo_harem_building_yanshen_2_ctry = {
+	trade_efficiency = 0.1
+}
+anbi_daxugo_harem_building_yanshen_3_ctry = {
+	prestige = 1
+	legitimacy = 0.5
+}
+anbi_daxugo_harem_building_yanshen_4_ctry = {
+	prestige = 0.5
+}
+anbi_daxugo_harem_building_yanshen_6_ctry = {
+	production_efficiency = 0.15
+}
+anbi_daxugo_harem_building_yanshen_7_ctry = {
+	army_tradition = 0.5
+	infantry_power = 0.05
+}
+anbi_daxugo_harem_building_kai_1_ctry = {
+	diplomatic_upkeep = -2
+	reduced_liberty_desire = 5
+}
+anbi_daxugo_harem_building_kai_4_ctry = {
+	build_cost = -0.1
+	production_efficiency = 0.1
+}
+anbi_daxugo_harem_building_kai_5_ctry = {
+	prestige = 0.5
+}
+anbi_daxugo_harem_building_tanxiang_3_ctry = {
+	trade_efficiency = 0.05
+}
+anbi_daxugo_harem_building_tanxiang_5_ctry = {
+	global_sailors_modifier = 0.15
+	trade_range_modifier = 0.1
+}
+anbi_daxugo_harem_building_jinan_4_ctry = {
+	trade_range_modifier = 0.15
+}
+anbi_daxugo_harem_building_jinan_5_ctry = {
+	tolerance_heathen = 2
+	religious_unity = 0.1
+}
+anbi_daxugo_harem_building_rahen_1_ctry = {
+	num_accepted_cultures = 1
+}
+anbi_daxugo_harem_building_rahen_3_ctry = {
+	tolerance_heretic = 1
+}
+anbi_daxugo_harem_building_rahen_4_ctry = {
+	trade_steering = 0.15
+}
+anbi_daxugo_harem_building_rahen_5_ctry = {
+	prestige = 1
+}
+anbi_daxugo_harem_building_rahen_6_ctry = {
+	innovativeness_gain = 0.25
+}
+anbi_daxugo_harem_building_harimari_1_ctry = {
+	legitimacy = 0.5
+}
+anbi_daxugo_harem_building_harimari_2_ctry = {
+	global_sailors_modifier = 0.15
+	navy_tradition = 0.5
+}
+anbi_daxugo_harem_building_harimari_3_ctry = {
+	global_manpower_modifier = 0.1
+	cavalry_power = 0.1
+}
+anbi_daxugo_harem_building_harimari_4_ctry = {
+	infantry_power = 0.05
+	land_maintenance_modifier = -0.05
+}
+anbi_daxugo_harem_building_harimari_5_ctry = {
+	army_tradition = 0.5
+}
+anbi_daxugo_harem_building_khet_1_ctry = {
+	prestige = 1
+}
+anbi_daxugo_harem_building_khet_3_ctry = {
+	technology_cost = -0.03
+}
+anbi_daxugo_harem_building_khet_4_ctry = {
+	innovativeness_gain = 0.25
+}
+anbi_daxugo_harem_building_khet_5_ctry = {
+	tolerance_heathen = 2
+	religious_unity = 0.1
+}
+anbi_daxugo_harem_building_burwar_1_ctry = {
+	prestige = 0.5
+}
+anbi_daxugo_harem_building_burwar_2_ctry = {
+	trade_range_modifier = 0.2
+	caravan_power = 0.15
+}
+anbi_daxugo_harem_building_burwar_4_ctry = {
+	build_cost = -0.1
+}
+anbi_daxugo_harem_building_burwar_5_ctry = {
+	global_sailors_modifier = 0.15
+}
+anbi_daxugo_harem_building_burwar_6_ctry = {
+	legitimacy = 0.5
+}
+anbi_daxugo_harem_building_burwar_7_ctry = {
+	technology_cost = -0.03
+	mages_monthly_experience = 0.5
+}
+
+# 托管 v2：全局周期钟（无图标无文本，仅作 province_triggered_modifier 的节拍器）
+anbi_daxugo_harem_autocycle_clock = {
+	hidden = yes
+}
+

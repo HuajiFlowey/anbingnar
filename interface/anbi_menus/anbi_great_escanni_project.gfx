@@ -5,6 +5,11 @@ spriteTypes = {
 		loadType = "INGAME"
 	}
 	spriteType= {
+		name = "GFX_anbi_escan_map"
+		texturefile = "gfx//interface//anbi_escan_menus//anbi_escan_map.dds"
+		loadType = "INGAME"
+	}
+	spriteType= {
 		name = "GFX_anbi_GUI_test"
 		texturefile = "gfx//interface//anbi_escan_menus//anbi_GUI_test.dds"
 		loadType = "INGAME"

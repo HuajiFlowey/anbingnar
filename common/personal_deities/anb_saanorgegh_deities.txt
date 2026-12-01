@@ -161,6 +161,8 @@ personal_mask_upgraded = {
 	horde_unity = 1
 	republican_tradition = 0.3
 	province_warscore_cost = -0.1
+	advisor_cost = -0.15
+	same_religion_advisor_cost = -0.15
 	
 	potential = { 
 		religion = saanorgegh 

@@ -1,15 +1,7 @@
 ﻿l_english:
- GUI_merfolk_shipgirls.1.t:0 "£anbi_merfolk_shipgirls_gui_bg£\n\n\n§Z[Root.anbi_merfolk_shipgirls_tech_investment.GetValue]                      [Root.anbi_merfolk_shipgirls_cash_investment.GetValue]                       [Root.anbi_merfolk_shipgirls_sailors_investment.GetValue]                     [Root.anbi_merfolk_shipgirls_power_investment.GetValue]\n§!\n\n\n\n                                                              §T[Root.anbi_merfolk_shipgirls_speed.GetValue]§!\n\n                                                              §r[Root.anbi_merfolk_shipgirls_progress.GetValue]§!"
- GUI_merfolk_shipgirls.1.d:0 "                                                       [Root.ShipGirlsTheory]\n\n                                                       [Root.ShipGirlsHull]\n\n                                                       [Root.ShipGirlsBrain]\n\n                                                       [Root.ShipGirlsIntoWater]\n\n\n\n\n\n\n"
  anbi_merfolk_shipgirls_1:0 "§ZòTŒRb§!"
  anbi_merfolk_shipgirls_2:0 "§RS*gŒRb§!"
  anbi_merfolk_shipgirls_3:0 "§YÛLˆ-N§!"
- GUI_merfolk_shipgirls.1.a:0 "ÔÞV"
- GUI_merfolk_shipgirls.1.b:0 " R'YxÑS•beQ"
- GUI_merfolk_shipgirls.1.c:0 " R'YirD•beQ"
- GUI_merfolk_shipgirls.1.e:0 " R'YºN›R•beQ"
- GUI_merfolk_shipgirls.1.f:0 " R'Y¹ppe•beQ"
- GUI_merfolk_shipgirls.1.g:0 "xÑSû|ßuô‹f"
  anbi_merfolk_shipgirls_tt:0 "§TxÑS‡sSÇgT7R°eÿ§!"
  anbi_merfolk_shipgirls_cash_investment_tt:0 "§RSVýV“^Ñ‘±”:Nbåb	g10r7>köeÿå‹	y˜àeHe0§!"
  anbi_merfolk_shipgirls_tech_investmen_tt:0 "§RSVòTåb	g0xÑS•beQ0bufföeÿå‹	y˜àeHe0§!"
@@ -18,3 +10,35 @@
  anbi_merfolk_shipgirls_tt2:0 "§OxÑS‡s:NNb	gxÑS•beQpe<PI`ŒT„v5%ÿNP–:N500\n\nÏkgÓu—röeÿxÑS‡spe<PSôv¥cžX R(W6–µkxÑSÛ¦^N0ÛV*N6–µkŒRbTÿSÎN0‚Z`l-N–:gËbÖSNT0‚ZúQ°s(WbìN„v–™ýÿÙMO0‚ZSùR[Root.GetRulerTitleAndNameOrRegencyCap]±R“ŠHeàV0§!"
  anbi_merfolk_shipgirls_tt3:0 "§O0‚9‚SsY¡‹RÛeQ0RNN6–µkÿ§!"
  anbi_merfolk_shipgirls_tt4:0 "§Y–Nw°e0‚Z„vÞ‹uÿbìN—‰:NNN!k0‚Z¡‹RyrYDn&&§!"
+ anbi_merfolk_btn_tech:0 " R'YxÑS•beQ"
+ anbi_merfolk_btn_cash:0 " R'YirD•beQ"
+ anbi_merfolk_btn_sailors:0 " R'YºN›R•beQ"
+ anbi_merfolk_btn_power:0 " R'Y¹ppe•beQ"
+ anbi_merfolk_btn_tech_active:0 "xÑS•beQuHe-N"
+ anbi_merfolk_btn_cash_active:0 "irD•beQ"
+ anbi_merfolk_btn_sailors_active:0 "ºN›R•beQ"
+ anbi_merfolk_btn_power_active:0 "¹ppe•beQ"
+ anbi_merfolk_btn_tech_tt:0 "§Tˆmwÿàe0·ƒ—V 10 t^0xÑS•beQ0îOckÿÑyx•beQ +100§!"
+ anbi_merfolk_btn_cash_tt:0 "§Tˆmwÿ1000 Ñ‘^ÿirD•beQ +10§!"
+ anbi_merfolk_btn_sailors_tt:0 "§Tˆmwÿ10000 4lKb010 ºN›RÿºN›R•beQ +30§!"
+ anbi_merfolk_btn_power_tt:0 "§TˆmwÿLˆ?e / Y²N / ›Q‹N¹ppeT 100ÿ¹ppe•beQ +100§!"
+ anbi_merfolk_menu_tab_tt:0 "SbV00‚9‚SsY¡‹R0xÑSÜƒUS"
+ anbi_merfolk_menu_close_tt:0 "sQí•xÑSÜƒUS"
+ anbi_merfolk_val_tech:0 "§Z[Root.anbi_merfolk_shipgirls_tech_investment.GetValue]§!"
+ anbi_merfolk_val_cash:0 "§Z[Root.anbi_merfolk_shipgirls_cash_investment.GetValue]§!"
+ anbi_merfolk_val_sailors:0 "§Z[Root.anbi_merfolk_shipgirls_sailors_investment.GetValue]§!"
+ anbi_merfolk_val_power:0 "§Z[Root.anbi_merfolk_shipgirls_power_investment.GetValue]§!"
+ anbi_merfolk_val_speed:0 "§T[Root.anbi_merfolk_shipgirls_speed.GetValue]§!"
+ anbi_merfolk_val_progress:0 "§r[Root.anbi_merfolk_shipgirls_progress.GetValue]§!"
+ anbi_merfolk_stage_theory_complete:0 "§GòTŒRb§!"
+ anbi_merfolk_stage_theory_doing:0 "§YÛLˆ-N§!"
+ anbi_merfolk_stage_theory_none:0 "§R*gVËY§!"
+ anbi_merfolk_stage_hull_complete:0 "§GòTŒRb§!"
+ anbi_merfolk_stage_hull_doing:0 "§YÛLˆ-N§!"
+ anbi_merfolk_stage_hull_none:0 "§R*gVËY§!"
+ anbi_merfolk_stage_brain_complete:0 "§GòTŒRb§!"
+ anbi_merfolk_stage_brain_doing:0 "§YÛLˆ-N§!"
+ anbi_merfolk_stage_brain_none:0 "§R*gVËY§!"
+ anbi_merfolk_stage_water_complete:0 "§GòTŒRb§!"
+ anbi_merfolk_stage_water_doing:0 "§YÛLˆ-N§!"
+ anbi_merfolk_stage_water_none:0 "§R*gVËY§!"

@@ -7,3 +7,4 @@ primary_culture = baashidi_merfolk
 religion = merfolk_religion
 technology_group = tech_baashidi
 capital = 6061
+

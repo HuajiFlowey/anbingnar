@@ -52,9 +52,10 @@ anbi_kuhai_R74_buff = {
 }
 anbi_kuhai_R62_command_sir_revolt_started = {
 	#使命令战斗力爆表以一定打赢北方起义
-	land_morale = 1
-	discipline = 0.25
+	land_morale = 2
+	discipline = 0.5
 	manpower_recovery_speed = 10
+	land_forcelimit = 100
 }
 anbi_kuhai_R62_no_mage = {
 	monthly_korashi_reserves = 100
@@ -346,4 +347,7 @@ anbi_kuhai_the_world_war_buff = {
 	global_supply_limit_modifier = 1000
 	war_exhaustion = -1
 	global_tax_income = 240
+}
+anbi_kuhai_republican_subject_state_modifier = {
+	land_forcelimit = 1
 }

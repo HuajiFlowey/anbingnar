@@ -1,0 +1,36 @@
+# → 说明见 skill: eu4-mod-dev/references/comment-archive.md §16
+# 托管 v2：全局周期钟（2026-12-01 起）。原 8 只宫殿级修饰符删除，改一根全局钟；
+# 触发 = 有后宫改革 + 礼乐值改革 + 任一委托项 + 周期钟冷却已到；on_activation 只弹提示事件，结算在事件 immediate。
+anbi_daxugo_harem_automanage_global = {
+	hidden = yes
+
+	potential = { always = yes }
+
+	trigger = {
+		owner = {
+			tag = Y98
+			has_reform = anbi_daxugo_harem_reform
+			has_reform = anbi_daxugo_pleasure_reform
+			NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock }
+			NOT = { anbi_daxugo_romance_active = yes } #感情线期间冻结托管
+			OR = {
+				anbi_daxugo_harem_auto_yanshen_any = yes
+				anbi_daxugo_harem_auto_kai_any = yes
+				anbi_daxugo_harem_auto_tanxiang_any = yes
+				anbi_daxugo_harem_auto_jinan_any = yes
+				anbi_daxugo_harem_auto_rahen_any = yes
+				anbi_daxugo_harem_auto_harimari_any = yes
+				anbi_daxugo_harem_auto_khet_any = yes
+				anbi_daxugo_harem_auto_burwar_any = yes
+			}
+		}
+	}
+
+	#Province scope
+	on_activation = {
+		owner = { country_event = { id = anbi_daxugo.31510 } }
+	}
+
+	on_deactivation = {
+	}
+}

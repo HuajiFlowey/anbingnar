@@ -63,4 +63,64 @@ spriteTypes = {
 		name = "GFX_great_project_anbi_merfolk_landpalace" 
 		texturefile = "gfx//interface//anbi_great_projects//great_project_merfolk_landpalace.dds" 
 	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_the_red_citadel"
+		texturefile = "gfx//interface//great_projects//great_project_the_red_citadel.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_bim_lau_necropolis"
+		texturefile = "gfx//interface//anbi_great_projects//great_project_bim_lau_necropolis.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_hall_of_endless_debate"
+		texturefile = "gfx//interface//anbi_great_projects//great_project_hall_of_endless_debate.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_takta_lupulan"
+		texturefile = "gfx//interface//great_projects//great_project_chichen_itza.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_sarisung_city"
+		texturefile = "gfx//interface//great_projects//great_project_sarisung.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_bronze_dragon_academy"
+		texturefile = "gfx//interface//great_projects//great_project_bam_citadel.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_elikhet_pyramid"
+		texturefile = "gfx//interface//great_projects//great_project_pyramid_of_cheops.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_holarohana"
+		texturefile = "gfx//interface//great_projects//great_project_angkor_wat.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_tabai_spirit_palace"
+		texturefile = "gfx//interface//great_projects//great_project_prambanan_temple.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_eka_idulnazzar"
+		texturefile = "gfx//interface//great_projects//great_project_eka_idulnazzar.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_koroshesh_library"
+		texturefile = "gfx//interface//great_projects//great_project_kilwa_city.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_mount_lazzaward"
+		texturefile = "gfx//interface//great_projects//great_project_mount_lazzaward.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_quartz_cothon"
+		texturefile = "gfx//interface//great_projects//great_project_murud_janjira.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_queens_throne"
+		texturefile = "gfx//interface//great_projects//great_project_queens_throne.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_anbi_daxugo_xindikai_sanctum"
+		texturefile = "gfx//interface//great_projects//great_project_ellora_caves.dds"
+	}
 }

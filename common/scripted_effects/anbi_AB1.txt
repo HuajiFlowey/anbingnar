@@ -257,3 +257,45 @@ anbi_ab1_the_food_cook = {
 		}
 	}
 }
+
+#把包围网其余独立成员转为「战时盟友」（在盟主作用域执行）
+anbi_ab2_form_wartime_allies = {
+	every_country = {
+		limit = {
+			has_country_flag = AB2_great_war_cf
+			is_subject = no
+			NOT = {
+				has_country_flag = AB2_great_war_target_cf
+			}
+		}
+		event_target:AB2_great_war_target = {
+			create_subject = {
+				subject_type = anbi_wartime_ally
+				subject = PREV
+			}
+		}
+	}
+	#只给转化成功的成员挂修正与身份旗标
+	every_subject_country = {
+		limit = {
+			has_country_flag = AB2_great_war_cf
+		}
+		add_country_modifier = {
+			name = anbi_ab1_wartime_ally_we
+			duration = -1
+		}
+		set_country_flag = anbi_ab1_wartime_ally
+	}
+}
+
+#释放全部「战时盟友」（在盟主作用域执行）
+anbi_ab2_release_wartime_allies = {
+	every_subject_country = {
+		limit = {
+			is_subject_of_type = anbi_wartime_ally
+		}
+		remove_country_modifier = anbi_ab1_wartime_ally_we
+		clr_country_flag = anbi_ab1_wartime_ally
+		grant_independence = yes
+	}
+}

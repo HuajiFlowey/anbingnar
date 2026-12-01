@@ -330,27 +330,6 @@ country_event = {
 	}
 }
 
-##魔法更新提供了更为简便的魔法继承方法，故移除魔法补丁事件。
-	#魔法保存补丁
-	# country_event = {
-	# 	id = bloody_castanor.32
-	# 	title = bloody_castanor.32.t
-	# 	picture = HRE_eventPicture
-	# 	desc = bloody_castanor.32.d
-
-	# 	fire_only_once = yes
-	# 	is_triggered_only = yes
-	# 	hidden = yes
-
-	# 	trigger = {
-	# 		has_country_flag = AB1_panzer_bloodtooth_cf
-	# 	}
-
-	# 	option = {
-	# 		name = bloody_castanor.32.a
-	# 		save_spell_levels_for_type_to_name = yes
-	# 	}
-	# }
 #转换文化
 country_event = { #Change culture of conquered adventurer provinces
 	id = bloody_castanor.6
@@ -842,25 +821,54 @@ country_event = {
 
 	immediate = {
 		hidden_effect = {
+			#盟主：包围网成员中发展度最高者
 			random_country = {
 				limit = {
 					has_country_flag = AB2_great_war_cf
+					is_subject = no
 				}
-				declare_war_with_cb = {
-					casus_belli = cb_super_badboy
-					who = AB2
-				}
-				set_country_flag = AB2_great_war_target_cf
 				save_global_event_target_as = AB2_great_war_target
 			}
 			every_country = {
 				limit = {
 					has_country_flag = AB2_great_war_cf
+					is_subject = no
+				}
+				if = {
+					limit = {
+						event_target:AB2_great_war_target = {
+							NOT = {
+								total_development = PREV
+							}
+						}
+					}
+					save_global_event_target_as = AB2_great_war_target
+				}
+			}
+			event_target:AB2_great_war_target = {
+				set_country_flag = AB2_great_war_target_cf
+			}
+			#先宣战：此时包围网仍在，cb_super_badboy 的前置可满足
+			event_target:AB2_great_war_target = {
+				declare_war_with_cb = {
+					casus_belli = cb_super_badboy
+					who = AB2
+				}
+			}
+			#独立成员入战
+			every_country = {
+				limit = {
+					has_country_flag = AB2_great_war_cf
+					is_subject = no
 					NOT = {
 						has_country_flag = AB2_great_war_target_cf
 					}
 				}
 				join_all_offensive_wars_of = event_target:AB2_great_war_target
+			}
+			#转为战时盟友
+			event_target:AB2_great_war_target = {
+				anbi_ab2_form_wartime_allies = yes
 			}
 			remove_country_modifier = anbi_ab1_against_the_great_war
 			every_owned_province = {
@@ -1055,6 +1063,7 @@ country_event = {
 
 	option = {
 		name = bloody_castanor.15.a
+		anbi_ab2_release_wartime_allies = yes
 		clr_country_flag = AB2_great_war_target_cf
 		AB2 = {
 			country_event = {
@@ -1081,12 +1090,67 @@ country_event = {
 			factor = 10000
 		}
 	}
+}
+#战时盟友厌战退出
+country_event = {
+	id = bloody_castanor.41
+	title = bloody_castanor.41.t
+	picture = HRE_eventPicture
+	desc = bloody_castanor.41.d
+
+	fire_only_once = yes
+	major = yes
+
+	trigger = {
+		has_country_flag = anbi_ab1_wartime_ally
+		is_subject_of_type = anbi_wartime_ally
+		war_with = AB2
+		war_exhaustion = 10
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
 
 	option = {
-		name = bloody_castanor.15.a
-		ai_chance = {
-			factor = 0
+		name = bloody_castanor.41.a
+		remove_country_modifier = anbi_ab1_wartime_ally_we
+		clr_country_flag = anbi_ab1_wartime_ally
+		clr_country_flag = AB2_great_war_cf
+		grant_independence = yes
+		if = {
+			limit = {
+				war_with = AB2
+			}
+			white_peace = AB2
 		}
+	}
+}
+#战时盟友清理兜底
+country_event = {
+	id = bloody_castanor.42
+	title = bloody_castanor.42.t
+	desc = bloody_castanor.42.d
+
+	hidden = yes
+
+	trigger = {
+		has_country_flag = AB2_great_war_target_cf
+		any_subject_country = {
+			is_subject_of_type = anbi_wartime_ally
+		}
+		NOT = {
+			war_with = AB2
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = bloody_castanor.42.a
+		anbi_ab2_release_wartime_allies = yes
 	}
 }
 country_event = {
@@ -1233,6 +1297,7 @@ country_event = {
 
 	option = {
 		name = bloody_castanor.18.a
+		anbi_ab2_release_wartime_allies = yes
 		clr_country_flag = AB2_great_war_target_cf
 		if = {
 			limit = { 
@@ -1701,7 +1766,7 @@ country_event = {
 	}
 }
 #31为包围网补丁，已被占用，移动至上方
-#32为魔法补丁，已被占用，移动至上方
+#32为魔法补丁，已被占用，移动至上方,在0.74版本中被移除
 #反对革命
 country_event = {
 	id = bloody_castanor.33

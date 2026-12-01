@@ -87,7 +87,7 @@
  bloody_castanor.12.t:0 "NWú‹KN`"
  bloody_castanor.12.d:0 "”q‰p„vd¢ukp‚‚‚NwÄQæ‚7Œ„vYzzÿÁ”'x²ûQSbðX—K„Œgˆ”N„vïyê–0V­rNkpªg²NÇu„v¾|up–Ock‰lØžÆ–Óu0nšlšFU–(W˜–S’cúQ•Ç†5–ÿ®v—2NµOc„vNQ=fOQ»sƒthVÿw=faj(gvhSÅˆ„vÑžkpoƒ0SºNýVœQ+Y(W³lTuÞY6erR*gŸq„vS¦žÿ0u„Wô•Xw„vR—Wz›W¸„ŒNwx‘©mlo`0Ð®|lšftbùˆNwxmir¹l„v»ž^ÿf™pSñm—VýwÄ„OOhf2—Ù›NÍS8^„vÍ‘‹Õuù¿lNwŽVNNWú‹„v'YSõuö^ŒNASÌ‘ÿgÈuˆm1Y(WTw›Q›Q—˜R„vŠ®v&,gÌ‘0\n\nçeNWú‹„vNR¿R›RÿJS¾|up5ÏeNîwºN„W­eFUÿ&OÑyÌ‘„va„„íVINŒTŒ‚&O„våTJWINýTwTwegÿ(uZ†*O„v•^¿uŒTK„T„v‡ef4Œ1§PO'Y‹NN§!N§OÛß˜tó`§!„vNbŒ‹k´fŒTXK„0ŽNdkTöeÿ'YÏ‘¹ƒXeQµO¥bJT‚Yê–±‚,‚.Oegÿ^ýV…Q„v8nl×v<ìNmNVËY0ˆ0ˆ2k¨R0"
  bloody_castanor.12.a:0 "©‹ÖNìNeg'Tÿ§PO'Y‹NN§!NSÿ"
- bloody_castanor.12_ct:0 "å‚(WÙ:Wb‰N-Nb¹eb‰NRpeNOŽN-50%ÿR°eu„vNˆaS¯eTXú‹S§RR)T»yg§!ÿ‚YT<SGYØž,‚WíNt^0\n\n§YKSïSýw„v‰NÖSàeagöNŒTs^ÿåNÓumgÙ:Wb‰Nÿ§!\n\n§R•bM–bb‰Ncíu…ÇASt^mNSONˆaS¯eTXú‹R)T»ygÿ§!"
+ bloody_castanor.12_ct:0 "å‚(WÙ:Wb‰N-Nb¹eb‰NRpeNOŽN-50%ÿR°eu„vNˆaS¯eTXú‹S§RR)T»yg§!ÿ‚YT<SGYØž,‚WíNt^0\n\n§YKSïSýw„v‰NÖSàeagöNŒTs^ÿåNÓumgÙ:Wb‰Nÿ§!\n\n§R•bM–bb‰Ncíu…ÇASt^mNSONˆaS¯eTXú‹R)T»ygÿ§!\n\nSôVQbXTSHQ«ˆ:NßvIN„v§YböeßvËS§!ÿÖNìN–ßvINÂSbÿFOŒSb=tïyó§Y10§!¹pT¿OêLˆ1»yÿúQb‰N0"
  bloody_castanor.13.t:0 " ReQÍSNˆaS¯eTXú‹Tw›Qÿ"
  bloody_castanor.13.d:0 "aiNïSýwnboNˆaSÿNbåNÙÌ‘1SN™Q‡eHh†N0"
  bloody_castanor.13.a:0 " ReQÿÎ‘î†`ýwƒzncaS¯eTXú‹„vRµ^ÿ"
@@ -343,7 +343,7 @@
  anbi_escanni_rocket_modifier:0 "*YzzVÇ‘"
  anbi_AB1_doubt_fight:0 "VgYOZ"
  anbi_ab1_braise_the_evil_elven_modifier:0 "XK„¾|upÛãS=n"
- desc_anbi_ab1_braise_the_evil_elven_modifier:0 "ÎNÃWpQÐcS–kl0WÐweg„v»QXK„¾|upß˜Pg(W°eÑyôuS·V=nN¸Sÿv^(WÏuÇÀh«uNåg6eTŽVaS¯eXb³u¯e„vdS™e—^0"
+ desc_anbi_ab1_braise_the_evil_elven_modifier:0 "ÎNÃWpQÐcS–kl0WÐweg„v»QXK„¾|upß˜Pg(W°eÑy|VS·V=nN¸Sÿv^(WÏuÇÀh«uNåg6eTŽVaS¯eXb³u¯e„vdS™e—^0"
  anbi_ab1_the_eggs_factory_modifier:0 "pž«ŽsY–Yr™‰Q:W"
  desc_anbi_ab1_the_eggs_factory_modifier:0 "‰RÃVË†ÿ>eÃVT0%N<hŠbsQÿÁT(	gÝOœ–ÿÎNn4Y0R™LhÿÏkNeký¾|ÃVuT²b0àeT›‰Q–kÿÁTÍyY7hÿ%„‰Q0NÌRÿ©‹`Oàe—ÅbçVeP·^î•˜˜0N¡r=fée™„vN—˜4lnqË†V=TIm›RN)YÿØ=fùpj™-NsY–YË†„vŒvØS-dM‘ÿýýw©‹`OT—V>eÃV0T—VVÃV0‰RÃVË†ÿ>eÃVTÿ:N`O„veP·^²b*‚ÿ"
  anbi_ab1_the_dogs_festival_modifier:0 "‰würr™‰QúW0W"
@@ -509,7 +509,7 @@
  anbi_ab1_the_roast_xianling_ctt:0 ",r	N!k'YnmòTÓumg0"
  anbi_ab1_the_roast_xianling_ct:0 "(Wùpj™ÜƒUS-Nã‰•§YÙNupçpäp§!0"
  anbi_ab1_the_low_friend_ct:0 "^ýVSteT‰Ç†qS	!k'YF–„vD–¸^ýVÿSvQ9e.:N§Gÿu‰w§!-N.Y¨S?b0\n\nå‚lšS—·VS*g«ˆVÿRËzsSVÿå‚òTVÿR·ƒ—Vÿ"
- anbi_ab1_kill_the_mosquito_ct:0 "ÑyfkÌ‘šNNeYSêšN‡eSS«ˆteT:NY¯eTXú‹‡eS0"
+ anbi_ab1_kill_the_mosquito_ct:0 "ÑyLNÌ‘šNNeYSêšN‡eSS«ˆteT:NY¯eTXú‹‡eS0"
  anbi_ab1_the_spice_of_vampire_ct:0 "wQ†0Rv^¡l	g±HNYj¯reg›OÙuhQ^ýV„v™™™e—BlÿbìNS“bUcY¯eTXú‹…QNb	g„v*`irÿSÖNìNlS:N8TNˆ<›ppìp0\nÙSŠbY¯eTXú‹…Q„vNb	g*`irwýNlS:N§YY¯eTXú‹§!‡eS0"
  anbi_ab1_purify_extravagantness_ct:0 "Nb	g(W¹ƒX0W0‰g^yKN–™0Ng^yKN–™Ng^yKN Q0W:SÿÑSUS¦^NØšŽN200„vìrËzýV¶RS6e0RbìN„vgTRr0\n\n¥c×SbìN‰Bl„výV¶RSb:N^ýV„vê»lèRÿNb	gwýNRVNˆaS¯eTXú‹åb	g„vTöeÿ·ƒ—VžX Rê»l¦^debuff0\n\nRËY¥c×S‚i‡s:N20%ÿÐcØš¥c×S‚i‡s„vàV.t	gÿ\nNˆaS¯eTXú‹=f8—Cg\nNˆaS¯eTXú‹„vF–›QÄ‰!j'YŽNîvhýVF–›QÄ‰!j„v20P\nîvhýVêS	gNµ^ÎW^\nîvhýV„vI`ÑSUS¦^SŽN50"
  anbi_ab1_kfc_of_goblins_ctt:0 "yrCgÿ¸p0W¾|òT¾0Róû4ls^"
@@ -563,7 +563,7 @@
  anbi_ab1_seek_the_future_ct:0 "å‚SaS¯eXb³u¯eê•w«R÷^NNaS¯eXb³u¯e'YôTNbÍN*gîOú^ÿRËzIRîOú^v^ŒRåT0"
  anbi_ab1_the_cook_of_troll_ct2:0 "(Wùpj™ÜƒUS-Nã‰•§YèTT›mq„dl§!0"
  anbi_ab1_the_low_friend_ct2:0 "bìNSOS©RD–¸^SîwºNKN0WNb	g„v0W¾|N‹QºNZPb§YO(„v¨PY®|§!0"
- anbi_ab1_braise_the_evil_elven_ctt:0 "ÎNaS¯eXb³u¯e0R°eÑyôuS·V„v™ŸSòTŒRbîOú^bÍ‘ú^åTz"
+ anbi_ab1_braise_the_evil_elven_ctt:0 "ÎNaS¯eXb³u¯e0R°eÑy|VS·V„v™ŸSòTŒRbîOú^bÍ‘ú^åTz"
  anbi_ab1_eat_centaur_ct2:0 "nm^ýVƒX…QNb	g„vJSºNlš‡eSwýN0"
  anbi_AB1_food_harpy_ct:0 "§ObýVNb	guµNrrju„vwýNžX R3¹púWNxuµNÿ§!"
  anbi_AB1_food_khet_ct:0 "§ONb	gNbìNYŽNb‰N-N„vLeýVSO4xµNÿå‚NYŽNb‰NÿRÔØ200¹pYeO›RÏ‘ÿ§!"
@@ -697,7 +697,7 @@
  anbi_ab1_boiled_wine_title:0 "¸„™ŽR‘"
  anbi_ab1_boiled_wine_desc:0 "‘šëXN×‹LkÿŽR‘NNøuÿ&Omtú‹5ÏetNbSV6q0W1kONwuIm-Nôf:NŽ‹Y„vN‰ÿFON*NºNN”^«ˆNbŒ„vÁTsTNbï‹üR0\n\nŒTNWú‹-NÃV„vYƒXN7hÿ&Omtú‹S¥c×S§OÛß˜tó`§!„v‰V•^9e.hËzÞuR¶gÿÄuÅˆ­e4YðSÿ©‹›äR³RjO„vÍyiåTîvywa„„íVKNIN„vmp¡Nÿ©‹ÖNìNUN²NKbÍyia„„‘.„vR‘ÿ©‹ÖNìNzN²NKbÇu„vNøuZPb„vcˆgÿ§PO'Y‹NN§!(WNWú‹„vÛzMb—rJTÈu0"
  anbi_ab1_the_hobgoblin_title:0 "fk·V±‚"
- anbi_ab1_the_hobgoblin_desc:0 "Rû•=fÁ”hVìmkpT„vÑ‘^Selÿ	NÒyTIŸTOUcIc0Rx‘²mLnyr	g„vÑSu‘œg™™0ùˆNwdlAlËTNÿz˜Ñn„vãSa&^Nw‰w™™ÿÈSÿNiOýww0R¢u®vc%c˜R(WuMR„vkkbŸR0\n\nN2m0W¹eÿ†SãN'YÄ‰!jVb”NASYO!kÿ=f^—òf˜b¾–åNº‹ô‹ÿFOòS¶RàeNèla0Rÿck=f(WÙ*NäSb:Wÿ³QšR†NYSãN‹sg„vÛvpˆtQ¡N0dktQ|VK„ÿNbåNäSeg1S	gî•ŸßpÞTKNô‹0‚YÊNÙÌ‘ßzóŽNNØSwb:NbìN„vl„«ŽKN0W†NHNÿ\n\nnxžR0wNwß˜PguMR„vlxlUVÏPÿß˜¢RTNgTNãS±‚0™†™YàQCSÌ‘YÿgTN*Nb—eÇ„v'Y0W¾|«ˆ“b0R†Nr™‰Q:WÌ‘ÿN2mmN«ˆ³ueQ†N§OÛß˜tó`§!„vHrþV0"
+ anbi_ab1_the_hobgoblin_desc:0 "Rû•=fÁ”hVìmkpT„vÑ‘^Selÿ	NÒyTIŸTOUcIc0Rx‘²mLnyr	g„vÑSu‘œg™™0ùˆNwdlAlËTNÿz˜Ñn„vãSa&^Nw‰w™™ÿÈSÿNiOýww0R¢u®vc%c˜R(WuMR„vkkbŸR0\n\nN2m0W¹eÿ†SãN'YÄ‰!jVb”NASYO!kÿ=f^—òf˜b¾–åNº‹ô‹ÿFOòS¶RàeNèla0Rÿck=f(WÙ*NäSb:Wÿ³QšR†NYSãN‹sg„vÛvpˆtQ¡N0dktQ|VK„ÿNbåNäSeg1S	gî•Ÿßp2mKNô‹0‚YÊNÙÌ‘ßzóŽNNØSwb:NbìN„vl„«ŽKN0W†NHNÿ\n\nnxžR0wNwß˜PguMR„vlxlUVÏPÿß˜¢RTNgTNãS±‚0™†™YàQCSÌ‘YÿgTN*Nb—eÇ„v'Y0W¾|«ˆ“b0R†Nr™‰Q:WÌ‘ÿN2mmN«ˆ³ueQ†N§OÛß˜tó`§!„vHrþV0"
  anbi_ab1_conquer_again_title:0 "Q!kVg"
  anbi_ab1_conquer_again_desc:0 "nc.O«ˆÅ‹’T0NTºN‰|ESOO„vÄQæ‚7ŒnxžR&rTƒR„vTWR0ncô‹ÿûNUOOþV•ENšRES„vSÕ‹8^ýOàV:NÐgÍyÍ‘'Y„vNx^bvQÖNNx^‹NöNw1Y%ÿFOÙ¾–NPNˆaS¯eTXú‹ÿbìNSTÙ*N0Å‹’T0US°sºN‰|g:V'Y„vç—'`ÿbìN„v‡efKNIQSgq®NteGrqS7Œÿ©‹ƒRØS—VÙ,‚MRNb*g	gÿ‚Yœgw„v	gÅ‹’TÿSVƒR(WbìNMR¹eöeÿƒRg‹YËzIR1SHSg0wESOO(WSV0W„v¾|upmNSb:N§PO'Y‹NN§!„våb|ÿN¡rÖNìN?aN?aaÿý”^SV ReQ§OÛß˜tó`§!0\n\nÙÌ‘mNSb:NbìNVgäSöeÛSw„vPRãU‰R,g³uS„v9hnc0W0"
  anbi_ab1_beat_the_anbennar_title:0 "ûQ®W^ýV"
@@ -707,7 +707,7 @@
  anbi_ab1_braise_the_evil_elven_title:0 "dSnqXK„"
  anbi_ab1_braise_the_evil_elven_desc:0 "Nx^„v=fÿXK„¾|upnfMsTSN—r‹YNÅNãSalx¦¦ÿTwegÈSÏPPÂpíb—S0FOegêðl4t·V„v‡ef¾|up:NbìNÐc›O†NIƒoƒSTÿÅ`µQ'YE^‹Yl0oÂp9VYr„vdS4lí†¾|up4Y‰wN’pLkÆNJ wsTSw=f‹Yg†Nÿ§OÛß˜tó`§!qšObìNÛNekTÃWpQÐcSib.V0\n\n§RaS¯efW§!vQžRˆVaYÿFOw0RtY¶–INùRtY¶–„vØveRTÿ§RaS¯efW§!tã‰†NIƒoƒS„vegnàeåN:Nß˜0"
  anbi_ab1_kill_the_left_title:0 "N2mKNÅe"
- anbi_ab1_kill_the_left_desc:0 "JUÿN2mÿÈS=fNGr°eß˜Pg„vPNW0\n\n‹†ô‹N†4YºN.Oßu„vu‰w|™ŒTWFyºN„vÊ|Ê|NuïSãSÿFOßpÞTtS=fNSùpj™KbÕl„vEeaN0mN¸‹N!k¿‹î•ÿýw©‹bìN„vß˜¢R(W±Ì‘	g*N0W¹eGkÅeLˆÿ"
+ anbi_ab1_kill_the_left_desc:0 "JUÿN2mÿÈS=fNGr°eß˜Pg„vPNW0\n\n‹†ô‹N†4YºN.Oßu„vu‰w|™ŒTWFyºN„vÊ|Ê|NuïSãSÿFOßp2mtS=fNSùpj™KbÕl„vEeaN0mN¸‹N!k¿‹î•ÿýw©‹bìN„vß˜¢R(W±Ì‘	g*N0W¹eGkÅeLˆÿ"
  anbi_ab1_the_halann_delicious_food_title:0 "ÈTpQÛv´R"
  anbi_ab1_the_halann_delicious_food_desc:0 "0gRîvÿÈuU^00\n\n5Tù•„v¨S?bÌ‘I`=f	gTÍyaYÿêT`=fÊN)YmNN7h0\n\n"`OˆY„vYSÿ`OìNJS«ŽºN1SÙHNœU0k‹QºN‰w8NÌ‘>eWSÜtTÿ"\n\n"wN‰k„vîwPRÿ+RŠb±ötR‘PÛ»Sÿ`O2NŒvSuåe‘„vR‘ØýwUÿó`ó``OÊNt^àQSÿ"\n\n0^W)RÙubÚnÇegÿ`OìNOQNawÉ‰mNNýwŽVdlÌ‘PSm)–TaUÿØ‰¢RºNawTÿ0\n\n(WÙVŒxKNYÿckm‰qSPW„vTÏe¾R¢RckwNw§RaS¯efW§!²Nê&^Nwg¡RuïzNMRÜƒ0"
  anbi_ab1_the_end_title:0 "Ûv´R0ŒU^"
@@ -838,3 +838,16 @@
  bloody_castanor.10000.a:0 "Ùu`OeˆPÿN!kN‰ØSÑžßWÿ"
  bloody_castanor.10001.d:0 "bÙ*NtagNJS„v:g6RŒT:V¦^ÿØ	g'YèR„vãNeQaý(WÙ*N—RYeNÿ`OJTÉ‹b`OlYe†Nÿ:NÀNHNÿÿ\n\n§REc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`OEc‰k`O§!"
  bloody_castanor.10001.a:0 "ÙubØSÞV»Sÿ "
+ anbi_wartime_ally:0 "böeßvËS"
+ anbi_wartime_ally_title:0 "böeßvËS"
+ anbi_wartime_ally_title_plural:0 "böeßvËS"
+ anbi_wartime_ally_is_our:0 "$NAME|Y$=fbìN„vböeßvËS"
+ anbi_wartime_ally_long_desc:0 "SôVQVböe„v4Nöe^SýV«ŽýNÿ=UN„vIN¡R=f–b‰NßvINÂSb0N³u!0N`SY²NsQû|0NÐc›OuQ›RNP–ÿmNNýw«ˆTv^bteT0ŒSb=tïy0R 10 ¹pTÿƒROêLˆ1»y—RINv^úQb‰N0"
+ is_anbi_wartime_ally:0 "=fböeßvËS"
+ anbi_ab1_wartime_ally_we:0 "böeßvËS„v²uë`"
+ bloody_castanor.41.t:0 "böeßvËS„vŒSb"
+ bloody_castanor.41.d:0 "SôVQÎNegN=fúQŽNáOõVÿw=fúQŽNP`ç`0pegÖ“bKNTÿbìN„v0u0WRƒ†NÿýV“^zz†NÿŒSb„vÅ`êuÏPv«uN7h(WaNô•…ö^05ÏeìNVËY(î•ÿÙ:Wb‰Nvzßz=f:N†NNWú‹ÿØ=f:N†N±MOêS„vßvINÿ\n\nQSbN»SÿbìNÞôucýV…Qéy^„v›RÏ‘ýNOiRN0"
+ bloody_castanor.41.a:0 "bìNúQÙ:Wb‰N0"
+ bloody_castanor.42.t:0 "–Ï…"
+ bloody_castanor.42.d:0 "–Ï…"
+ bloody_castanor.42.a:0 "d–û‹chYN”^«ˆw0R"

@@ -1,0 +1,511 @@
+# ============================================================================
+# anbi_console_decisions.txt —— 控制台测试决议（永久保留）
+#
+# 启用（游戏内控制台）：add_country_flag anbi_console_enable
+# 关闭（游戏内控制台）：clr_country_flag anbi_console_enable
+# 面板刷新：加/清旗后游戏会暂停，继续跑一天即刷新。
+#
+# 启用规则：
+#   · 本文件只放“长期需要、反复使用”的控制台决议，永不删除。
+#   · 一次性测试（验完即弃）的决议一律写进 zzz_anbi_test_temp_decisions.txt，
+#     验证通过后<整文件删除>，不得把临时决议搬进本文件。
+#   · 本文件所有决议 potential 必须首行带 anbi_console_enable，禁止出现在正常游戏流程里。
+#   · 新增决议直接在本文件里加；不要依赖任何“生成脚本”重跑（会覆盖手工改动）。
+# ============================================================================
+country_decisions = {
+
+	# ------------------------------------------------------------------------
+	# 1. 大徐：一键吞并 烟洲次大陆 / 舒武什地区 / 古天国地区，并成立大徐（Y98）
+	#    烟洲次大陆 = yanshen_superregion（lower/upper/north_yanshen + demon_hills）
+	#    舒武什地区  = shuvuushudi_region
+	#    古天国      = gowon_region（属 gozengun_superregion，与舒武什并列；只取此区，不整吞超级区域）
+	#    成立链照事件 anbi_daxugo.2 选项 a：换 tag + 后宫改革 + 政府等级 3 + 文化 daxug
+	# ------------------------------------------------------------------------
+	anbi_console_unify_yanshen = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			NOT = { has_country_flag = anbi_console_unify_yanshen_done }
+		}
+		allow = { always = yes }
+		effect = {
+			# ① region / superregion 作用域下直接写省份效果，会逐个省执行（无需 every_province）；
+			#    对已属本国的省份 cede_province 为无操作；割让后紧接着加核心。
+			yanshen_superregion = {
+				cede_province = ROOT
+				add_core = ROOT
+			}
+			shuvuushudi_region = {
+				cede_province = ROOT
+				add_core = ROOT
+			}
+			gowon_region = {
+				cede_province = ROOT
+				add_core = ROOT
+			}
+			# ② 成立大徐
+			country_event = {
+				id = anbi_daxugo.2
+			}
+			# ③ 占位旗：防重复点（清 anbi_console_enable 可复位，见 desc）
+			hidden_effect = { set_country_flag = anbi_console_unify_yanshen_done }
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ------------------------------------------------------------------------
+	# 2. 后宫：在 4871 建满全部宫殿（7 座挂省修正；神召宫为默认宫殿、不查修正）
+	# ------------------------------------------------------------------------
+	anbi_console_build_harem_palaces = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			OR = { tag = Y91 tag = Y98 }
+		}
+		allow = { owns_core_province = 4871 }
+		effect = {
+			4871 = {
+				if = {
+					limit = { NOT = { has_province_modifier = Y98_huagai_palace } }
+					add_province_modifier = { name = Y98_huagai_palace duration = -1 }
+				}
+				if = {
+					limit = { NOT = { has_province_modifier = Y98_harimari_palace } }
+					add_province_modifier = { name = Y98_harimari_palace duration = -1 }
+				}
+				if = {
+					limit = { NOT = { has_province_modifier = Y98_rahen_palace } }
+					add_province_modifier = { name = Y98_rahen_palace duration = -1 }
+				}
+				if = {
+					limit = { NOT = { has_province_modifier = Y98_tanxiang_palace } }
+					add_province_modifier = { name = Y98_tanxiang_palace duration = -1 }
+				}
+				if = {
+					limit = { NOT = { has_province_modifier = Y98_southest_palace } }
+					add_province_modifier = { name = Y98_southest_palace duration = -1 }
+				}
+				if = {
+					limit = { NOT = { has_province_modifier = Y98_bulwar_palace } }
+					add_province_modifier = { name = Y98_bulwar_palace duration = -1 }
+				}
+				if = {
+					limit = { NOT = { has_province_modifier = Y98_great_mage_palace } }
+					add_province_modifier = { name = Y98_great_mage_palace duration = -1 }
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ------------------------------------------------------------------------
+	# 3. 血卡：启用全部 14 道怪物料理（至臻）+ 烹饪食材 10000
+	#    料理“至臻”由全局旗 eat_<food>_upup 表示（原 anbi_ab1_the_food_cook 的第三档）；
+	#    特权 estate_eat_<food> 的 is_valid 要求 AB1_panzer_bloodtooth_cf，故先补旗。
+	# ------------------------------------------------------------------------
+	anbi_console_unlock_all_food = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			OR = { tag = AB1 tag = AB2 }
+		}
+		allow = { always = yes }
+		effect = {
+			set_country_flag = AB1_panzer_bloodtooth_cf
+			set_variable = { which = FoodResearchV value = 10000 }
+			set_estate_privilege = estate_eat_orcs_a
+			set_estate_privilege = estate_eat_orcs_b
+			set_estate_privilege = estate_eat_orcs_c
+			set_estate_privilege = estate_eat_goblin_a
+			set_estate_privilege = estate_eat_greenskin_liver
+			set_estate_privilege = estate_eat_harpy
+			set_estate_privilege = estate_eat_troll
+			set_estate_privilege = estate_eat_ogre
+			set_estate_privilege = estate_eat_centaur
+			set_estate_privilege = estate_eat_xianling
+			set_estate_privilege = estate_eat_khet
+			set_estate_privilege = estate_eat_evil_elven
+			set_estate_privilege = estate_eat_kobold
+			set_estate_privilege = estate_eat_gnollish
+			clr_global_flag = eat_orcs_a_up
+			clr_global_flag = eat_orcs_b_up
+			clr_global_flag = eat_orcs_c_up
+			clr_global_flag = eat_goblin_a_up
+			clr_global_flag = eat_greenskin_liver_up
+			clr_global_flag = eat_harpy_up
+			clr_global_flag = eat_troll_up
+			clr_global_flag = eat_ogre_up
+			clr_global_flag = eat_centaur_up
+			clr_global_flag = eat_xianling_up
+			clr_global_flag = eat_khet_up
+			clr_global_flag = eat_evil_elven_up
+			clr_global_flag = eat_kobold_up
+			clr_global_flag = eat_gnollish_up
+			set_global_flag = eat_orcs_a_upup
+			set_global_flag = eat_orcs_b_upup
+			set_global_flag = eat_orcs_c_upup
+			set_global_flag = eat_goblin_a_upup
+			set_global_flag = eat_greenskin_liver_upup
+			set_global_flag = eat_harpy_upup
+			set_global_flag = eat_troll_upup
+			set_global_flag = eat_ogre_upup
+			set_global_flag = eat_centaur_upup
+			set_global_flag = eat_xianling_upup
+			set_global_flag = eat_khet_upup
+			set_global_flag = eat_evil_elven_upup
+			set_global_flag = eat_kobold_upup
+			set_global_flag = eat_gnollish_upup
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+
+	# ========================================================================
+	# 状态辅助类（先于入口类显示；入口类在 anbi_console_entry_decisions.txt）
+	# ========================================================================
+
+	# ------------------------------------------------------------------------
+	# 4. 工程菜单：解锁全部「前置旗」类计划
+	#    只覆盖靠国家旗解锁的 5 项；great_city_3 / rocket / one_lang 的前置是
+	#    「完成某个计划」或「拥有某国家修正」，给旗也解不了，需按顺序推进。
+	# ------------------------------------------------------------------------
+	anbi_console_escan_unlock = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			OR = { tag = AB1 tag = AB2 }
+		}
+		allow = { always = yes }
+		effect = {
+			complete_mission = anbi_ab1_the_field_of_castanor
+			complete_mission = anbi_ab1_the_capital_development
+			complete_mission = anbi_ab1_the_rivers_and_dams
+			complete_mission = anbi_ab1_the_sight_is_farthest
+			complete_mission = anbi_ab1_the_project_of_space
+			set_country_flag = AB1_panzer_bloodtooth_cf
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ------------------------------------------------------------------------
+	# 5. 工程菜单：重置全部计划状态（清 10 个启动旗 + 10 个完成旗）
+	#    只清旗、不动已加的省份修正与国家修正 —— 反复测四态时用
+	# ------------------------------------------------------------------------
+	anbi_console_escan_reset = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			OR = { tag = AB1 tag = AB2 }
+		}
+		allow = { always = yes }
+		effect = {
+			clr_country_flag = anbi_escanni_one_culture
+			clr_country_flag = anbi_escanni_river_transport
+			clr_country_flag = anbi_escanni_field
+			clr_country_flag = anbi_escanni_great_city
+			clr_country_flag = anbi_escanni_great_city_2
+			clr_country_flag = anbi_escanni_great_city_3
+			clr_country_flag = anbi_escanni_research
+			clr_country_flag = anbi_escanni_launch_prepare
+			clr_country_flag = anbi_escanni_rocket
+			clr_country_flag = anbi_escanni_one_lang
+			clr_country_flag = anbi_escanni_one_culture_complete
+			clr_country_flag = anbi_escanni_river_transport_complete
+			clr_country_flag = anbi_escanni_field_complete
+			clr_country_flag = anbi_escanni_great_city_complete
+			clr_country_flag = anbi_escanni_great_city_2_complete
+			clr_country_flag = anbi_escanni_great_city_3_complete
+			clr_country_flag = anbi_escanni_research_complete
+			clr_country_flag = anbi_escanni_launch_prepare_complete
+			clr_country_flag = anbi_escanni_rocket_complete
+			clr_country_flag = anbi_escanni_one_lang_complete
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ------------------------------------------------------------------------
+	# 6. 工程菜单：把「进行中」的那一项直接结项（不发放奖励，仅切四态）
+	# ------------------------------------------------------------------------
+	anbi_console_escan_finish_current = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			OR = { tag = AB1 tag = AB2 }
+		}
+		allow = { always = yes }
+		effect = {
+			if = {
+				limit = { has_country_flag = anbi_escanni_one_culture }
+				clr_country_flag = anbi_escanni_one_culture
+				set_country_flag = anbi_escanni_one_culture_complete
+			}
+			if = {
+				limit = { has_country_flag = anbi_escanni_river_transport }
+				clr_country_flag = anbi_escanni_river_transport
+				set_country_flag = anbi_escanni_river_transport_complete
+			}
+			if = {
+				limit = { has_country_flag = anbi_escanni_field }
+				clr_country_flag = anbi_escanni_field
+				set_country_flag = anbi_escanni_field_complete
+			}
+			if = {
+				limit = { has_country_flag = anbi_escanni_great_city }
+				clr_country_flag = anbi_escanni_great_city
+				set_country_flag = anbi_escanni_great_city_complete
+			}
+			if = {
+				limit = { has_country_flag = anbi_escanni_great_city_2 }
+				clr_country_flag = anbi_escanni_great_city_2
+				set_country_flag = anbi_escanni_great_city_2_complete
+			}
+			if = {
+				limit = { has_country_flag = anbi_escanni_great_city_3 }
+				clr_country_flag = anbi_escanni_great_city_3
+				set_country_flag = anbi_escanni_great_city_3_complete
+			}
+			if = {
+				limit = { has_country_flag = anbi_escanni_research }
+				clr_country_flag = anbi_escanni_research
+				set_country_flag = anbi_escanni_research_complete
+			}
+			if = {
+				limit = { has_country_flag = anbi_escanni_launch_prepare }
+				clr_country_flag = anbi_escanni_launch_prepare
+				set_country_flag = anbi_escanni_launch_prepare_complete
+			}
+			if = {
+				limit = { has_country_flag = anbi_escanni_rocket }
+				clr_country_flag = anbi_escanni_rocket
+				set_country_flag = anbi_escanni_rocket_complete
+			}
+			if = {
+				limit = { has_country_flag = anbi_escanni_one_lang }
+				clr_country_flag = anbi_escanni_one_lang
+				set_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+
+	# ------------------------------------------------------------------------
+	# 7. 人鱼「舰船少女计划」GUI：解锁 + 给资源 + 打开面板
+	#    菜单 common/custom_gui/anbi_AB3_shipgirls_menu.txt；594x646 @ 任务视图 (600,10)
+	#    解锁靠 anbi_merfolk_shipgirl_reserach_menu_cf；打开靠 anbi_AB3_shipgirl_panel_open
+	# ------------------------------------------------------------------------
+	anbi_console_merfolk_gui_setup = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			NOT = { has_country_flag = anbi_console_merfolk_gui_setup_done }
+		}
+		allow = { always = yes }
+		effect = {
+			set_country_flag = anbi_merfolk_shipgirl_reserach_menu_cf
+			set_country_flag = anbi_console_merfolk_gui_setup_done
+			add_treasury = 5000
+			add_sailors = 20000
+			add_manpower = 20000
+			add_adm_power = 500
+			add_dip_power = 500
+			add_mil_power = 500
+			if = {
+				limit = { NOT = { has_variable = anbi_merfolk_shipgirls_tech_investment } }
+				set_variable = { which = anbi_merfolk_shipgirls_tech_investment value = 0 }
+			}
+			if = {
+				limit = { NOT = { has_variable = anbi_merfolk_shipgirls_cash_investment } }
+				set_variable = { which = anbi_merfolk_shipgirls_cash_investment value = 0 }
+			}
+			if = {
+				limit = { NOT = { has_variable = anbi_merfolk_shipgirls_sailors_investment } }
+				set_variable = { which = anbi_merfolk_shipgirls_sailors_investment value = 0 }
+			}
+			if = {
+				limit = { NOT = { has_variable = anbi_merfolk_shipgirls_power_investment } }
+				set_variable = { which = anbi_merfolk_shipgirls_power_investment value = 0 }
+			}
+			anbi_AB3_shipgirl_menu_open = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ------------------------------------------------------------------------
+	# 8. 人鱼 GUI：制造 e / d 灰态（验证互斥三态贴图）
+	#    科研 -> d（buff 生效中）；物资 -> e（国库负）；人力 -> e（水手/人力不足）
+	#    点数 -> e 不可达：按钮条件是「三系点数 >= 0」，点数下限即 0
+	#    注意：会让国库转负，仅测试档使用
+	# ------------------------------------------------------------------------
+	anbi_console_merfolk_gui_states_ng = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			has_country_flag = anbi_merfolk_shipgirl_reserach_menu_cf
+		}
+		allow = { always = yes }
+		effect = {
+			add_country_modifier = {
+				name = anbi_merfolk_shipgirls_tech_investment_buff
+				duration = 3650
+			}
+			add_treasury = -99999
+			add_sailors = -99999
+			add_manpower = -99999
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ------------------------------------------------------------------------
+	# 9. 人鱼 GUI：12 个阶段框的三态（理论完成 / 船体进行中 / 大脑未开始 / 入水完成）
+	#    判定条件就是 8 个 flag，见 anbi_AB3_shipgirls_menu.txt 的 custom_text_box potential
+	# ------------------------------------------------------------------------
+	anbi_console_merfolk_gui_states_stage = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			has_country_flag = anbi_merfolk_shipgirl_reserach_menu_cf
+		}
+		allow = { always = yes }
+		effect = {
+			clr_country_flag = anbi_merfolk_ShipGirlsTheory_doing
+			set_country_flag = anbi_merfolk_ShipGirlsTheory_complete
+			clr_country_flag = anbi_merfolk_ShipGirlsHull_complete
+			set_country_flag = anbi_merfolk_ShipGirlsHull_doing
+			clr_country_flag = anbi_merfolk_ShipGirlsBrain_complete
+			clr_country_flag = anbi_merfolk_ShipGirlsBrain_doing
+			clr_country_flag = anbi_merfolk_ShipGirlsIntoWater_doing
+			set_country_flag = anbi_merfolk_ShipGirlsIntoWater_complete
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ------------------------------------------------------------------------
+	# 10. 人鱼 GUI：复位（关面板、清解锁旗与阶段旗、计数器归零、允许再次 setup）
+	# ------------------------------------------------------------------------
+	anbi_console_merfolk_gui_reset = {
+		major = yes
+		potential = { has_country_flag = anbi_console_enable }
+		allow = { always = yes }
+		effect = {
+			clr_country_flag = anbi_console_merfolk_gui_setup_done
+			clr_country_flag = anbi_merfolk_shipgirl_reserach_menu_cf
+			anbi_AB3_shipgirl_menu_close = yes
+			remove_country_modifier = anbi_merfolk_shipgirls_tech_investment_buff
+			clr_country_flag = anbi_merfolk_ShipGirlsTheory_complete
+			clr_country_flag = anbi_merfolk_ShipGirlsTheory_doing
+			clr_country_flag = anbi_merfolk_ShipGirlsHull_complete
+			clr_country_flag = anbi_merfolk_ShipGirlsHull_doing
+			clr_country_flag = anbi_merfolk_ShipGirlsBrain_complete
+			clr_country_flag = anbi_merfolk_ShipGirlsBrain_doing
+			clr_country_flag = anbi_merfolk_ShipGirlsIntoWater_complete
+			clr_country_flag = anbi_merfolk_ShipGirlsIntoWater_doing
+			set_variable = { which = anbi_merfolk_shipgirls_tech_investment value = 0 }
+			set_variable = { which = anbi_merfolk_shipgirls_cash_investment value = 0 }
+			set_variable = { which = anbi_merfolk_shipgirls_sailors_investment value = 0 }
+			set_variable = { which = anbi_merfolk_shipgirls_power_investment value = 0 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	# 后宫行动修正：授予新特权 + 一次性挂上全部计时旗（验证 37 条条件修正是否生效）
+	anbi_console_harem_actions_privilege = {
+		potential = {
+			has_country_flag = anbi_console_enable
+		}
+		allow = { always = yes }
+		effect = {
+			set_estate_privilege = anbi_daxugo_harem_actions_privilege
+			clr_country_flag = anbi_daxugo_harem_menu_kai_m3_cf
+			set_country_flag = anbi_daxugo_harem_menu_kai_m3_cf
+			clr_country_flag = anbi_daxugo_harem_menu_tanxiang_m3_cf
+			set_country_flag = anbi_daxugo_harem_menu_tanxiang_m3_cf
+			clr_country_flag = anbi_daxugo_harem_menu_jinan_m3_cf
+			set_country_flag = anbi_daxugo_harem_menu_jinan_m3_cf
+			clr_country_flag = anbi_daxugo_harem_menu_khet_m3_cf
+			set_country_flag = anbi_daxugo_harem_menu_khet_m3_cf
+			clr_country_flag = anbi_daxugo_harem_menu_burwar_m3_cf
+			set_country_flag = anbi_daxugo_harem_menu_burwar_m3_cf
+			clr_country_flag = anbi_daxugo_harem_menu_kai_m4_cf
+			set_country_flag = anbi_daxugo_harem_menu_kai_m4_cf
+			clr_country_flag = anbi_daxugo_harem_menu_tanxiang_m4_cf
+			set_country_flag = anbi_daxugo_harem_menu_tanxiang_m4_cf
+			clr_country_flag = anbi_daxugo_harem_menu_jinan_m4_cf
+			set_country_flag = anbi_daxugo_harem_menu_jinan_m4_cf
+			clr_country_flag = anbi_daxugo_harem_menu_rahen_m4_cf
+			set_country_flag = anbi_daxugo_harem_menu_rahen_m4_cf
+			clr_country_flag = anbi_daxugo_harem_menu_khet_m4_cf
+			set_country_flag = anbi_daxugo_harem_menu_khet_m4_cf
+			clr_country_flag = anbi_daxugo_harem_menu_burwar_m4_cf
+			set_country_flag = anbi_daxugo_harem_menu_burwar_m4_cf
+			clr_country_flag = anbi_daxugo_harem_menu_kai_m5_cf
+			set_country_flag = anbi_daxugo_harem_menu_kai_m5_cf
+			clr_country_flag = anbi_daxugo_harem_menu_tanxiang_m5_cf
+			set_country_flag = anbi_daxugo_harem_menu_tanxiang_m5_cf
+			clr_country_flag = anbi_daxugo_harem_menu_jinan_m5_cf
+			set_country_flag = anbi_daxugo_harem_menu_jinan_m5_cf
+			clr_country_flag = anbi_daxugo_harem_menu_rahen_m5_cf
+			set_country_flag = anbi_daxugo_harem_menu_rahen_m5_cf
+			clr_country_flag = anbi_daxugo_harem_menu_khet_m5_cf
+			set_country_flag = anbi_daxugo_harem_menu_khet_m5_cf
+			clr_country_flag = anbi_daxugo_harem_menu_burwar_m5_cf
+			set_country_flag = anbi_daxugo_harem_menu_burwar_m5_cf
+			clr_country_flag = anbi_daxugo_harem_menu_jiangyin_trade_cf
+			set_country_flag = anbi_daxugo_harem_menu_jiangyin_trade_cf
+			clr_country_flag = anbi_daxugo_harem_menu_kai_m6_cf
+			set_country_flag = anbi_daxugo_harem_menu_kai_m6_cf
+			clr_country_flag = anbi_daxugo_harem_menu_tanxiang_m6_cf
+			set_country_flag = anbi_daxugo_harem_menu_tanxiang_m6_cf
+			clr_country_flag = anbi_daxugo_harem_menu_jinan_m6_cf
+			set_country_flag = anbi_daxugo_harem_menu_jinan_m6_cf
+			clr_country_flag = anbi_daxugo_harem_menu_rahen_m6_cf
+			set_country_flag = anbi_daxugo_harem_menu_rahen_m6_cf
+			clr_country_flag = anbi_daxugo_harem_menu_khet_m6_cf
+			set_country_flag = anbi_daxugo_harem_menu_khet_m6_cf
+			clr_country_flag = anbi_daxugo_harem_menu_burwar_m6_cf
+			set_country_flag = anbi_daxugo_harem_menu_burwar_m6_cf
+			clr_country_flag = anbi_daxugo_harem_menu_nanyue_goods_cf
+			set_country_flag = anbi_daxugo_harem_menu_nanyue_goods_cf
+			clr_country_flag = anbi_daxugo_harem_menu_kai_m7_cf
+			set_country_flag = anbi_daxugo_harem_menu_kai_m7_cf
+			clr_country_flag = anbi_daxugo_harem_menu_tanxiang_m7_cf
+			set_country_flag = anbi_daxugo_harem_menu_tanxiang_m7_cf
+			clr_country_flag = anbi_daxugo_harem_menu_rahen_m7_cf
+			set_country_flag = anbi_daxugo_harem_menu_rahen_m7_cf
+			clr_country_flag = anbi_daxugo_harem_menu_khet_m7_cf
+			set_country_flag = anbi_daxugo_harem_menu_khet_m7_cf
+			clr_country_flag = anbi_daxugo_harem_menu_burwar_m7_cf
+			set_country_flag = anbi_daxugo_harem_menu_burwar_m7_cf
+			clr_country_flag = anbi_daxugo_harem_menu_beiling_mage_cf
+			set_country_flag = anbi_daxugo_harem_menu_beiling_mage_cf
+			clr_country_flag = anbi_daxugo_harem_menu_kai_m8_cf
+			set_country_flag = anbi_daxugo_harem_menu_kai_m8_cf
+			clr_country_flag = anbi_daxugo_harem_menu_tanxiang_m8_cf
+			set_country_flag = anbi_daxugo_harem_menu_tanxiang_m8_cf
+			clr_country_flag = anbi_daxugo_harem_menu_jinan_m8_cf
+			set_country_flag = anbi_daxugo_harem_menu_jinan_m8_cf
+			clr_country_flag = anbi_daxugo_harem_menu_rahen_m8_cf
+			set_country_flag = anbi_daxugo_harem_menu_rahen_m8_cf
+			clr_country_flag = anbi_daxugo_harem_menu_khet_m8_cf
+			set_country_flag = anbi_daxugo_harem_menu_khet_m8_cf
+			clr_country_flag = anbi_daxugo_harem_menu_burwar_m8_cf
+			set_country_flag = anbi_daxugo_harem_menu_burwar_m8_cf
+			clr_country_flag = anbi_daxugo_harem_stability_autonomy_grant_cf
+			set_country_flag = anbi_daxugo_harem_stability_autonomy_grant_cf
+			clr_country_flag = anbi_daxugo_harem_stability_riot_suppression_cf
+			set_country_flag = anbi_daxugo_harem_stability_riot_suppression_cf
+			clr_country_flag = anbi_daxugo_harem_stability_northern_exile_cf
+			set_country_flag = anbi_daxugo_harem_stability_northern_exile_cf
+			clr_country_flag = anbi_daxugo_harem_stability_eunuch_oversight_cf
+			set_country_flag = anbi_daxugo_harem_stability_eunuch_oversight_cf
+			clr_country_flag = anbi_daxugo_harem_stability_trade_charter_cf
+			set_country_flag = anbi_daxugo_harem_stability_trade_charter_cf
+			clr_country_flag = anbi_daxugo_harem_stability_guard_promotion_cf
+			set_country_flag = anbi_daxugo_harem_stability_guard_promotion_cf
+			clr_country_flag = anbi_daxugo_harem_stability_corruption_probe_cf
+			set_country_flag = anbi_daxugo_harem_stability_corruption_probe_cf
+			clr_country_flag = anbi_daxugo_harem_stability_terror_bird_purge_cf
+			set_country_flag = anbi_daxugo_harem_stability_terror_bird_purge_cf
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

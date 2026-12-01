@@ -1,0 +1,24 @@
+guiTypes = {
+	windowType = {
+		name = "anbi_daxugo_pleasure_panel"
+		size = { x = 300 y = 110 }
+		backGround = ""
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+
+		# 引擎按名查找 power 拉条与外框，结构与血卡怀疑度面板（anbi_doubt_count.gui）同构
+		iconType = {
+			name = "government_power_bar"
+			spriteType = "GFX_anbi_daxugo_pleasure_bar"
+			position = { x = 24 y = 70 }
+		}
+
+		iconType = {
+			name = "government_power_bar_frame"
+			spriteType = "GFX_anbi_daxugo_pleasure_frame"
+			alwaystransparent = yes
+			position = { x = 8 y = 21 }
+		}
+	}
+}

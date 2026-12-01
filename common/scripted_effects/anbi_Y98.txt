@@ -1,3 +1,4 @@
+# 本文件的设计说明/改动记录已迁出：skill eu4-mod-dev/references/comment-archive.md §8
 Y98_laker_is_over = {
 	5226 = {
 		cede_province = ROOT
@@ -115,6 +116,30 @@ anbi_y98_wumou_test_effect = {
 			}
 			clr_country_flag = anbi_y98_wumou_test_battle_cooldown
 			set_country_flag = anbi_y98_wumou_test_battle_cooldown
+		}
+	}
+}
+
+# → 说明见 skill: eu4-mod-dev/references/comment-archive.md §8.1
+anbi_facestealer_full_removal_effect = {
+	custom_tooltip = anbi_facestealer_full_removal_tt
+	hidden_effect = {
+		if = {
+			limit = { has_province_modifier = facestealer_3 }
+			remove_province_modifier = facestealer_3
+			clr_province_flag = province_has_facestealer
+			owner = { change_variable = { which = FacestealerKillCount value = 1 } }
+		}
+		else = {
+			subtract_facestealer_effect = yes
+			if = {
+				limit = { has_province_modifier = facestealer_2 }
+				subtract_facestealer_effect = yes
+			}
+			if = {
+				limit = { has_province_modifier = facestealer_1 }
+				subtract_facestealer_effect = yes
+			}
 		}
 	}
 }

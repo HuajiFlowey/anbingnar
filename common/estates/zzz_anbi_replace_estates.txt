@@ -38,6 +38,7 @@ estate_nobles = {
 		anbi_merfolk_lizardfolk_land_army
 		anbi_merfolk_halfling_land_army
 		anbi_daxugo_waiqi_harem_privilege 
+		anbi_daxugo_harem_actions_privilege
 	}
 	custom_name = {
 		desc = anbi_daxugo_harem_waiqi_name

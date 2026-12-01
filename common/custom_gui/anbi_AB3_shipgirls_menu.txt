@@ -1,0 +1,318 @@
+# 人鱼「舰船少女计划」菜单 —— custom_gui
+# 入口：任务 anbi_merfolk_up_and_down 置 anbi_merfolk_shipgirl_reserach_menu_cf；tab / 决议调用 anbi_AB3_shipgirl_menu_open
+# 研发结算仍在 common/scripted_effects/anbi_AB3.txt 的 anbi_merfolk_research_effect（本文件只换壳）
+
+custom_window = {
+	name = anbi_AB3_shipgirls_parent
+	potential = {
+		has_country_flag = anbi_merfolk_shipgirl_reserach_menu_cf
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		# 兜底：与血卡两个面板同位置，异常态下让血卡先渲染，避免两层叠在一起
+		NOT = { AND = { has_country_flag = food_menu_GUI_open has_country_flag = anbi_AB1_food_panel_open } }
+		NOT = { AND = { has_country_flag = anbi_ab1_the_castanor_development_menu_open has_country_flag = anbi_AB1_escan_panel_open } }
+	}
+}
+
+custom_button = {
+	name = anbi_AB3_shipgirl_tab
+	potential = {
+		has_country_flag = anbi_merfolk_shipgirl_reserach_menu_cf
+		NOT = { has_country_flag = anbi_AB3_shipgirl_panel_open }
+	}
+	trigger = { always = yes }
+	effect = {
+		hidden_effect = { anbi_AB3_shipgirl_menu_open = yes }
+	}
+	tooltip = anbi_merfolk_menu_tab_tt
+}
+
+custom_button = {
+	name = anbi_AB3_shipgirl_close
+	potential = { has_country_flag = anbi_AB3_shipgirl_panel_open }
+	trigger = { always = yes }
+	effect = {
+		hidden_effect = { anbi_AB3_shipgirl_menu_close = yes }
+	}
+	tooltip = anbi_merfolk_menu_close_tt
+}
+
+# ---------- 顶部四项投入的当前值 ----------
+custom_text_box = {
+	name = anbi_merfolk_val_tech
+	potential = { has_country_flag = anbi_AB3_shipgirl_panel_open }
+}
+custom_text_box = {
+	name = anbi_merfolk_val_cash
+	potential = { has_country_flag = anbi_AB3_shipgirl_panel_open }
+}
+custom_text_box = {
+	name = anbi_merfolk_val_sailors
+	potential = { has_country_flag = anbi_AB3_shipgirl_panel_open }
+}
+custom_text_box = {
+	name = anbi_merfolk_val_power
+	potential = { has_country_flag = anbi_AB3_shipgirl_panel_open }
+}
+
+# ---------- 当前研究速率 / 当前阶段进度 ----------
+custom_text_box = {
+	name = anbi_merfolk_val_speed
+	potential = { has_country_flag = anbi_AB3_shipgirl_panel_open }
+}
+custom_text_box = {
+	name = anbi_merfolk_val_progress
+	potential = { has_country_flag = anbi_AB3_shipgirl_panel_open }
+}
+
+# ---------- 四个阶段的状态（同槽三态互斥，名称即本地化键） ----------
+custom_text_box = {
+	name = anbi_merfolk_stage_theory_complete
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		has_country_flag = anbi_merfolk_ShipGirlsTheory_complete
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_theory_doing
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		has_country_flag = anbi_merfolk_ShipGirlsTheory_doing
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_theory_none
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		NOT = { has_country_flag = anbi_merfolk_ShipGirlsTheory_complete }
+		NOT = { has_country_flag = anbi_merfolk_ShipGirlsTheory_doing }
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_hull_complete
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		has_country_flag = anbi_merfolk_ShipGirlsHull_complete
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_hull_doing
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		has_country_flag = anbi_merfolk_ShipGirlsHull_doing
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_hull_none
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		NOT = { has_country_flag = anbi_merfolk_ShipGirlsHull_complete }
+		NOT = { has_country_flag = anbi_merfolk_ShipGirlsHull_doing }
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_brain_complete
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		has_country_flag = anbi_merfolk_ShipGirlsBrain_complete
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_brain_doing
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		has_country_flag = anbi_merfolk_ShipGirlsBrain_doing
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_brain_none
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		NOT = { has_country_flag = anbi_merfolk_ShipGirlsBrain_complete }
+		NOT = { has_country_flag = anbi_merfolk_ShipGirlsBrain_doing }
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_water_complete
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		has_country_flag = anbi_merfolk_ShipGirlsIntoWater_complete
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_water_doing
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		has_country_flag = anbi_merfolk_ShipGirlsIntoWater_doing
+	}
+}
+custom_text_box = {
+	name = anbi_merfolk_stage_water_none
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		NOT = { has_country_flag = anbi_merfolk_ShipGirlsIntoWater_complete }
+		NOT = { has_country_flag = anbi_merfolk_ShipGirlsIntoWater_doing }
+	}
+}
+
+# ---------- 底部说明（复用原事件说明文案） ----------
+custom_text_box = {
+	name = anbi_merfolk_shipgirls_tt2
+	potential = { has_country_flag = anbi_AB3_shipgirl_panel_open }
+}
+
+# ---------- 四个投入按钮：同槽 e/g/d 三态互斥 ----------
+# 科研投入：g = 可投入；d = 研发投入 buff 生效中（10 年冷却，不可点）
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_tech_g
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		NOT = { has_country_modifier = anbi_merfolk_shipgirls_tech_investment_buff }
+	}
+	trigger = {
+		NOT = { has_country_modifier = anbi_merfolk_shipgirls_tech_investment_buff }
+	}
+	effect = {
+		anbi_AB3_shipgirl_invest_tech = yes
+	}
+	tooltip = anbi_merfolk_btn_tech_tt
+}
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_tech_d
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		has_country_modifier = anbi_merfolk_shipgirls_tech_investment_buff
+	}
+	trigger = { always = no }
+	effect = { }
+	tooltip = anbi_merfolk_shipgirls_tech_investmen_tt
+}
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_tech_e
+	potential = { always = no }
+	trigger = { always = no }
+	effect = { }
+	tooltip = anbi_merfolk_btn_tech_tt
+}
+
+# 物资投入：g = 可投入；e = 国库为负 / 贷款已满
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_cash_g
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		treasury = 0
+		NOT = { num_of_loans = 10 }
+	}
+	trigger = {
+		treasury = 0
+		NOT = { num_of_loans = 10 }
+	}
+	effect = {
+		anbi_AB3_shipgirl_invest_cash = yes
+	}
+	tooltip = anbi_merfolk_btn_cash_tt
+}
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_cash_e
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		NOT = {
+			AND = {
+				treasury = 0
+				NOT = { num_of_loans = 10 }
+			}
+		}
+	}
+	trigger = { always = no }
+	effect = { }
+	tooltip = anbi_merfolk_shipgirls_cash_investment_tt
+}
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_cash_d
+	potential = { always = no }
+	trigger = { always = no }
+	effect = { }
+	tooltip = anbi_merfolk_btn_cash_tt
+}
+
+# 人力投入：g = 可投入；e = 人力 / 水手不足
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_sailors_g
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		manpower = 10
+		sailors = 10000
+	}
+	trigger = {
+		manpower = 10
+		sailors = 10000
+	}
+	effect = {
+		anbi_AB3_shipgirl_invest_sailors = yes
+	}
+	tooltip = anbi_merfolk_btn_sailors_tt
+}
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_sailors_e
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		NOT = {
+			AND = {
+				manpower = 10
+				sailors = 10000
+			}
+		}
+	}
+	trigger = { always = no }
+	effect = { }
+	tooltip = anbi_merfolk_shipgirls_sailors_investment_tt
+}
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_sailors_d
+	potential = { always = no }
+	trigger = { always = no }
+	effect = { }
+	tooltip = anbi_merfolk_btn_sailors_tt
+}
+
+# 点数投入：g = 可投入；e = 任意点数为负
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_power_g
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		adm_power = 0
+		dip_power = 0
+		mil_power = 0
+	}
+	trigger = {
+		adm_power = 0
+		dip_power = 0
+		mil_power = 0
+	}
+	effect = {
+		anbi_AB3_shipgirl_invest_power = yes
+	}
+	tooltip = anbi_merfolk_btn_power_tt
+}
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_power_e
+	potential = {
+		has_country_flag = anbi_AB3_shipgirl_panel_open
+		NOT = {
+			AND = {
+				adm_power = 0
+				dip_power = 0
+				mil_power = 0
+			}
+		}
+	}
+	trigger = { always = no }
+	effect = { }
+	tooltip = anbi_merfolk_shipgirls_power_investment_tt
+}
+custom_button = {
+	name = anbi_AB3_shipgirl_btn_power_d
+	potential = { always = no }
+	trigger = { always = no }
+	effect = { }
+	tooltip = anbi_merfolk_btn_power_tt
+}

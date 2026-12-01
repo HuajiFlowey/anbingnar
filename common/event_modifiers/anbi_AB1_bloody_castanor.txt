@@ -420,3 +420,8 @@ anbi_AB1_great_war_craze = {
 	extra_manpower_at_religious_war = yes
 	land_attrition = -1
 }
+
+anbi_ab1_wartime_ally_we = {
+	war_exhaustion = 0.09
+	war_exhaustion_cost = 10
+}

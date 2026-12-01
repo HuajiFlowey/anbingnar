@@ -181,7 +181,6 @@ country_event = {
 		set_ruler_flag = ruinborn_ruler
 	}
 }
-#开始迁移
 country_event = {
 	id = anbi_merfolk.5
 	title = anbi_merfolk.5.t
@@ -1323,7 +1322,6 @@ country_event = {
 		change_government_reform_progress = -100		
 	}
 }
-#deepseek的进步提供了极其优秀的文本，迁移27至上方。
 
 ##光复战争（100）
 #超事件

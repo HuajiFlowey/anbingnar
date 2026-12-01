@@ -19,12 +19,10 @@ anbi_daxugo_waiqi_harem_privilege = {
 	on_granted = {
 		custom_tooltip = anbi_daxugo_waiqi_harem_privilege_ct
 		scaling_with_influence_privilege_tooltip = { estate_privilege = anbi_daxugo_waiqi_harem_privilege }
-		scaling_with_influence_privilege_tooltip_one_modifier = { estate_privilege = anbi_daxugo_waiqi_harem_privilege }
 	}
 	on_revoked = {
 		custom_tooltip = anbi_daxugo_waiqi_harem_privilege_ct
 		scaling_with_influence_privilege_tooltip = { estate_privilege = anbi_daxugo_waiqi_harem_privilege }
-		scaling_with_influence_privilege_tooltip_one_modifier = { estate_privilege = anbi_daxugo_waiqi_harem_privilege }
 	}
 	influence_scaled_conditional_modifier = {
 		is_bad = yes
@@ -38,16 +36,6 @@ anbi_daxugo_waiqi_harem_privilege = {
 			nobles_loyalty_modifier = -0.1
 			min_autonomy = 0.1
 			min_autonomy_in_territories = 0.1
-		}
-	}
-	influence_scaled_conditional_modifier = {
-		is_bad = yes
-		modifier = {
-			yearly_corruption = 0.2
-			global_autonomy = 0.1
-			global_tax_modifier = -0.25
-			global_tax_income = -60
-			global_unrest = -2
 		}
 	}
 	influence_scaled_conditional_modifier = {
@@ -98,6 +86,396 @@ anbi_daxugo_waiqi_harem_privilege = {
 			land_morale = 0.15
 			cavalry_shock = 0.6
 			global_manpower = 50
+		}
+	}
+	ai_will_do = { factor = 0 }
+}
+anbi_daxugo_harem_actions_privilege = {
+	icon = privilege_royal_marriage
+	max_absolutism = 0
+	loyalty = 0
+	influence = 0
+	is_valid = {
+		has_reform = anbi_daxugo_harem_reform
+	}
+	can_select = {
+		always = no
+	}
+	can_revoke = {
+		always = no
+	}
+	on_granted = {
+		custom_tooltip = anbi_daxugo_harem_actions_privilege_ct
+		scaling_with_influence_privilege_tooltip = { estate_privilege = anbi_daxugo_harem_actions_privilege }
+		scaling_with_influence_privilege_tooltip_one_modifier = { estate_privilege = anbi_daxugo_harem_actions_privilege }
+	}
+	on_revoked = {
+		custom_tooltip = anbi_daxugo_harem_actions_privilege_ct
+		scaling_with_influence_privilege_tooltip = { estate_privilege = anbi_daxugo_harem_actions_privilege }
+		scaling_with_influence_privilege_tooltip_one_modifier = { estate_privilege = anbi_daxugo_harem_actions_privilege }
+	}
+	influence_scaled_conditional_modifier = {
+		is_bad = yes
+		modifier = {
+			yearly_corruption = 0.2
+			global_autonomy = 0.1
+			global_tax_modifier = -0.25
+			global_tax_income = -60
+			global_unrest = -2
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_kai_m3_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_kai_m3_cf days = 1095 } }
+		}
+		modifier = {
+			spy_network_construction = 0.10
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_tanxiang_m3_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_tanxiang_m3_cf days = 1095 } }
+		}
+		modifier = {
+			global_trade_power = 0.10
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_jinan_m3_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_jinan_m3_cf days = 1825 } }
+		}
+		modifier = {
+			colonist_placement_chance = 0.25
+			free_land_leader_pool = 1
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_khet_m3_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_khet_m3_cf days = 3650 } }
+		}
+		modifier = {
+			goods_produced_modifier = 0.10
+			global_tax_modifier = 0.10
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_burwar_m3_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_burwar_m3_cf days = 3650 } }
+		}
+		modifier = {
+			discipline = 0.10
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_kai_m4_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_kai_m4_cf days = 1095 } }
+		}
+		modifier = {
+			technology_cost = -0.05
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_tanxiang_m4_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_tanxiang_m4_cf days = 730 } }
+		}
+		modifier = {
+			own_territory_dice_roll_bonus = 1
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_jinan_m4_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_jinan_m4_cf days = 1825 } }
+		}
+		modifier = {
+			development_cost = -0.05
+			land_attrition = -0.25
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_rahen_m4_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_rahen_m4_cf days = 1825 } }
+		}
+		modifier = {
+			culture_conversion_cost = -0.10
+			culture_conversion_time = -0.10
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_khet_m4_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_khet_m4_cf days = 3650 } }
+		}
+		modifier = {
+			development_cost = -0.10
+			build_time = -0.20
+			global_prosperity_growth = 0.75
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_burwar_m4_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_burwar_m4_cf days = 3650 } }
+		}
+		modifier = {
+			missionaries = 1
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_kai_m5_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_kai_m5_cf days = 1095 } }
+		}
+		modifier = {
+			vassal_income = 0.10
+			liberty_desire = -10
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_tanxiang_m5_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_tanxiang_m5_cf days = 1825 } }
+		}
+		modifier = {
+			development_cost = -0.05
+			land_attrition = -0.25
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_jinan_m5_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_jinan_m5_cf days = 1095 } }
+		}
+		modifier = {
+			mages_monthly_experience = 0.5
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_rahen_m5_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_rahen_m5_cf days = 1095 } }
+		}
+		modifier = {
+			cavalry_cost = -0.10
+			cavalry_power = 0.10
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_khet_m5_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_khet_m5_cf days = 3650 } }
+		}
+		modifier = {
+			global_unrest = -2
+			yearly_absolutism = 2
+			monthly_autonomy_change = -0.1
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_burwar_m5_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_burwar_m5_cf days = 3650 } }
+		}
+		modifier = {
+			movement_speed = 0.20
+			land_leader_maneuver = 2
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_jiangyin_trade_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_jiangyin_trade_cf days = 1095 } }
+		}
+		modifier = {
+			trade_efficiency = 0.12
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_kai_m6_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_kai_m6_cf days = 1095 } }
+		}
+		modifier = {
+			build_cost = -0.05
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_tanxiang_m6_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_tanxiang_m6_cf days = 730 } }
+		}
+		modifier = {
+			monthly_anbi_daxugo_pleasure = 0.75
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_jinan_m6_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_jinan_m6_cf days = 1825 } }
+		}
+		modifier = {
+			range = 1
+			colonial_range = 1
+			global_settler_increase = 20
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_rahen_m6_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_rahen_m6_cf days = 1095 } }
+		}
+		modifier = {
+			merchants = 1
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_khet_m6_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_khet_m6_cf days = 3650 } }
+		}
+		modifier = {
+			attrition_for_enemies = 2
+			garrison_size = 0.25
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_burwar_m6_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_burwar_m6_cf days = 3650 } }
+		}
+		modifier = {
+			governing_capacity_modifier = 0.25
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_nanyue_goods_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_nanyue_goods_cf days = 1095 } }
+		}
+		modifier = {
+			production_efficiency = 0.18
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_kai_m7_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_kai_m7_cf days = 1095 } }
+		}
+		modifier = {
+			defensiveness = 0.10
+			siege_ability = 0.05
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_tanxiang_m7_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_tanxiang_m7_cf days = 1095 } }
+		}
+		modifier = {
+			mercenary_cost = -0.05
+			mercenary_discipline = 0.05
+			merc_maintenance_modifier = -0.10
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_rahen_m7_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_rahen_m7_cf days = 1095 } }
+		}
+		modifier = {
+			trade_company_investment_cost = -0.10
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_khet_m7_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_khet_m7_cf days = 3650 } }
+		}
+		modifier = {
+			monthly_anbi_daxugo_pleasure = 1
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_burwar_m7_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_burwar_m7_cf days = 3650 } }
+		}
+		modifier = {
+			extra_manpower_at_religious_war = yes
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_beiling_mage_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_beiling_mage_cf days = 730 } }
+		}
+		modifier = {
+			mages_monthly_experience = 0.5
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_kai_m8_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_kai_m8_cf days = 1095 } }
+		}
+		modifier = {
+			mages_estate_experience_mod = 0.1
+			mages_ruler_experience_mod = 0.1
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_tanxiang_m8_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_tanxiang_m8_cf days = 3650 } }
+		}
+		modifier = {
+			trade_steering = 0.25
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_jinan_m8_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_jinan_m8_cf days = 3650 } }
+		}
+		modifier = {
+			colonists = 1
+			global_tax_income = -120
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_rahen_m8_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_rahen_m8_cf days = 3650 } }
+		}
+		modifier = {
+			global_missionary_strength = 0.03
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_khet_m8_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_khet_m8_cf days = 3650 } }
+		}
+		modifier = {
+			war_exhaustion = -0.1
+			years_of_separatism = -10
+		}
+	}
+	conditional_modifier = {
+		trigger = {
+			has_country_flag = anbi_daxugo_harem_menu_burwar_m8_cf
+			NOT = { had_country_flag = { flag = anbi_daxugo_harem_menu_burwar_m8_cf days = 3650 } }
+		}
+		modifier = {
+			administrative_efficiency = 0.05
 		}
 	}
 	ai_will_do = { factor = 0 }

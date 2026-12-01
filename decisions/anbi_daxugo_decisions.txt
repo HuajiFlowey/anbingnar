@@ -205,7 +205,7 @@ country_decisions = {
 				duration = -1
 			}
 			country_event = {
-				id = anbi_daxugo.44444 days = 5
+				id = anbi_daxugo.0 days = 5
 			}
 		}
 	}
@@ -325,7 +325,7 @@ country_decisions = {
 				tooltip = anbi_y98_wumou_test_battle_ctt
 				check_variable = {
 					which = anbi_y98_wumou_test_battle
-					value = 25
+					value = 5
 				}
 			}
 			num_of_owned_provinces_with = {

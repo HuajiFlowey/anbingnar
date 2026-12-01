@@ -1,33 +1,4 @@
 country_decisions = {
-	#做饭
-	AB1_food_menus = {
-		color = { 139 0 0 }
-		major = yes
-		potential = {
-			has_country_flag = food_menu_GUI_open
-			NOT = {
-				has_country_flag = food_menu_GUI_not_close
-			}
-		}
-		allow = {
-			custom_trigger_tooltip = {
-				tooltip = AB1_food_menus_ctt
-				always = yes
-			}
-		}
-		effect = {
-			custom_tooltip = AB1_food_menus_ct
-			hidden_effect = {
-				country_event = {
-					id = GUI_anbi_food.1
-				}
-				set_country_flag = food_menu_GUI_not_close
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
 	AB1_development_menu = {
 		color = { 139 0 0 }
 		major = yes
@@ -44,11 +15,9 @@ country_decisions = {
 			}
 		}
 		effect = {
+# 不触发事件：置旗，由 custom_gui 的 tab（anbi_AB1_escan_project_tab）接管
 			custom_tooltip = AB1_development_menu_ct
 			hidden_effect = {
-				country_event = {
-					id = GUI_anbi_escan.1
-				}
 				set_country_flag = anbi_ab1_the_castanor_development_menu_open
 			}
 		}

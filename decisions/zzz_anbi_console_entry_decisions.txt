@@ -1,0 +1,69 @@
+# ============================================================================
+# anbi_console_entry_decisions.txt —— 控制台「入口类」决议
+#
+# 与 anbi_console_decisions.txt 的分工：
+#   · 本文件只放「打开某个菜单 / 给入口旗」的决议 —— 纯导航，不改玩法状态
+#   · 状态类（解锁前置 / 重置 / 结项）留在 anbi_console_decisions.txt
+#
+# 顺序规则：欧陆风云 4 决议面板的顺序 = 决议在文件里的定义顺序，跨文件按文件名顺序。
+#   anbi_console_decisions < anbi_console_entry_decisions，所以「先给状态、再开面板」的顺序天然成立。
+#   新增决议请按此约定放置，不要打乱。
+
+country_decisions = {
+
+	# ------------------------------------------------------------------------
+	# 1. 打开卡斯塔诺发展计划（埃斯坎工程）菜单
+	# ------------------------------------------------------------------------
+	anbi_console_open_escan = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			OR = { tag = AB1 tag = AB2 }
+		}
+		allow = { always = yes }
+		effect = {
+			set_country_flag = anbi_ab1_the_castanor_development_menu_open
+			anbi_AB1_menu_open_project = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ------------------------------------------------------------------------
+	# 2. 打开血卡「怪物料理烹饪」菜单（补入口旗与烹饪特权所需旗）
+	# ------------------------------------------------------------------------
+	anbi_console_open_food = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			OR = { tag = AB1 tag = AB2 }
+		}
+		allow = { always = yes }
+		effect = {
+			set_country_flag = AB1_panzer_bloodtooth_cf
+			set_country_flag = food_menu_GUI_open
+			anbi_AB1_menu_open_food = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ------------------------------------------------------------------------
+	# 3. 打开大徐后宫菜单（补后宫改革与菜单旗）
+	# ------------------------------------------------------------------------
+	anbi_console_open_harem = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			OR = { tag = Y91 tag = Y98 }
+		}
+		allow = { always = yes }
+		effect = {
+			if = {
+				limit = { NOT = { has_reform = anbi_daxugo_harem_reform } }
+				add_government_reform = anbi_daxugo_harem_reform
+			}
+			set_country_flag = anbi_daxugo_harem_open_menu_cf
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+}

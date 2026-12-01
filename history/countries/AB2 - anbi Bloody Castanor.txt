@@ -10,4 +10,12 @@ capital = 833
 
 add_army_tradition = 30
 
-1000.1.1 = { set_estate_privilege = estate_mages_organization_guilds }
+1000.1.1 = {
+	set_estate_privilege = estate_mages_organization_guilds
+
+	# 怪物料理菜单直接读 [Root.FoodResearchV.GetValue]，不初始化会显示成空白
+	set_variable = {
+		which = FoodResearchV
+		value = 0
+	}
+}

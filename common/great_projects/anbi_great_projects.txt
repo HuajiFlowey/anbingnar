@@ -571,14 +571,14 @@ anbi_balkhangfa_palace = {
 	can_use_modifiers_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
 	can_upgrade_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
@@ -746,7 +746,7 @@ anbi_temple_of_undying_flame = {
 		has_province_modifier = temple_complex
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 		custom_trigger_tooltip = {
 			tooltip = has_owner_religion_tt
@@ -763,7 +763,7 @@ anbi_temple_of_undying_flame = {
 		hidden_trigger = { owner = { ai = no } }
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 		custom_trigger_tooltip = {
 			tooltip = has_owner_religion_tt
@@ -900,7 +900,10 @@ anbi_temple_of_undying_flame = {
 			hidden_effect = {
 				province_event = { id = spirits.1001 }
 			}
-						
+			5214 = {
+				remove_province_modifier = facestealer_3
+				add_permanent_province_modifier = { name = facestealer_2 duration = -1 }
+			}
 		}
 	}
 }
@@ -930,14 +933,14 @@ anbi_oracle_mountain = {
 	can_use_modifiers_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
 	can_upgrade_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
@@ -1087,14 +1090,14 @@ anbi_jiangliubao = {
 	can_use_modifiers_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
 	can_upgrade_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
@@ -1189,11 +1192,6 @@ anbi_jiangliubao = {
 		}
 
 		on_upgraded = {
-			if = {
-				limit = { owner = { NOT = { has_government_attribute = is_in_xia } } }
-				custom_tooltip = jiangliubao_t2_tt
-				hidden_effect = { owner = { choose_new_xia_path = { path = 4559 } } }
-			}
 						
 		}
 	}
@@ -1261,14 +1259,14 @@ anbi_godswall = {
 	can_use_modifiers_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
 	can_upgrade_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
@@ -1396,7 +1394,10 @@ anbi_godswall = {
 		}
 
 		on_upgraded = {
-							
+			add_great_project = {
+				type = godswall_tunnel
+				instant = yes
+			}
 		}
 		
 		conditional_modifier = {
@@ -1432,14 +1433,14 @@ anbi_bim_lau_necropolis = {
 	can_use_modifiers_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
 	can_upgrade_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
@@ -1629,14 +1630,14 @@ anbi_golden_palace = {
 	can_use_modifiers_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
 	can_upgrade_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
@@ -1827,14 +1828,14 @@ anbi_hall_of_endless_debate = {
 	can_use_modifiers_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
 	can_upgrade_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
@@ -1991,14 +1992,14 @@ anbi_the_resurgence_huangke_a = {
 	can_use_modifiers_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
 	can_upgrade_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
@@ -2180,14 +2181,14 @@ anbi_the_resurgence_huangke_b = {
 	can_use_modifiers_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
 	can_upgrade_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 		
 	}
@@ -2370,14 +2371,14 @@ anbi_the_resurgence_huangke_c = {
 	can_use_modifiers_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
 	can_upgrade_trigger = {
 		owner = {
 			religion = zhengdao_path
-			tag = Z65
+			tag = AB5
 		}
 	}
 
@@ -2886,6 +2887,2478 @@ anbi_merfolk_landpalace = {	#Rayavhashapal
 					}
 				}
 			}			
+		}
+	}
+}
+
+#后宫工程新建奇观（2026-11-21）
+anbi_daxugo_the_red_citadel = {
+	start = 4844	#Emgolu
+	date = 2000.01.01
+
+	can_be_moved = no
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	keep_trigger = {
+		always = yes
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			local_build_cost = -0.05
+		}
+
+		area_modifier = {
+		}
+
+		region_modifier = {
+		}
+
+		country_modifiers = {
+		}
+
+		on_upgraded = {
+			owner = {
+				accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 }
+				country_event = { id = flavor_beiklings.310 }
+			}
+			custom_tooltip = red_citadel_homeland_dev_1.tt
+			hidden_effect =  {
+				owner = {
+					every_owned_province = {
+						limit = { 
+							province_group = beikling_homeland_provinces
+							NOT = { 
+								OR = {
+									has_province_modifier = beikling_homeland_extra_dev_1 
+									has_province_modifier = beikling_homeland_extra_dev_2 
+									has_province_modifier = beikling_homeland_extra_dev_3 
+								}
+							}
+						}
+						add_province_modifier = {
+							name = beikling_homeland_extra_dev_1
+							duration = -1
+						}
+					}
+				}
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			local_build_cost = -0.15
+		}
+
+		area_modifier = {
+		}
+		
+		region_modifier = {
+		}
+
+		country_modifiers = {
+			governing_capacity_modifier = 0.05
+		}
+
+		on_upgraded = {
+			owner = { 
+				accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 }
+				country_event = { id = flavor_beiklings.311 }
+			}
+			custom_tooltip = red_citadel_homeland_dev_2.tt
+			hidden_effect =  {
+				owner = {
+					every_owned_province = {
+						limit = { 
+							province_group = beikling_homeland_provinces
+							NOT = { 
+								OR = {
+									has_province_modifier = beikling_homeland_extra_dev_2 
+									has_province_modifier = beikling_homeland_extra_dev_3 
+								}
+							}
+						}
+						remove_province_modifier = beikling_homeland_extra_dev_1
+						add_province_modifier = {
+							name = beikling_homeland_extra_dev_2
+							duration = -1
+						}
+					}
+				}
+			}
+						
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		province_modifiers = {
+			local_build_cost = -0.25
+		}
+
+		area_modifier = {
+		}
+		
+		region_modifier = {
+		}
+
+		country_modifiers = {
+			governing_capacity_modifier = 0.1
+		}
+
+		on_upgraded = {
+			owner = { 
+				accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 }
+				country_event = { id = flavor_beiklings.312 } 
+			}
+			
+			custom_tooltip = red_citadel_homeland_dev_3.tt
+
+			custom_tooltip = the_red_citadel_extra_dev.tt
+			hidden_effect =  {
+				owner = {
+					every_owned_province = {
+						limit = { 
+							province_group = beikling_homeland_provinces 
+							NOT = { has_province_modifier = beikling_homeland_extra_dev_3 }
+						}
+						remove_province_modifier = beikling_homeland_extra_dev_2
+						add_province_modifier = {
+							name = beikling_homeland_extra_dev_3
+							duration = -1
+						}
+					}
+					set_country_flag = the_red_citadel_extra_dev 
+				}
+			}
+		}
+	}
+}
+
+anbi_daxugo_bim_lau_necropolis = {
+	start = 4565	#Bim Lau
+
+	date = 2000.01.01
+
+	time = {
+		months = 120
+	}
+
+	build_cost = 1500
+
+	can_be_moved = no
+
+	starting_tier = 0
+
+	type = monument
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	keep_trigger = {
+		always = yes
+	}
+	build_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+
+		}
+
+		area_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_defensiveness = 0.25
+		}
+
+		region_modifier = {
+			
+		}
+
+		country_modifiers = {
+			prestige_decay = -0.005
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+			custom_tooltip = bim_lau_spirit_update_monument_tt
+			hidden_effect = {
+				4565 = {
+					change_variable = {
+						which = BimLauTombPower
+						value = 25
+					}
+					change_variable = {
+						which = BimLauTombOpulence
+						value = 25
+					}
+				}
+				bim_lau_spirit_power = yes
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_defensiveness = 0.25
+		}
+
+		region_modifier = {
+			local_hostile_movement_speed = -0.1
+		}
+
+		country_modifiers = {
+			prestige_decay = -0.01
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+			custom_tooltip = bim_lau_spirit_update_monument_tt
+			hidden_effect = {
+				4565 = {
+					change_variable = {
+						which = BimLauTombPower
+						value = 25
+					}
+					change_variable = {
+						which = BimLauTombOpulence
+						value = 25
+					}
+				}
+				bim_lau_spirit_power = yes
+			}
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		province_modifiers = {
+			local_defender_dice_roll_bonus = 1
+		}
+
+		area_modifier = {
+			local_defensiveness = 0.25
+		}
+
+		region_modifier = {
+			local_garrison_size = 0.20
+			local_hostile_movement_speed = -0.2
+		}
+
+		country_modifiers = {
+			prestige_decay = -0.015
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+			custom_tooltip = bim_lau_spirit_update_monument_tt
+			hidden_effect = {
+				4565 = {
+					change_variable = {
+						which = BimLauTombPower
+						value = 25
+					}
+					change_variable = {
+						which = BimLauTombOpulence
+						value = 25
+					}
+				}
+				bim_lau_spirit_power = yes
+			}
+		}
+	}
+}
+
+anbi_daxugo_tabai_spirit_palace = {
+	start = 4801 #Dithmurpua
+	date = 2000.01.01
+	starting_tier = 1
+
+	type = monument
+	can_be_moved = no
+	build_cost = 0
+	time = { months = 0 }
+
+	can_use_modifiers_trigger = {
+	}
+	keep_trigger = {
+		always = yes
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+	build_trigger = {
+	}
+
+	tier_0 = {
+		upgrade_time = { months = 0 }
+		cost_to_upgrade = { factor = 0 }
+		province_modifiers = {}
+		area_modifier = {}
+		country_modifiers = {}
+		on_upgraded = {}
+	}
+
+	tier_1 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 1000 }
+		province_modifiers = {
+			trade_goods_size = 1
+			church_power_modifier = 0.05
+		}
+		area_modifier = {
+			local_development_cost = -0.1
+		}
+		region_modifier = {}
+		country_modifiers = {}
+		
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+			owner = {
+				define_advisor = {
+					type = artist
+					culture = risbeko
+					skill = 2
+					religion = mystic_accord
+					cost_multiplier = 0.5
+				}
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = { months = 180 }
+		cost_to_upgrade = { factor = 2500 }
+		province_modifiers = {
+			trade_goods_size = 1.5
+			church_power_modifier = 0.10
+		}
+		area_modifier = {
+			local_development_cost = -0.1
+		}
+		region_modifier = {
+		}
+		country_modifiers = {
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+			owner = {
+				define_advisor = {
+					type = artist
+					culture = risbeko
+					skill = 3
+					religion = mystic_accord
+					cost_multiplier = 0.5
+				}
+			}
+			custom_tooltip = tabai_spirit_palace_tt1
+			tooltip = {
+				add_province_modifier = {
+					name = haless_tabai_spirit_palace_celebrating_1
+					duration = 1095 #3 Years
+				}
+			}
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 5000 }
+		province_modifiers = {
+			trade_goods_size = 2
+			church_power_modifier = 0.15
+		}
+		area_modifier = {
+			local_development_cost = -0.15
+		}
+		region_modifier = {
+		}
+		country_modifiers = {
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+			owner = {
+				define_advisor = {
+					type = artist
+					culture = risbeko
+					skill = 4
+					religion = mystic_accord
+					cost_multiplier = 0.5
+				}
+			}
+			custom_tooltip = tabai_spirit_palace_tt1
+			tooltip = {
+				add_province_modifier = {
+					name = haless_tabai_spirit_palace_celebrating_2
+					duration = 1095 #3 Years
+				}
+			}
+			custom_tooltip = tabai_spirit_palace_tt2
+			tooltip = {
+				add_province_modifier = {
+					name = haless_tabai_spirit_palace
+					duration = -1
+				}
+			}
+			hidden_effect = {
+				owner = {
+					every_owned_province = {
+						limit = {
+							religion = mystic_accord
+							has_terrain = jungle
+						}
+						add_province_modifier = {
+							name = haless_tabai_spirit_palace
+							duration = -1
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+anbi_daxugo_takta_lupulan = {
+	start = 4710	#Candiraya
+
+	date = 2000.01.01
+
+	can_be_moved = no
+
+	starting_tier = 1
+
+	#project type
+	type = monument
+
+	build_trigger = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	keep_trigger = {
+		always = yes
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+
+		}
+
+		area_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.25
+		}
+
+		area_modifier = {
+			
+		}
+
+		region_modifier = {
+			
+		}
+
+		country_modifiers = {
+			church_power_modifier = 0.10
+			monthly_sri_baginda_power = 0.10
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_development_cost = -0.25
+		}
+
+		region_modifier = {
+			
+		}
+
+		country_modifiers = {
+			missionaries = 1
+			church_power_modifier = 0.15
+			monthly_sri_baginda_power = 0.15
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_development_cost = -0.35
+		}
+
+		region_modifier = {
+			
+		}
+
+		country_modifiers = {
+			missionaries = 1
+			church_power_modifier = 0.20
+			monthly_sri_baginda_power = 0.20
+		}
+
+		on_upgraded = {
+			if = {
+				limit = { 
+					owner = {  
+						religion = mystic_accord
+					} 
+				}
+				custom_tooltip = takta_lupulan_upgraded_festivals_tt
+			}
+			custom_tooltip = takta_lupulan_ruin_brenulan_tt
+			hidden_effect = {
+				owner = {
+					country_event = { id = mystic_accord_events.300 }
+				}
+			}
+		}
+	}
+}
+
+anbi_daxugo_sarisung_city = {
+	start = 4500	#Sarisung, shocker i know
+
+	date = 2000.01.01
+
+	time = {
+		months = 120
+	}
+	
+	build_cost = 1000
+
+	can_be_moved = no
+
+	starting_tier = 1
+
+	type = monument
+
+	# Conditions to build the project
+	build_trigger = {
+	}
+
+	# What happens when the project is built
+	on_built = {
+
+	}
+
+	# What happens when the project is destroyed
+	on_destroyed = {
+	}
+
+	# Conditions to use project
+	can_use_modifiers_trigger = {
+	}
+
+	# Conditions to upgrade project
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	# Conditions for if the project will be destroyed when conquered
+	keep_trigger = {
+		always = yes
+	}
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+
+		}
+
+		area_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.1
+			trade_goods_size_modifier = 0.1
+			local_tax_modifier = 0.1
+			local_production_efficiency = 0.1
+			local_manpower_modifier = 0.1
+		}
+
+		area_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			trade_goods_size_modifier = 0.15
+		}
+
+		area_modifier = {
+			local_development_cost = -0.2
+			local_tax_modifier = 0.1
+			local_production_efficiency = 0.1
+			local_manpower_modifier = 0.1
+			local_governing_cost = -0.10
+		}
+
+		region_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		province_modifiers = {
+			trade_goods_size_modifier = 0.2
+		}
+
+		area_modifier = {
+			local_development_cost = -0.3
+			local_tax_modifier = 0.25
+			local_production_efficiency = 0.25
+			local_manpower_modifier = 0.25
+			local_governing_cost = -0.25
+			allowed_num_of_manufactories = 1
+		}
+
+		region_modifier = {
+
+		}
+		
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+}
+
+anbi_daxugo_hall_of_endless_debate = {
+	start = 4435	#Rayavhashapal
+
+	date = 2000.01.01
+
+	time = {
+		months = 120
+	}
+
+	build_cost = 1500
+
+	can_be_moved = no
+
+	starting_tier = 1
+
+	type = monument
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	keep_trigger = {
+		always = yes
+	}
+	build_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+
+		}
+
+		area_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_institution_spread = 0.25
+		}
+
+		region_modifier = {
+			
+		}
+
+		country_modifiers = {
+			tolerance_heretic = 0.5
+			tolerance_heathen = 0.5
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_institution_spread = 0.50
+		}
+
+		region_modifier = {
+			
+		}
+
+		country_modifiers = {
+			tolerance_heretic = 0.5
+			tolerance_heathen = 0.5
+			free_adm_policy = 1
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+			owner = { change_government_reform_progress = 50 }
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		province_modifiers = {
+			
+		}
+		area_modifier = {
+			
+		}
+
+		region_modifier = {
+			local_institution_spread = 0.50
+		}
+
+		country_modifiers = {
+			tolerance_heretic = 1
+			tolerance_heathen = 1
+			possible_adm_policy = 1
+			free_adm_policy = 1
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+			owner = { change_government_reform_progress = 50 }
+		}
+	}
+}
+
+anbi_daxugo_holarohana = {
+	start = 4384		#Mindanana
+
+	date = 2000.01.01
+
+	time = {
+		months = 120
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	starting_tier = 1
+
+	#project type
+	type = monument
+
+	build_trigger = {
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	keep_trigger = {
+		always = yes
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.05
+		}
+
+		area_modifier = {
+		}
+		
+		region_modifier = {
+		}
+		
+		country_modifiers = {
+			overextension_impact_modifier = -0.2
+			ae_impact = -0.05
+		}
+
+		on_upgraded = {
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.1
+		}
+
+		area_modifier = {
+		}
+
+		region_modifier = {
+		}
+		
+		country_modifiers = {
+			overextension_impact_modifier = -0.2
+			ae_impact = -0.1
+			manpower_in_true_faith_provinces = 0.05
+		}
+		
+		on_upgraded = {
+			custom_tooltip = holarohana_tt1
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.2
+		}
+
+		area_modifier = {
+		}
+
+		region_modifier = {
+		}
+
+		country_modifiers = {
+			overextension_impact_modifier = -0.2
+			ae_impact = -0.1
+			manpower_in_true_faith_provinces = 0.15
+		}
+
+		on_upgraded = {
+			custom_tooltip = holarohana_tt2
+			owner = { accretive_path_gain_chi = { aspect = the_second_ascension category = adm amount = 100 } }
+			owner = { if = { limit = { has_reform = tsukqiao_throne_of_lies_reform } add_legitimacy = 10 } }
+		}
+	}
+}
+
+anbi_daxugo_bronze_dragon_academy = {
+	start = 466
+	date = 2000.01.01
+
+	time = { months = 120 }
+	build_cost = 0
+	can_be_moved = no
+	starting_tier = 0
+
+	type = monument
+
+	build_trigger = {
+	}
+
+	on_built = {}
+	on_destroyed = {}
+	keep_trigger = {
+		always = yes
+	}
+
+	can_use_modifiers_trigger = {
+	}
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	tier_0 = {
+		upgrade_time = { months = 0 }
+		cost_to_upgrade = { factor = 0 }
+		province_modifiers = {}
+		area_modifier = {}
+		region_modifier = {}
+		country_modifiers = {}
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 1000 }
+		province_modifiers = {}
+		area_modifier = {
+			local_manpower_modifier = 0.1
+		}
+		region_modifier = {}
+		country_modifiers = { 
+			siege_ability = 0.1
+		}
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 2500 }
+		province_modifiers = {}
+		area_modifier = {
+			local_manpower_modifier = 0.15
+		}
+		region_modifier = {}
+		country_modifiers = { 
+			siege_ability = 0.1
+			ahati_loyalty_modifier = 0.05
+		}
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = { months = 480 }
+		cost_to_upgrade = { factor = 5000 }
+		province_modifiers = {}
+		area_modifier = {
+			local_manpower_modifier = 0.2
+		}
+		region_modifier = {}
+		country_modifiers = { 
+			siege_ability = 0.15
+			ahati_loyalty_modifier = 0.1
+		}
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			custom_tooltip = bronze_dragon_academy_tooltip
+			hidden_effect = { owner = { add_country_modifier = { name = bronze_dragon_academy_modifier duration = -1 hidden = yes } } }
+		}
+	}
+}
+
+anbi_daxugo_koroshesh_library = {
+
+	start = 463 #koroshesh
+	
+	date = 2000.01.01
+
+	time = { months = 12 }
+
+	build_cost = 1
+
+	can_be_moved = no
+
+	starting_tier = 1
+
+	type = monument
+
+	on_built = {}
+
+	on_destroyed = {}
+
+	build_trigger = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+
+	keep_trigger = {
+		always = yes
+	}
+
+	tier_0 = {
+		upgrade_time = { months = 0 }
+
+		cost_to_upgrade = { factor = 0 }
+
+		province_modifiers = {}
+
+		area_modifier = {}
+
+		country_modifiers = {}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = { months = 120 }
+
+		cost_to_upgrade = { factor = 1000 }
+
+		province_modifiers = { 
+			institution_growth = 2
+		}
+
+		area_modifier = {}
+
+		country_modifiers = {
+			idea_cost = -0.025
+		}
+
+		#Samsumbat
+		conditional_modifier = {
+			tooltip_potential = {
+				owner = {
+					is_or_was_tag = { tag = F60 }
+				}
+			}
+			trigger = {
+				owner = {
+					mission_completed = F60_the_great_library
+				}
+			}
+			modifier = { advisor_cost = -0.05 }
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = { months = 120 }
+
+		cost_to_upgrade = { factor = 2500 }
+
+		province_modifiers = { 
+			institution_growth = 4
+		}
+
+		area_modifier = {}
+
+		country_modifiers = {
+			idea_cost = -0.05
+		}
+
+		#Samsumbat
+		conditional_modifier = {
+			tooltip_potential = {
+				owner = {
+					is_or_was_tag = { tag = F60 }
+				}
+			}
+			trigger = { 
+				owner = {
+					mission_completed = F60_the_great_library
+				}
+			}
+			modifier = { advisor_cost = -0.1 }
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes 
+			owner = {
+				change_innovativeness = 5
+				#Samsumbat
+				if = {
+					limit = {
+						is_or_was_tag = { tag = F60 }
+						mission_completed = F60_the_great_library
+					}
+					increase_magic_experience = { unmodified_amount = 100 }
+				}
+			}
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = { months = 120 }
+
+		cost_to_upgrade = { factor = 5000 }
+
+		province_modifiers = { 
+			institution_growth = 10
+		}
+
+		area_modifier = {}
+
+		country_modifiers = {
+			candidate_random_bonus = 1
+			idea_cost = -0.1
+		}
+
+		#Samsumbat
+		conditional_modifier = {
+			tooltip_potential = {
+				owner = {
+					is_or_was_tag = { tag = F60 }
+				}
+			}
+			trigger = { 
+				owner = {
+					mission_completed = F60_the_great_library
+				}
+			}
+			modifier = { advisor_cost = -0.15 }
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes 
+			owner = {
+				change_innovativeness = 10
+				#Samsumbat
+				if = {
+					limit = {
+						is_or_was_tag = { tag = F60 }
+						mission_completed = F60_the_great_library
+					}
+					increase_magic_experience = { unmodified_amount = 100 }
+				}
+			}
+		}
+	}
+}
+
+anbi_daxugo_elikhet_pyramid = {
+	start = 475
+	date = 2000.01.01
+
+	time = { months = 120 }
+	build_cost = 0
+	can_be_moved = no
+	starting_tier = 0
+
+	type = monument
+
+	build_trigger = {
+	}
+
+	on_built = {}
+	on_destroyed = {}
+	keep_trigger = {
+		always = yes
+	}
+
+	can_use_modifiers_trigger = {
+	}
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	tier_0 = {
+		upgrade_time = { months = 0 }
+		cost_to_upgrade = { factor = 0 }
+		province_modifiers = {}
+		area_modifier = {}
+		region_modifier = {}
+		country_modifiers = {}
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 1000 }
+		province_modifiers = {}
+		area_modifier = {}
+		region_modifier = { 
+			local_unrest = -1
+			local_autonomy = -0.05
+		}
+		country_modifiers = { 
+			imperial_mandate = 0.01 
+		}
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 2500 }
+		province_modifiers = {}
+		area_modifier = {}
+		region_modifier = { 
+			local_unrest = -2
+			local_autonomy = -0.1
+		}
+		country_modifiers = { 
+			imperial_mandate = 0.03
+			global_missionary_strength = 0.01
+		}
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = { months = 480 }
+		cost_to_upgrade = { factor = 5000 }
+		province_modifiers = {}
+		area_modifier = {}
+		region_modifier = { 
+			local_unrest = -3
+			local_autonomy = -0.15
+		}
+		country_modifiers = { 
+			imperial_mandate = 0.05
+			global_missionary_strength = 0.02
+		}
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			custom_tooltip = elikhet_pyramid_tooltip
+		}
+	}
+}
+
+anbi_daxugo_mount_lazzaward = {
+	start = 655	#Lawassar
+
+	date = 2000.01.01
+
+	time = {
+		months = 120
+	}
+
+	build_cost = 1000
+
+	can_be_moved = no
+
+	starting_tier = 1
+
+	#project type
+	type = monument
+
+	build_trigger = {
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	keep_trigger = {
+		always = yes
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		region_modifier = {
+		}
+
+		country_modifiers = {
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {	
+		}
+
+		area_modifier = {
+			trade_value_modifier = 0.1
+			allowed_num_of_buildings = 1
+		}
+
+		region_modifier = {
+		}
+
+		country_modifiers = {
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+		
+		cost_to_upgrade = {
+			factor = 2500
+		}
+		
+		province_modifiers = {
+		}
+
+		area_modifier = {
+			trade_value_modifier = 0.2
+			allowed_num_of_buildings = 1
+		}
+
+		region_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			if = {
+				limit = { owner = { NOT = { tag = F29 } } }
+				owner = {
+					country_event = {
+						id = bulwar_flavour.137
+						days = 1
+					}
+				}
+			}
+			if = {
+				limit = { owner = { tag = F78 } }
+				#conditional_modifier of artificers_capacity is invisible if there is no country_modifier, but would still have an effect. 
+				custom_tooltip = permanently_increases_our_artifice_points_by_5_tt
+			}
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+		
+		cost_to_upgrade = {
+			factor = 5000
+		}
+		
+		province_modifiers = {
+			allowed_num_of_manufactories = 1
+		}
+		
+		area_modifier = {
+			trade_value_modifier = 0.3
+			allowed_num_of_buildings = 1
+		}
+
+		region_modifier = {
+
+		}
+		
+		country_modifiers = {
+		}
+		
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			if = {
+				limit = { owner = { NOT = { tag = F29 } } }
+				custom_tooltip = mount_lazzaward_tt
+				hidden_effect = {
+					owner = {
+						set_country_flag = mount_lazzaward_mage_reward_flag
+						set_country_flag = mount_lazzaward_artificer_reward_flag
+						if = {
+							limit = { NOT = { is_subject_of = F29 } }
+							overlord = {
+								set_country_flag = mount_lazzaward_mage_reward_flag
+								set_country_flag = mount_lazzaward_artificer_reward_flag
+							}
+						}
+					}
+				}
+			}
+			if = {
+				limit = { owner = { tag = F78 } }
+				#conditional_modifier of artificers_capacity is invisible if there is no country_modifier, but would still have an effect. 
+				custom_tooltip = permanently_increases_our_artifice_points_by_10_tt
+			}
+		}
+	}
+}
+
+anbi_daxugo_quartz_cothon = {
+	start = 2925		#Arrtukerr/Daqalm
+
+	date = 2000.01.01
+
+	time = {
+		months = 120
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = {
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	keep_trigger = {
+		always = yes
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			local_ship_repair = 0.1 
+		}
+
+		area_modifier = {
+
+		}
+		
+		region_modifier = {
+
+		}
+		
+		country_modifiers = {
+			naval_forcelimit_modifier = 0.1 
+			global_ship_cost = -0.05
+			global_ship_trade_power = 0.1
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes	
+			if = {
+				limit = { NOT = { province_has_center_of_trade_of_level = 1 } }
+				center_of_trade = 1 
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			local_ship_repair = 0.25
+			ship_recruit_speed = -0.25 
+		}
+
+		area_modifier = {
+
+		}
+		
+		region_modifier = {
+
+		}
+		
+		country_modifiers = {
+			naval_forcelimit_modifier = 0.15 
+			global_ship_cost = -0.1
+			global_ship_trade_power = 0.15
+			trade_steering = 0.1
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		province_modifiers = {
+			local_ship_repair = 0.5
+			ship_recruit_speed = -0.5 
+		}
+
+		area_modifier = {
+		}
+		
+		region_modifier = {
+
+		}
+		
+		country_modifiers = {
+			naval_forcelimit_modifier = 0.2 
+			global_ship_cost = -0.15
+			global_ship_trade_power = 0.2
+			trade_steering = 0.15
+		}		
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			add_building = grand_shipyard
+			owner = {
+				if = {
+					limit = {
+						religion_group = bulwari
+					}
+					define_admiral = {
+						shock = 3
+						fire = 2
+						manuever = 4
+						siege = 2
+						name = "Kryt Sunspear"
+						female = yes
+					}
+				}
+				else = {
+					define_admiral = {
+						shock = 3
+						fire = 2
+						manuever = 4
+						siege = 2
+						name = "Kryt Skullchomper"
+						female = yes
+					}
+				}
+			}
+		}
+	}
+}
+
+anbi_daxugo_queens_throne = {
+	start = 660	#Harpylen
+
+	date = 2000.01.01
+
+	time = {
+		months = 120
+	}
+
+	build_cost = 1000
+
+	can_be_moved = no
+
+	starting_tier = 1
+
+	#project type
+	type = monument
+
+	build_trigger = {
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	keep_trigger = {
+		always = yes
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		region_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {	
+		}
+
+		area_modifier = {
+		}
+
+		region_modifier = {
+			local_friendly_movement_speed = 0.05
+			local_hostile_movement_speed = -0.05
+		}
+
+		country_modifiers = {
+			monthly_harpylen_queendom_power = 0.15
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			custom_tooltip = harpy_roost_1_more_monument_tt
+			hidden_effect = { 
+				owner = {
+					if = { limit = { NOT = { has_country_flag = harpy_roost_queens_throne_has_tier_1_free_roost } }
+						set_country_flag = harpy_roost_queens_throne_has_tier_1_free_roost
+						harpy_roost_se_allow_construction_of_extra_roost = yes
+					}
+				}
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+		
+		cost_to_upgrade = {
+			factor = 2500
+		}
+		
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		region_modifier = {
+			local_friendly_movement_speed = 0.05
+			local_hostile_movement_speed = -0.1
+		}
+
+		country_modifiers = {
+			development_cost_in_primary_culture = -0.05
+			monthly_harpylen_queendom_power = 0.3
+		}
+
+		
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			custom_tooltip = harpy_roost_2_more_monument_tt
+			hidden_effect = { 
+				owner = {
+					if = { limit = { NOT = { has_country_flag = harpy_roost_queens_throne_has_tier_2_free_roost } }
+						set_country_flag = harpy_roost_queens_throne_has_tier_2_free_roost
+						harpy_roost_se_allow_construction_of_extra_roost = yes
+					}
+				}
+			}
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+		
+		cost_to_upgrade = {
+			factor = 5000
+		}
+		
+		province_modifiers = {
+		}
+		
+		area_modifier = {
+		}
+
+		region_modifier = {
+			local_friendly_movement_speed = 0.1
+			local_hostile_movement_speed = -0.1
+		}
+		
+		country_modifiers = {
+			development_cost_in_primary_culture = -0.1
+			monthly_harpylen_queendom_power = 0.45
+		}
+		
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			custom_tooltip = harpy_roost_3_more_monument_tt
+			hidden_effect = { 
+				owner = {
+					if = { limit = { NOT = { has_country_flag = harpy_roost_queens_throne_has_tier_3_free_roost } }
+						set_country_flag = harpy_roost_queens_throne_has_tier_3_free_roost
+						harpy_roost_se_allow_construction_of_extra_roost = yes
+					}
+					every_known_country = {
+						limit = {
+							culture_group = harpy
+						}
+						reverse_add_casus_belli = {
+							target = PREV
+							type = cb_vassalize_mission
+							months = 600
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+anbi_daxugo_eka_idulnazzar = {
+	start = 609		#Varamhar left to capital
+
+	date = 2000.01.01
+
+	time = {
+		months = 120
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = {
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	keep_trigger = {
+		always = yes
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			local_garrison_size = 0.1
+		}
+
+		area_modifier = {
+			local_prosperity_growth = 0.15
+		}
+		
+		region_modifier = {
+		}
+		
+		country_modifiers = { # If these modifiers are changed, please mirror the changes in F80_cmod_monument_copy_eka_idulnazzar_1.
+			mages_mana_capacity = 30
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			owner = {
+				hidden_effect = {
+					clr_country_flag = extended_conj_2
+					if = {
+						limit = { any_hired_mercenary_company = { template = merc_leashed_elementals } } #Prevent errorspam
+						random_hired_mercenary_company = {
+							limit = { template = merc_leashed_elementals }
+							disband_mercenary_company = THIS
+						}
+					}
+				}
+			}
+			custom_tooltip = eka_idulnazzar.tt
+			if = { limit = { owner = { is_or_was_tag = { tag = F33 } } }
+				F80_se_monument_copy_modifier_effect = { 
+					required_mission = F80_mission_the_palace_of_wisdom
+					monument = eka_idulnazzar
+					tier = 1
+				}
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			local_garrison_size = 0.2
+		}
+
+		area_modifier = {
+			local_prosperity_growth = 0.25
+		}
+
+		region_modifier = {
+		}
+		
+		country_modifiers = { # If these modifiers are changed, please mirror the changes in F80_cmod_monument_copy_eka_idulnazzar_2.
+			mages_estate_experience_mod = 0.1
+			mages_mana_capacity = 40
+			max_estate_spell_levels = 1
+		}
+		
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			if = { limit = { owner = { is_or_was_tag = { tag = F33 } } }
+				F80_se_monument_copy_modifier_effect = { 
+					required_mission = F80_mission_the_palace_of_wisdom
+					monument = eka_idulnazzar
+					tier = 2
+				}
+			}
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		province_modifiers = {
+			local_garrison_size = 0.25
+		}
+
+		area_modifier = {
+			local_prosperity_growth = 0.25
+		}
+
+		region_modifier = {
+		}
+
+		country_modifiers = { # If these modifiers are changed, please mirror the changes in F80_cmod_monument_copy_eka_idulnazzar_3.
+			mages_estate_experience_mod = 0.2
+			mages_mana_capacity = 50
+			max_estate_spell_levels = 1
+		}
+
+		on_upgraded = {
+			on_sarhal_monument_upgraded = yes
+			custom_tooltip = give_magical_infrastructure_perm_bypass
+			if = { limit = { owner = { is_or_was_tag = { tag = F33 } } }
+				F80_se_monument_copy_modifier_effect = { 
+					required_mission = F80_mission_the_palace_of_wisdom
+					monument = eka_idulnazzar
+					tier = 3
+				}
+			}
+		}
+	}
+}
+
+anbi_daxugo_xindikai_sanctum = {
+	start = 5424
+
+	date = 2000.01.01
+
+	time = {
+		months = 120
+	}
+
+	build_cost = 100000
+
+	can_be_moved = no
+
+	starting_tier = 0
+
+	type = monument
+
+	build_trigger = {
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+		owner = { tag = Y98 }
+	}
+
+	keep_trigger = {
+		always = yes
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			local_build_cost = -0.1
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 60
+		}
+
+		cost_to_upgrade = {
+			factor = 1
+		}
+
+		province_modifiers = {
+			local_build_cost = -0.15
+			local_production_efficiency = 0.1
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 84
+		}
+
+		cost_to_upgrade = {
+			factor = 2
+		}
+
+		province_modifiers = {
+			local_build_cost = -0.2
+			local_production_efficiency = 0.15
+			local_manpower_modifier = 0.15
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 3
+		}
+
+		province_modifiers = {
+			local_build_cost = -0.25
+			local_production_efficiency = 0.2
+			local_manpower_modifier = 0.2
+			local_defensiveness = 0.25
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
 		}
 	}
 }

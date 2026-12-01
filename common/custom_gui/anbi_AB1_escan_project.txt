@@ -1,0 +1,1200 @@
+# 血卡「卡斯塔诺发展计划」菜单 —— custom_gui（结构对仗 anbi_AB1_food_menu.txt）
+# 入口：决议 AB1_development_menu 设 anbi_ab1_the_castanor_development_menu_open；tab 点开设 anbi_AB1_escan_panel_open
+# 三态判定复用 scripted_triggers/anbi_escanni_project.txt 的 anbi_ab1_the_escanni_button_{g,d,e,t}：
+#   g = 无任何计划进行中（可启动）  d = 本项目进行中（可完成）  e = 其他计划占用  t = 本项目已完成
+# 每个计划项 4 态各一个按钮，同槽位互斥显示（与食物菜单 e/g/t 同构）
+
+custom_window = {
+	name = anbi_AB1_escan_project_parent
+	potential = {
+		has_country_flag = anbi_ab1_the_castanor_development_menu_open
+		has_country_flag = anbi_AB1_escan_panel_open
+	}
+}
+
+custom_button = {
+	name = anbi_AB1_escan_project_tab
+	potential = {
+		has_country_flag = anbi_ab1_the_castanor_development_menu_open
+		NOT = { has_country_flag = anbi_AB1_escan_panel_open }
+	}
+	trigger = { always = yes }
+	effect = {
+		# 走互斥开关：打开工程菜单的同时关掉料理菜单（两个面板同尺寸同位置，不能并存）
+		hidden_effect = { anbi_AB1_menu_open_project = yes }
+	}
+	tooltip = AB1_development_menu_ct
+}
+
+custom_button = {
+	name = anbi_AB1_escan_project_close
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+	}
+	trigger = { always = yes }
+	effect = {
+		hidden_effect = { clr_country_flag = anbi_AB1_escan_panel_open }
+	}
+	tooltip = AB1_development_menu_ct
+}
+
+custom_text_box = {
+	name = anbi_AB1_escan_banner_title
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = anbi_AB1_escan_desc_text
+	potential = { always = yes }
+}
+
+# 10 项 × 4 态 = 40 个按钮
+
+# one_culture —— 可启动
+custom_button = {
+	name = anbi_AB1_escan_btn_one_culture_g
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_g = yes
+		NOT = { has_country_flag = anbi_escanni_one_culture_complete }
+	}
+	trigger = {
+		hidden_trigger = { always = yes }
+	}
+	effect = {
+		set_country_flag = anbi_escanni_one_culture
+		custom_tooltip = anbi_escanni_one_culture_ct
+		hidden_effect = {
+			every_owned_province = {
+				limit = { culture_group = escanni }
+				add_province_modifier = {
+					name = anbi_escanni_one_culture_modifier
+					duration = 9125
+				}
+			}
+		}
+	}
+	tooltip = anbi_AB1_escan_tt_start
+}
+
+# one_culture —— 进行中（条件满足即可点完成）
+custom_button = {
+	name = anbi_AB1_escan_btn_one_culture_d
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_d = { project = escanni_one_culture }
+	}
+	trigger = {
+		inner_castanor_region = {
+			type = all
+			OR = {
+				NOT = { culture_group = escanni }
+				AND = { culture_group = escanni culture = ROOT }
+			}
+		}
+		west_castanor_region = {
+			type = all
+			OR = {
+				NOT = { culture_group = escanni }
+				AND = { culture_group = escanni culture = ROOT }
+			}
+		}
+		south_castanor_region = {
+			type = all
+			OR = {
+				NOT = { culture_group = escanni }
+				AND = { culture_group = escanni culture = ROOT }
+			}
+		}
+	}
+	effect = {
+		add_country_modifier = {
+			name = anbi_escanni_one_culture_modifier_country
+			duration = -1
+		}
+		clr_country_flag = anbi_escanni_one_culture
+		set_country_flag = anbi_escanni_one_culture_complete
+	}
+	tooltip = anbi_AB1_escan_tt_progress
+}
+
+# one_culture —— 不可用：其他计划占用，或前置任务未完成（前置条件从 potential 移到 trigger 的 custom_trigger_tooltip）
+custom_button = {
+	name = anbi_AB1_escan_btn_one_culture_e
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		NOT = { has_country_flag = anbi_escanni_one_culture_complete }
+		OR = {
+			anbi_ab1_the_escanni_button_e = { project = escanni_one_culture }
+		}
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_escan_tt_blocked
+}
+
+# one_culture —— 已完成
+	custom_icon = {
+		name = anbi_AB1_escan_btn_one_culture_t
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_one_culture }
+		}
+		tooltip = anbi_AB1_escan_tt_done
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_AB1_escan_proj_one_culture
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_one_culture }
+		}
+	}
+
+# river_transport —— 可启动
+custom_button = {
+	name = anbi_AB1_escan_btn_river_transport_g
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_g = yes
+		NOT = { has_country_flag = anbi_escanni_river_transport_complete }
+	}
+	trigger = {
+		hidden_trigger = { always = yes }
+	}
+	effect = {
+		set_country_flag = anbi_escanni_river_transport
+	}
+	tooltip = anbi_AB1_escan_tt_start
+}
+
+# river_transport —— 进行中（条件满足即可点完成）
+custom_button = {
+	name = anbi_AB1_escan_btn_river_transport_d
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_d = { project = escanni_river_transport }
+	}
+	trigger = {
+		num_of_owned_provinces_with = {
+			value = 7
+			OR = {
+				region = inner_castanor_region
+				region = west_castanor_region
+				region = south_castanor_region
+			}
+			province_has_center_of_trade_of_level = 2
+			has_trade_building_trigger = yes
+		}
+	}
+	effect = {
+		add_country_modifier = {
+			name = castanor_canal_building_and_river_dredging_effort_country
+			duration = 7300
+		}
+		every_owned_province = {
+			limit = {
+				OR = {
+					region = inner_castanor_region
+					region = west_castanor_region
+					region = south_castanor_region
+				}
+				province_has_center_of_trade_of_level = 2
+				has_trade_building_trigger = yes
+			}
+			add_province_modifier = {
+				name = castanor_canal_building_and_river_dredging_effort_province
+				duration = -1
+			}
+		}
+		clr_country_flag = anbi_escanni_river_transport
+		set_country_flag = anbi_escanni_river_transport_complete
+	}
+	tooltip = anbi_AB1_escan_tt_progress
+}
+
+# river_transport —— 不可用：其他计划占用，或前置任务未完成（前置条件从 potential 移到 trigger 的 custom_trigger_tooltip）
+custom_button = {
+	name = anbi_AB1_escan_btn_river_transport_e
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		NOT = { has_country_flag = anbi_escanni_river_transport_complete }
+		OR = {
+			anbi_ab1_the_escanni_button_e = { project = escanni_river_transport }
+		}
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_escan_tt_blocked
+}
+
+# river_transport —— 已完成
+	custom_icon = {
+		name = anbi_AB1_escan_btn_river_transport_t
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_river_transport }
+		}
+		tooltip = anbi_AB1_escan_tt_done
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_AB1_escan_proj_river_transport
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_river_transport }
+		}
+	}
+
+# field —— 可启动
+custom_button = {
+	name = anbi_AB1_escan_btn_field_g
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+			mission_completed = anbi_ab1_the_field_of_castanor
+		anbi_ab1_the_escanni_button_g = yes
+		NOT = { has_country_flag = anbi_escanni_field_complete }
+	}
+	trigger = {
+		hidden_trigger = { always = yes }
+	}
+	effect = {
+		set_country_flag = anbi_escanni_field
+	}
+	tooltip = anbi_AB1_escan_tt_start
+}
+
+# field —— 进行中（条件满足即可点完成）
+custom_button = {
+	name = anbi_AB1_escan_btn_field_d
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_d = { project = escanni_field }
+	}
+	trigger = {
+		development_in_provinces = {
+			value = 800
+			region = south_castanor_region
+		}
+		development_in_provinces = {
+			value = 800
+			region = west_castanor_region
+		}
+		num_of_owned_provinces_with = {
+			value = 40
+			has_manpower_building_trigger = yes
+			OR = {
+				region = west_castanor_region
+				region = south_castanor_region
+			}
+		}
+		num_of_owned_provinces_with = {
+			value = 40
+			has_forcelimit_building_trigger = yes
+			OR = {
+				region = west_castanor_region
+				region = south_castanor_region
+			}
+		}
+	}
+	effect = {
+		add_country_modifier = {
+			name = castanor_well_fed_troops
+			duration = 18250
+		}
+		clr_country_flag = anbi_escanni_field
+		set_country_flag = anbi_escanni_field_complete
+	}
+	tooltip = anbi_AB1_escan_tt_progress
+}
+
+# field —— 不可用：其他计划占用，或前置任务未完成（前置条件从 potential 移到 trigger 的 custom_trigger_tooltip）
+custom_button = {
+	name = anbi_AB1_escan_btn_field_e
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		NOT = { has_country_flag = anbi_escanni_field_complete }
+		OR = {
+			anbi_ab1_the_escanni_button_e = { project = escanni_field }
+			NOT = {
+				mission_completed = anbi_ab1_the_field_of_castanor
+			}
+		}
+	}
+	trigger = {
+		# 直接列前置条件：hover 逐条打勾/标红；说明文案只在 tooltip 里出现一次
+		mission_completed = anbi_ab1_the_field_of_castanor
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_escan_tt_locked
+}
+
+# field —— 已完成
+	custom_icon = {
+		name = anbi_AB1_escan_btn_field_t
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_field }
+		}
+		tooltip = anbi_AB1_escan_tt_done
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_AB1_escan_proj_field
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_field }
+		}
+	}
+
+# great_city —— 可启动
+custom_button = {
+	name = anbi_AB1_escan_btn_great_city_g
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+			mission_completed = anbi_ab1_the_capital_development
+		anbi_ab1_the_escanni_button_g = yes
+		NOT = { has_country_flag = anbi_escanni_great_city_complete }
+	}
+	trigger = {
+		hidden_trigger = { always = yes }
+	}
+	effect = {
+		set_country_flag = anbi_escanni_great_city
+	}
+	tooltip = anbi_AB1_escan_tt_start
+}
+
+# great_city —— 进行中（条件满足即可点完成）
+custom_button = {
+	name = anbi_AB1_escan_btn_great_city_d
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_d = { project = escanni_great_city }
+	}
+	trigger = {
+		829 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+		830 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+		841 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+		839 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+		834 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+		840 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+		843 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+		castonath_area = {
+			type = all
+			development = 50
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+	}
+	effect = {
+		castonath_area = {
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_modifier
+				duration = -1
+			}
+		}
+		clr_country_flag = anbi_escanni_great_city
+		set_country_flag = anbi_escanni_great_city_complete
+	}
+	tooltip = anbi_AB1_escan_tt_progress
+}
+
+# great_city —— 不可用：其他计划占用，或前置任务未完成（前置条件从 potential 移到 trigger 的 custom_trigger_tooltip）
+custom_button = {
+	name = anbi_AB1_escan_btn_great_city_e
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		NOT = { has_country_flag = anbi_escanni_great_city_complete }
+		OR = {
+			anbi_ab1_the_escanni_button_e = { project = escanni_great_city }
+			NOT = {
+				mission_completed = anbi_ab1_the_capital_development
+			}
+		}
+	}
+	trigger = {
+		# 直接列前置条件：hover 逐条打勾/标红；说明文案只在 tooltip 里出现一次
+		mission_completed = anbi_ab1_the_capital_development
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_escan_tt_locked
+}
+
+# great_city —— 已完成
+	custom_icon = {
+		name = anbi_AB1_escan_btn_great_city_t
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_great_city }
+		}
+		tooltip = anbi_AB1_escan_tt_done
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_AB1_escan_proj_great_city
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_great_city }
+		}
+	}
+
+# great_city_2 —— 可启动
+custom_button = {
+	name = anbi_AB1_escan_btn_great_city_2_g
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+			mission_completed = anbi_ab1_the_rivers_and_dams
+		anbi_ab1_the_escanni_button_g = yes
+		NOT = { has_country_flag = anbi_escanni_great_city_2_complete }
+	}
+	trigger = {
+		hidden_trigger = { always = yes }
+	}
+	effect = {
+		set_country_flag = anbi_escanni_great_city_2
+	}
+	tooltip = anbi_AB1_escan_tt_start
+}
+
+# great_city_2 —— 进行中（条件满足即可点完成）
+custom_button = {
+	name = anbi_AB1_escan_btn_great_city_2_d
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_d = { project = escanni_great_city_2 }
+	}
+	trigger = {
+		castonath_area = {
+			type = all
+			development = 100
+			num_of_times_expanded_infrastructure = 2
+		}
+		southgate_area = {
+			type = all
+			development = 30
+		}
+		nortmere_area = {
+			type = all
+			development = 30
+		}
+		lower_nath_area = {
+			type = all
+			development = 30
+		}
+		upper_nath_area = {
+			type = all
+			development = 30
+		}
+		trialmount_area = {
+			type = all
+			development = 30
+		}
+	}
+	effect = {
+		castonath_area = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		829 = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_modifier
+				duration = -1
+			}
+		}
+		830 = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_modifier
+				duration = -1
+			}
+		}
+		841 = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_modifier
+				duration = -1
+			}
+		}
+		839 = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_modifier
+				duration = -1
+			}
+		}
+		834 = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_modifier
+				duration = -1
+			}
+		}
+		840 = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_modifier
+				duration = -1
+			}
+		}
+		843 = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_modifier
+				duration = -1
+			}
+		}
+		clr_country_flag = anbi_escanni_great_city_2
+		set_country_flag = anbi_escanni_great_city_2_complete
+	}
+	tooltip = anbi_AB1_escan_tt_progress
+}
+
+# great_city_2 —— 不可用：其他计划占用，或前置任务未完成（前置条件从 potential 移到 trigger 的 custom_trigger_tooltip）
+custom_button = {
+	name = anbi_AB1_escan_btn_great_city_2_e
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		NOT = { has_country_flag = anbi_escanni_great_city_2_complete }
+		OR = {
+			anbi_ab1_the_escanni_button_e = { project = escanni_great_city_2 }
+			NOT = {
+				mission_completed = anbi_ab1_the_rivers_and_dams
+			}
+		}
+	}
+	trigger = {
+		# 直接列前置条件：hover 逐条打勾/标红；说明文案只在 tooltip 里出现一次
+		mission_completed = anbi_ab1_the_rivers_and_dams
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_escan_tt_locked
+}
+
+# great_city_2 —— 已完成
+	custom_icon = {
+		name = anbi_AB1_escan_btn_great_city_2_t
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_great_city_2 }
+		}
+		tooltip = anbi_AB1_escan_tt_done
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_AB1_escan_proj_great_city_2
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_great_city_2 }
+		}
+	}
+
+# great_city_3 —— 可启动
+custom_button = {
+	name = anbi_AB1_escan_btn_great_city_3_g
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+			OR = {
+				833 = { has_province_modifier = anbi_escanni_great_city_2_modifier }
+				has_country_flag = anbi_escanni_great_city_3_complete
+			}
+		anbi_ab1_the_escanni_button_g = yes
+		NOT = { has_country_flag = anbi_escanni_great_city_3_complete }
+	}
+	trigger = {
+		hidden_trigger = { always = yes }
+	}
+	effect = {
+		set_country_flag = anbi_escanni_great_city_3
+	}
+	tooltip = anbi_AB1_escan_tt_start
+}
+
+# great_city_3 —— 进行中（条件满足即可点完成）
+custom_button = {
+	name = anbi_AB1_escan_btn_great_city_3_d
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_d = { project = escanni_great_city_3 }
+	}
+	trigger = {
+		castonath_area = {
+			type = all
+			development = 200
+			num_of_times_expanded_infrastructure = 3
+		}
+		development_in_provinces = {
+			region = inner_castanor_region
+			value = 1500
+		}
+	}
+	effect = {
+		castonath_area = {
+			remove_province_modifier = anbi_escanni_great_city_2_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_3_modifier
+				duration = -1
+			}
+		}
+		southgate_area = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		nortmere_area = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		lower_nath_area = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		upper_nath_area = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		trialmount_area = {
+			remove_province_modifier = anbi_escanni_great_city_modifier
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		829 = {
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		830 = {
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		841 = {
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		839 = {
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		834 = {
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		840 = {
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		843 = {
+			add_permanent_province_modifier = {
+				name = anbi_escanni_great_city_2_modifier
+				duration = -1
+			}
+		}
+		clr_country_flag = anbi_escanni_great_city_3
+		set_country_flag = anbi_escanni_great_city_3_complete
+	}
+	tooltip = anbi_AB1_escan_tt_progress
+}
+
+# great_city_3 —— 不可用：其他计划占用，或前置任务未完成（前置条件从 potential 移到 trigger 的 custom_trigger_tooltip）
+custom_button = {
+	name = anbi_AB1_escan_btn_great_city_3_e
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		NOT = { has_country_flag = anbi_escanni_great_city_3_complete }
+		OR = {
+			anbi_ab1_the_escanni_button_e = { project = escanni_great_city_3 }
+			NOT = {
+				OR = {
+					833 = { has_province_modifier = anbi_escanni_great_city_2_modifier }
+					has_country_flag = anbi_escanni_great_city_3_complete
+				}
+			}
+		}
+	}
+	trigger = {
+		# 直接列前置条件：hover 逐条打勾/标红；说明文案只在 tooltip 里出现一次
+		OR = {
+			833 = { has_province_modifier = anbi_escanni_great_city_2_modifier }
+			has_country_flag = anbi_escanni_great_city_3_complete
+		}
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_escan_tt_locked
+}
+
+# great_city_3 —— 已完成
+	custom_icon = {
+		name = anbi_AB1_escan_btn_great_city_3_t
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_great_city_3 }
+		}
+		tooltip = anbi_AB1_escan_tt_done
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_AB1_escan_proj_great_city_3
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_great_city_3 }
+		}
+	}
+
+# research —— 可启动
+custom_button = {
+	name = anbi_AB1_escan_btn_research_g
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+			mission_completed = anbi_ab1_the_sight_is_farthest
+		anbi_ab1_the_escanni_button_g = yes
+		NOT = { has_country_flag = anbi_escanni_research_complete }
+	}
+	trigger = {
+		hidden_trigger = { always = yes }
+	}
+	effect = {
+		set_country_flag = anbi_escanni_research
+	}
+	tooltip = anbi_AB1_escan_tt_start
+}
+
+# research —— 进行中（条件满足即可点完成）
+custom_button = {
+	name = anbi_AB1_escan_btn_research_d
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_d = { project = escanni_research }
+	}
+	trigger = {
+		4097 = {
+			has_fort_building_trigger = yes
+			base_production = 20
+			has_building = mage_tower
+			has_production_or_gold_building_trigger = yes
+		}
+		adm_power = 100
+		dip_power = 100
+		mil_power = 100
+		innovativeness = 50
+	}
+	effect = {
+		add_adm_power = -100
+		add_dip_power = -100
+		add_mil_power = -100
+		4097 = {
+			add_province_modifier = {
+				name = anbi_escanni_research_modifier
+				duration = -1
+			}
+		}
+		clr_country_flag = anbi_escanni_research
+		set_country_flag = anbi_escanni_research_complete
+	}
+	tooltip = anbi_AB1_escan_tt_progress
+}
+
+# research —— 不可用：其他计划占用，或前置任务未完成（前置条件从 potential 移到 trigger 的 custom_trigger_tooltip）
+custom_button = {
+	name = anbi_AB1_escan_btn_research_e
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		NOT = { has_country_flag = anbi_escanni_research_complete }
+		OR = {
+			anbi_ab1_the_escanni_button_e = { project = escanni_research }
+			NOT = {
+				mission_completed = anbi_ab1_the_sight_is_farthest
+			}
+		}
+	}
+	trigger = {
+		# 直接列前置条件：hover 逐条打勾/标红；说明文案只在 tooltip 里出现一次
+		mission_completed = anbi_ab1_the_sight_is_farthest
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_escan_tt_locked
+}
+
+# research —— 已完成
+	custom_icon = {
+		name = anbi_AB1_escan_btn_research_t
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_research }
+		}
+		tooltip = anbi_AB1_escan_tt_done
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_AB1_escan_proj_research
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_research }
+		}
+	}
+
+# launch_prepare —— 可启动
+custom_button = {
+	name = anbi_AB1_escan_btn_launch_prepare_g
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+			mission_completed = anbi_ab1_the_project_of_space
+		anbi_ab1_the_escanni_button_g = yes
+		NOT = { has_country_flag = anbi_escanni_launch_prepare_complete }
+	}
+	trigger = {
+		hidden_trigger = { always = yes }
+	}
+	effect = {
+		set_country_flag = anbi_escanni_launch_prepare
+	}
+	tooltip = anbi_AB1_escan_tt_start
+}
+
+# launch_prepare —— 进行中（条件满足即可点完成）
+custom_button = {
+	name = anbi_AB1_escan_btn_launch_prepare_d
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_d = { project = escanni_launch_prepare }
+	}
+	trigger = {
+		774 = {
+			development = 40
+			has_production_or_gold_building_trigger = yes
+			num_of_times_expanded_infrastructure = 1
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+		773 = {
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+		772 = {
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+		785 = {
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+		786 = {
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+		782 = {
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+	}
+	effect = {
+		774 = {
+			add_permanent_province_modifier = {
+				name = anbi_escanni_launch_prepare_modifier
+				duration = -1
+			}
+		}
+		clr_country_flag = anbi_escanni_launch_prepare
+		set_country_flag = anbi_escanni_launch_prepare_complete
+	}
+	tooltip = anbi_AB1_escan_tt_progress
+}
+
+# launch_prepare —— 不可用：其他计划占用，或前置任务未完成（前置条件从 potential 移到 trigger 的 custom_trigger_tooltip）
+custom_button = {
+	name = anbi_AB1_escan_btn_launch_prepare_e
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		NOT = { has_country_flag = anbi_escanni_launch_prepare_complete }
+		OR = {
+			anbi_ab1_the_escanni_button_e = { project = escanni_launch_prepare }
+			NOT = {
+				mission_completed = anbi_ab1_the_project_of_space
+			}
+		}
+	}
+	trigger = {
+		# 直接列前置条件：hover 逐条打勾/标红；说明文案只在 tooltip 里出现一次
+		mission_completed = anbi_ab1_the_project_of_space
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_escan_tt_locked
+}
+
+# launch_prepare —— 已完成
+	custom_icon = {
+		name = anbi_AB1_escan_btn_launch_prepare_t
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_launch_prepare }
+		}
+		tooltip = anbi_AB1_escan_tt_done
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_AB1_escan_proj_launch_prepare
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_launch_prepare }
+		}
+	}
+
+# rocket —— 可启动
+custom_button = {
+	name = anbi_AB1_escan_btn_rocket_g
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+			774 = { has_province_modifier = anbi_escanni_launch_prepare_modifier }
+		anbi_ab1_the_escanni_button_g = yes
+		NOT = { has_country_flag = anbi_escanni_rocket_complete }
+	}
+	trigger = {
+		hidden_trigger = { always = yes }
+	}
+	effect = {
+		set_country_flag = anbi_escanni_rocket
+	}
+	tooltip = anbi_AB1_escan_tt_start
+}
+
+# rocket —— 进行中（条件满足即可点完成）
+custom_button = {
+	name = anbi_AB1_escan_btn_rocket_d
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_d = { project = escanni_rocket }
+	}
+	trigger = {
+		treasury = 100000
+		adm_power = 300
+		dip_power = 300
+		mil_power = 300
+	}
+	effect = {
+		add_treasury = -100000
+		add_adm_power = -300
+		add_dip_power = -300
+		add_mil_power = -300
+		custom_tooltip = anbi_escanni_rocket.tt
+		774 = {
+			add_province_modifier = {
+				name = anbi_escanni_rocket_modifier
+				duration = -1
+			}
+			change_trade_goods = damestear
+			set_province_flag = permanent_damestear
+		}
+		clr_country_flag = anbi_escanni_rocket
+		set_country_flag = anbi_escanni_rocket_complete
+	}
+	tooltip = anbi_AB1_escan_tt_progress
+}
+
+# rocket —— 不可用：其他计划占用，或前置任务未完成（前置条件从 potential 移到 trigger 的 custom_trigger_tooltip）
+custom_button = {
+	name = anbi_AB1_escan_btn_rocket_e
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		NOT = { has_country_flag = anbi_escanni_rocket_complete }
+		OR = {
+			anbi_ab1_the_escanni_button_e = { project = escanni_rocket }
+			NOT = {
+				774 = { has_province_modifier = anbi_escanni_launch_prepare_modifier }
+			}
+		}
+	}
+	trigger = {
+		# 直接列前置条件：hover 逐条打勾/标红；说明文案只在 tooltip 里出现一次
+		774 = { has_province_modifier = anbi_escanni_launch_prepare_modifier }
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_escan_tt_locked
+}
+
+# rocket —— 已完成
+	custom_icon = {
+		name = anbi_AB1_escan_btn_rocket_t
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_rocket }
+		}
+		tooltip = anbi_AB1_escan_tt_done
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_AB1_escan_proj_rocket
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_rocket }
+		}
+	}
+
+# one_lang —— 可启动
+custom_button = {
+	name = anbi_AB1_escan_btn_one_lang_g
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+			num_of_owned_provinces_with = {
+				value = 1000
+				culture_is_human = yes
+			}
+			has_country_modifier = anbi_escanni_one_culture_modifier_country
+		anbi_ab1_the_escanni_button_g = yes
+		NOT = { has_country_flag = anbi_escanni_one_lang_complete }
+	}
+	trigger = {
+		hidden_trigger = { always = yes }
+	}
+	effect = {
+		set_country_flag = anbi_escanni_one_lang
+	}
+	tooltip = anbi_AB1_escan_tt_start
+}
+
+# one_lang —— 进行中（条件满足即可点完成）
+custom_button = {
+	name = anbi_AB1_escan_btn_one_lang_d
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		anbi_ab1_the_escanni_button_d = { project = escanni_one_lang }
+	}
+	trigger = {
+		num_of_owned_provinces_with = {
+			value = 300
+			culture = ROOT
+		}
+	}
+	effect = {
+		add_country_modifier = {
+			name = anbi_escanni_one_lang_modifier
+			duration = -1
+		}
+		clr_country_flag = anbi_escanni_one_lang
+		set_country_flag = anbi_escanni_one_lang_complete
+	}
+	tooltip = anbi_AB1_escan_tt_progress
+}
+
+# one_lang —— 不可用：其他计划占用，或前置任务未完成（前置条件从 potential 移到 trigger 的 custom_trigger_tooltip）
+custom_button = {
+	name = anbi_AB1_escan_btn_one_lang_e
+	potential = {
+		has_country_flag = anbi_AB1_escan_panel_open
+		NOT = { has_country_flag = anbi_escanni_one_lang_complete }
+		OR = {
+			anbi_ab1_the_escanni_button_e = { project = escanni_one_lang }
+			NOT = {
+				num_of_owned_provinces_with = {
+					value = 1000
+					culture_is_human = yes
+				}
+				has_country_modifier = anbi_escanni_one_culture_modifier_country
+			}
+		}
+	}
+	trigger = {
+		# 直接列前置条件：hover 逐条打勾/标红；说明文案只在 tooltip 里出现一次
+		OR = {
+			num_of_owned_provinces_with = {
+				value = 1000
+				culture_is_human = yes
+			}
+			has_country_modifier = anbi_escanni_one_culture_modifier_country
+		}
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_escan_tt_locked
+}
+
+# one_lang —— 已完成
+	custom_icon = {
+		name = anbi_AB1_escan_btn_one_lang_t
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_one_lang }
+		}
+		tooltip = anbi_AB1_escan_tt_done
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_AB1_escan_proj_one_lang
+		potential = {
+			has_country_flag = anbi_AB1_escan_panel_open
+			anbi_ab1_the_escanni_button_t = { project = escanni_one_lang }
+		}
+	}
+

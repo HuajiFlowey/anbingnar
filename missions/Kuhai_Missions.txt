@@ -1,3 +1,66 @@
+kuhai_history_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		always = no
+	}
+
+	kuhai_history_1_1 = {
+		icon = mission_horde_trade
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+}
+kuhai_history_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		always = no
+	}
+
+	kuhai_history_2_1 = {
+		icon = mission_conquer_air
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+}
+kuhai_history_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		always = no
+	}
+
+	kuhai_history_3_1 = {
+		icon = mission_desert_pilgrim
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+}
 kuhai_start_1 = {
 	slot = 1
 	generic = no
@@ -14,7 +77,7 @@ kuhai_start_1 = {
 
 	anbi_kuhai_the_sisiter_yinquan = {
 		icon = mission_settlers_north_america
-		position = 3
+		position = 4
 		required_missions = { anbi_kuhai_our_allies } 
 		provinces_to_highlight = { is_capital_of = Y26 } 
 
@@ -77,7 +140,7 @@ kuhai_start_1 = {
 
 	anbi_kuhai_the_gold_dragon_faith = {
 		icon = mission_kirin
-		position = 4
+		position = 5
 		required_missions = { anbi_kuhai_the_sisiter_yinquan } 
 		provinces_to_highlight = {  } 
 
@@ -125,7 +188,7 @@ kuhai_start_2 = {
 
 	anbi_kuhai_our_allies = {
 		icon = mission_new_army
-		position = 2
+		position = 3
 		required_missions = { anbi_kuhai_the_beginning } 
 		provinces_to_highlight = {
 			OR = {
@@ -196,7 +259,7 @@ kuhai_start_2 = {
 
 	anbi_kuhai_continue_the_blue_war = {
 		icon = mission_manchu_warrior
-		position = 3
+		position = 4
 		required_missions = { anbi_kuhai_our_allies } 
 		provinces_to_highlight = { is_capital_of = Y05 } 
 
@@ -254,7 +317,7 @@ kuhai_start_2 = {
 
 	anbi_kuhai_conquer_the_heart_of_yanshen = {
 		icon = mission_develop_nevas_port
-		position = 4
+		position = 5
 		required_missions = {
 			anbi_kuhai_continue_the_blue_war
 			anbi_kuhai_the_sisiter_yinquan
@@ -273,7 +336,29 @@ kuhai_start_2 = {
 				NOT = { is_subject = yes } 
 			}
 			4868 = { owned_by = Y05 } 
-			yanszin_heartland_group= {
+			yanzhong_area= {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					owned_by = Y05
+					AND = {
+						owned_by = Y85
+						ROOT = { alliance_with = Y85 } 
+					}
+				}
+			}
+			linyuan_area= {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					owned_by = Y05
+					AND = {
+						owned_by = Y85
+						ROOT = { alliance_with = Y85 } 
+					}
+				}
+			}
+			anjiang_area= {
 				type = all
 				OR = {
 					country_or_non_sovereign_subject_holds = ROOT
@@ -297,7 +382,7 @@ kuhai_start_2 = {
 
 	anbi_kuhai_the_golden_earth = {
 		icon = mission_wine_monopolies
-		position = 5
+		position = 6
 		required_missions = { anbi_kuhai_conquer_the_heart_of_yanshen } 
 		provinces_to_highlight = { is_capital_of = Y05 } 
 
@@ -354,8 +439,13 @@ kuhai_start_3 = {
 	}
 
 	anbi_kuhai_the_beginning = {
+		required_missions = {
+			kuhai_history_1_1
+			kuhai_history_2_1
+			kuhai_history_3_1
+		}
 		icon = mission_che_the_cave_country
-		position = 1
+		position = 2
 		provinces_to_highlight = {  } 
 
 		trigger = {
@@ -376,7 +466,7 @@ kuhai_start_3 = {
 
 	anbi_kuhai_the_shuimu_coast_agreement = {
 		icon = mission_arabian_sea_trade
-		position = 3
+		position = 4
 		required_missions = { anbi_kuhai_our_allies } 
 		provinces_to_highlight = { is_capital_of = Y20 } 
 
@@ -429,7 +519,7 @@ kuhai_start_3 = {
 
 	anbi_kuhai_the_rich_and_poor = {
 		icon = the_balance_of_power
-		position = 4
+		position = 5
 		required_missions = { anbi_kuhai_the_shuimu_coast_agreement } 
 		provinces_to_highlight = {
 			OR = {
@@ -491,7 +581,7 @@ kuhai_start_3 = {
 
 	anbi_kuhai_the_blue_sky = {
 		icon = mission_magic_tower
-		position = 5
+		position = 6
 		required_missions = { anbi_kuhai_the_rich_and_poor } 
 		provinces_to_highlight = {
 			OR = {
@@ -555,7 +645,7 @@ kuhai_start_3 = {
 
 	anbi_kuhai_found_yanshen_in_yanshen = {
 		icon = mission_tianlou
-		position = 6
+		position = 7
 		required_missions = {
 			anbi_kuhai_the_blue_sky
 			anbi_kuhai_the_golden_earth
@@ -612,7 +702,7 @@ kuhai_start_4 = {
 
 	anbi_kuhai_kill_the_eunuch = {
 		icon = mission_captured
-		position = 2
+		position = 3
 		required_missions = { anbi_kuhai_the_beginning } 
 		provinces_to_highlight = {  } 
 
@@ -638,8 +728,8 @@ kuhai_start_4 = {
 	}
 
 	anbi_kuhai_unity_of_killing_eunuch = {
-		icon = mission_dominate_home_trade_node
-		position = 4
+		icon = mission_conquer_andhra_bah
+		position = 5
 		required_missions = { anbi_kuhai_found_formal_government } 
 		provinces_to_highlight = { is_capital_of = Y15 } 
 
@@ -751,7 +841,7 @@ kuhai_start_4 = {
 
 	anbi_kuhai_the_purple_ocean = {
 		icon = mission_galleys_in_port
-		position = 5
+		position = 6
 		required_missions = { anbi_kuhai_unity_of_killing_eunuch } 
 		provinces_to_highlight = { is_capital_of = Y15 } 
 
@@ -800,7 +890,7 @@ kuhai_start_5 = {
 
 	anbi_kuhai_found_formal_government = {
 		icon = mission_court_education
-		position = 3
+		position = 4
 		required_missions = { anbi_kuhai_kill_the_eunuch } 
 		provinces_to_highlight = {  } 
 
@@ -911,7 +1001,7 @@ kuhai_second_1 = {
 
 	anbi_kuhai_rending_and_dragon = {
 		icon = mission_lotus_flower
-		position = 10
+		position = 11
 		required_missions = { anbi_kuhai_the_quetion_of_temple } 
 		provinces_to_highlight = {  } 
 
@@ -963,7 +1053,7 @@ kuhai_second_2 = {
 
 	anbi_kuhai_purple_whaling = {
 		icon = mission_fleet
-		position = 7
+		position = 8
 		required_missions = { anbi_kuhai_found_yanshen_in_yanshen } 
 		provinces_to_highlight = {  } 
 
@@ -1030,7 +1120,7 @@ kuhai_second_2 = {
 
 	anbi_kuhai_conquer_the_plain = {
 		icon = mission_faceless_queen
-		position = 8
+		position = 9
 		provinces_to_highlight = {  } 
 
 		trigger = {
@@ -1056,7 +1146,7 @@ kuhai_second_2 = {
 
 	anbi_kuhai_the_republic_state = {
 		icon = mission_science
-		position = 10
+		position = 11
 		required_missions = {
 			anbi_kuhai_conquer_the_plain
 			anbi_kuhai_kill_the_command
@@ -1092,7 +1182,7 @@ kuhai_second_2 = {
 				limit = {
 					all_owned_province = { has_province_modifier = rightful_xia_territory } 
 					is_subject_of_type_with_overlord = {
-						who = Z65
+						who = AB5
 						type = anbi_kuhai_republican_subject_state
 					}
 				}
@@ -1119,7 +1209,7 @@ kuhai_second_3 = {
 
 	anbi_kuhai_shuimu_artfice = {
 		icon = mission_balloon
-		position = 7
+		position = 8
 		required_missions = { anbi_kuhai_found_yanshen_in_yanshen } 
 		provinces_to_highlight = {
 			NOT = { has_tax_building_trigger = yes } 
@@ -1168,7 +1258,7 @@ kuhai_second_3 = {
 
 	anbi_kuhai_the_explore_and_researching = {
 		icon = mission_arabian_ports
-		position = 8
+		position = 9
 		required_missions = {
 			anbi_kuhai_shuimu_artfice
 			anbi_kuhai_purple_whaling
@@ -1279,7 +1369,7 @@ kuhai_second_3 = {
 
 	anbi_kuhai_the_world_is_ours = {
 		icon = mission_holy_star
-		position = 9
+		position = 11
 		required_missions = { anbi_kuhai_the_explore_and_researching } 
 		provinces_to_highlight = {  } 
 
@@ -1347,7 +1437,7 @@ kuhai_second_3 = {
 
 	anbi_kuhai_open_eyes = {
 		icon = mission_star_ascendency
-		position = 11
+		position = 12
 		required_missions = {
 			anbi_kuhai_the_republic_state
 			anbi_kuhai_rending_and_dragon
@@ -1453,7 +1543,7 @@ kuhai_second_4 = {
 
 	anbi_kuhai_no_monarch_no_god = {
 		icon = give_him_back_his_legions
-		position = 7
+		position = 8
 		required_missions = { anbi_kuhai_found_yanshen_in_yanshen } 
 		provinces_to_highlight = {  } 
 
@@ -1484,7 +1574,7 @@ kuhai_second_4 = {
 
 	anbi_kuhai_defend_hobgoblin = {
 		icon = mission_build_up_to_force_limit
-		position = 8
+		position = 9
 		required_missions = {
 			anbi_hukai_yanshen_parliament
 			anbi_kuhai_no_monarch_no_god
@@ -1567,7 +1657,7 @@ kuhai_second_4 = {
 
 	anbi_kuhai_kill_the_command = {
 		icon = mission_beautiful_hobgoblin_stache
-		position = 9
+		position = 10
 		required_missions = { anbi_kuhai_defend_hobgoblin } 
 		provinces_to_highlight = {  } 
 
@@ -1588,7 +1678,7 @@ kuhai_second_4 = {
 
 	anbi_kuhai_yanshen_is_haless = {
 		icon = mission_haless_map
-		position = 10
+		position = 11
 		required_missions = {
 			anbi_kuhai_the_xia_bro
 			anbi_kuhai_kill_the_command
@@ -1673,7 +1763,7 @@ kuhai_second_5 = {
 
 	anbi_hukai_yanshen_parliament = {
 		icon = mission_rb_monopolize_the_channel
-		position = 7
+		position = 8
 		required_missions = { anbi_kuhai_found_formal_government } 
 		provinces_to_highlight = {
 			OR = {
@@ -1719,7 +1809,7 @@ kuhai_second_5 = {
 
 	anbi_kuhai_the_xia_bro = {
 		icon = kingdom_of_heaven
-		position = 9
+		position = 10
 		required_missions = { anbi_hukai_yanshen_parliament } 
 		provinces_to_highlight = {  } 
 
@@ -1776,7 +1866,7 @@ kuhai_last_1 = {
 
 	anbi_kuhai_the_rending_coming = {
 		icon = mission_mushroom_cloud
-		position = 12
+		position = 13
 		required_missions = { anbi_kuhai_open_eyes } 
 		provinces_to_highlight = {  } 
 
@@ -1788,7 +1878,7 @@ kuhai_last_1 = {
 			dip_power = 200
 			mil_power = 200
 			temple_province_group = {
-				country_or_subject_holds = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 
@@ -1811,7 +1901,7 @@ kuhai_last_1 = {
 
 	anbi_the_rending_is_over = {
 		icon = mission_rebirth_of_our_saviour
-		position = 14
+		position = 15
 		required_missions = { anbi_kuhai_the_rending_coming } 
 		provinces_to_highlight = {
 			OR = {
@@ -1878,7 +1968,7 @@ kuhai_last_2 = {
 
 	anbi_kuhai_the_light_of_laker = {
 		icon = mission_retake_ceuta
-		position = 13
+		position = 14
 		required_missions = { anbi_kuhai_the_lignt_from_east } 
 		provinces_to_highlight = {  } 
 
@@ -1929,7 +2019,7 @@ kuhai_last_3 = {
 
 	anbi_kuhai_the_lignt_from_east = {
 		icon = mission_new_dawn
-		position = 12
+		position = 13
 		required_missions = { anbi_kuhai_open_eyes } 
 		provinces_to_highlight = {  } 
 
@@ -1960,7 +2050,7 @@ kuhai_last_3 = {
 
 	anbi_kuhai_the_light_of_brain = {
 		icon = mission_writing_book
-		position = 13
+		position = 14
 		required_missions = { anbi_kuhai_the_lignt_from_east } 
 		provinces_to_highlight = {  } 
 
@@ -1995,7 +2085,7 @@ kuhai_last_3 = {
 
 	anbi_the_great_war = {
 		icon = mission_heated_battle
-		position = 15
+		position = 16
 		required_missions = {
 			anbi_kuhai_the_light_of_revolution
 			anbi_the_rending_is_over
@@ -2072,7 +2162,7 @@ kuhai_last_4 = {
 
 	anbi_kuhai_the_light_of_alentir = {
 		icon = the_glorious_revolution
-		position = 13
+		position = 14
 		required_missions = { anbi_kuhai_the_lignt_from_east } 
 		provinces_to_highlight = {  } 
 
@@ -2135,7 +2225,7 @@ kuhai_last_5 = {
 
 	anbi_kuhai_the_light_of_revolution = {
 		icon = french_revolution
-		position = 14
+		position = 15
 		required_missions = {
 			anbi_kuhai_the_light_of_brain
 			anbi_kuhai_the_light_of_alentir
@@ -2144,7 +2234,7 @@ kuhai_last_5 = {
 			OR = {
 				AND = {
 					continent = asia
-					NOT = { country_or_subject_holds = ROOT } 
+					NOT = { country_or_non_sovereign_subject_holds = ROOT } 
 				}
 				AND = {
 					is_capital = yes
@@ -2200,7 +2290,7 @@ kuhai_the_victory_1 = {
 
 	anbi_kuhai_the_anbennar_cannor = {
 		icon = mission_lencenor
-		position = 17
+		position = 18
 		required_missions = { anbi_kuhai_the_yanzhong_treaty } 
 		provinces_to_highlight = {  } 
 
@@ -2260,6 +2350,10 @@ kuhai_the_victory_1 = {
 					add_core = Z01
 					cede_province = Z01
 				}
+				esmaria_region = {
+					add_core = Z01
+					cede_province = Z01
+				}
 				country_event = {
 					id = anbi_kuhai.10016
 					days = 30
@@ -2303,7 +2397,7 @@ kuhai_the_victory_3 = {
 
 	anbi_kuhai_the_yanzhong_treaty = {
 		icon = mission_vedic_education
-		position = 16
+		position = 17
 		required_missions = { anbi_the_great_war } 
 		provinces_to_highlight = {  } 
 
@@ -2322,7 +2416,7 @@ kuhai_the_victory_3 = {
 				every_province = {
 					limit = {
 						NOT = {
-							country_or_subject_holds = ROOT
+							country_or_non_sovereign_subject_holds = ROOT
 						}
 						OR = {
 							continent = asia
@@ -2339,7 +2433,7 @@ kuhai_the_victory_3 = {
 
 	anbi_kuhai_the_jadd_empire = {
 		icon = mission_sun_temple
-		position = 17
+		position = 18
 		required_missions = { anbi_kuhai_the_yanzhong_treaty } 
 		provinces_to_highlight = {  } 
 
@@ -2381,7 +2475,7 @@ kuhai_the_victory_3 = {
 
 	anbi_kuhai_the_world_is_yanshen = {
 		icon = mission_four_color_flag_of_yanshen
-		position = 18
+		position = 19
 		required_missions = {
 			anbi_kuhai_the_aelantir_states
 			anbi_kuhai_the_jadd_empire
@@ -2495,7 +2589,7 @@ kuhai_the_victory_5 = {
 
 	anbi_kuhai_the_aelantir_states = {
 		icon = mission_aelantir
-		position = 17
+		position = 18
 		required_missions = { anbi_kuhai_the_yanzhong_treaty } 
 		provinces_to_highlight = {  } 
 
@@ -3559,3 +3653,4 @@ kuhai_development_5 = {
 		}
 	}
 }
+

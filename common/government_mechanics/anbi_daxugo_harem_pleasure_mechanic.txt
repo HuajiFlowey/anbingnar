@@ -1,0 +1,23 @@
+#大徐后宫：礼乐值（大数值累积资源，无月度增长，靠事件/任务/菜单瞬间结算）
+anbi_daxugo_harem_pleasure_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 18
+	available = {
+		always = yes
+	}
+
+	powers = {
+		anbi_daxugo_pleasure = {
+			gui = anbi_daxugo_pleasure_panel
+			min = 0
+			max = 1000000
+			reset_on_new_ruler = no
+			base_monthly_growth = 0
+			development_scaled_monthly_growth = 0
+			is_good = yes
+			on_max_reached = {
+				custom_tooltip = anbi_daxugo_pleasure_max_ct
+			}
+		}
+	}
+}

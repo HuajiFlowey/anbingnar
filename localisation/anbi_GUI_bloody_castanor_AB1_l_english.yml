@@ -58,11 +58,18 @@
  anbi_escanni_rocket.e: "£anbi_escanni_rocket_e£"
  anbi_escanni_rocket.g: "£anbi_escanni_rocket_g£"
  anbi_escanni_rocket.t: "£anbi_escanni_rocket_t£"
+ 
+ # 2026-11-04 ÃW¯eNWÜƒUS GUI Sÿ	c®” tooltipÿ	N` + sQí•	ÿ
+ anbi_AB1_escan_tt_start:0 "§G¹pûQ=T¨Rå‹¡‹R§!\n\n=T¨RT,g¡‹RÛeQÛLˆ-N¶r`ÿŒRbagöNán³öe(WTNMOn¹pûQsSïSÓuy˜0\n\n§YN!kêSýw¨cÛNy˜¡‹R0§!"
+ anbi_AB1_escan_tt_progress:0 "§Yå‹¡‹RÛLˆ-N§!\n\nagöNán³öe¹pûQŒRbv^†˜ÖSVY±Rÿ*gán³öe¹pN¨R„vô‹fÁ‰N¹e¡‹Rô‹f0\n\nó`wwQSOØîTÀNHNÿ÷‹ågwå‹¡‹RùR”^„vûN¡RÀhÆ‰³Q®‹0"
+ anbi_AB1_escan_tt_blocked:0 "§Rå‹¡‹R‚föeNïS(u§!\n\nïSýwŸSàVÿòT	gvQÖN¡‹Rck(WÛLˆÿbMRnagöNS*gán³0\n¬`jP,gagöeÿ¢u / ÿuþROagRúQMRnagöN0"
+ anbi_AB1_escan_tt_done:0 "§Gå‹¡‹RòTŒRb§!\n\nVY±RòTÑS>eÿàe—Q!kÍdjO0"
+ anbi_AB1_escan_tt_locked:0 "§Yå‹åTzS*gã‰•§!\n\nŒRbNRMRnûN¡RTê¨RV>e0hover öeh¢u„v±ag1S=fØ¡lán³„vagöN0"
 
 
 
   
- AB1_food_menus_title:0 "£icon_castanor_small_dragon£*`ir™etùpj™ÜƒUS"
+ AB1_food_menus_title:0 "*`ir™etùpj™"
  AB1_food_menus_desc:0 "îvMRùpj™ß˜Pg	g §Y[Root.FoodResearchV.GetValue]§! ¹p" 
  AB1_food_research_decision_title:0 "£icon_castanor_small_dragon£ïySbY"
  AB1_food_research_decision_desc:0 "‹†6qb‰NÿNg.bNVgýw(Wíwöeô•…QÐc›O'YÏ‘ùpj™ß˜PgÿFOaS¯eTXú‹„vÜƒîrPRØ=f—‰•g3zšR„vß˜Pg›O”^0ÜƒÁTxvzmN—‰wmÏ‘„vnfß˜Pgÿàeº‹=fTØšdlöe8TD–Bg(Nˆ«l„v°eœœ‰wÒuÿØ=fšRÏ‘%N(Œ„vùRgqžRŒš0\n\n§Y1§!¹pùpj™ß˜PgïSåNN§Y200§!—RYe›RÏ‘øv’Nlbc"
@@ -72,67 +79,76 @@
  AB1_food_research_decision_auto_off_desc:0 ""
  AB1_food_research_decision_reverse_title:0 ")R(uäVïy"
  AB1_food_research_decision_reverse_desc:0 "S§Y1§!¹pùpj™ß˜Pglbc:N200¹p—RYe›RÏ‘0"
- AB1_food_menus_ct:0 "SbV§T*`ir™etùpj™§!ÜƒUS"
- AB1_food_menus_ctt:0 "bìN	g³Y„vß˜PgÿNôvÿ"
  AB1_food_research_decision_reverse_ctt:0 "ùpj™ß˜PgN:N00"
  FoodResearchV_ct1:0 "ùpj™ß˜PgžX R§Y1§!¹p"
  FoodResearchV_cts1:0 "ùpj™ß˜PgÏQS§Y1§!¹p"
  GUI_anbi_food.1.zzz:0 "£anbi_GUI_button_close£"
- GUI_anbi_food.1.t:0 "    *`ir™etùpj™ÜƒUS\n£anbi_food_project_bg£"
- GUI_anbi_food.1.d:0 "\n£anbi_food_project_desc£"
- GUI_anbi_food.1.orcs.a:0 "[Root.AnbiEatOrcsA]"
- GUI_anbi_food.1.orcs.b:0 "[Root.AnbiEatOrcsB]"
- GUI_anbi_food.1.orcs.c:0 "[Root.AnbiEatOrcsC]"
- GUI_anbi_food.1.goblin:0 "[Root.AnbiEatGoblin]"
- GUI_anbi_food.1.liver:0 "[Root.AnbiEatGreenskinliver]"
- GUI_anbi_food.1.troll:0 "[Root.AnbiEatTroll]"
- GUI_anbi_food.1.centaur:0 "[Root.AnbiEatCentaur]"
- GUI_anbi_food.1.evil_elven:0 "[Root.AnbiEatEvilElven]"
- GUI_anbi_food.1.harpy:0 "[Root.AnbiEatHarpy]"
- GUI_anbi_food.1.gnollish:0 "[Root.AnbiEatGnollish]"
- GUI_anbi_food.1.xianling:0 "[Root.AnbiEatXianling]"
- GUI_anbi_food.1.ogre:0 "[Root.AnbiEatOgre]"
- GUI_anbi_food.1.kobold:0 "[Root.AnbiEatKobold]"
- GUI_anbi_food.1.khet:0 "[Root.AnbiEatKhet]"
- anbi_eat_orcs_a.e:0 "£option_eat_orcs_a_e£"
- anbi_eat_orcs_a.g:0 "£option_eat_orcs_a_g£"
- anbi_eat_orcs_a.t:0 "£option_eat_orcs_a_t£"
- anbi_eat_orcs_b.e:0 "£option_eat_orcs_b_e£"
- anbi_eat_orcs_b.g:0 "£option_eat_orcs_b_g£"
- anbi_eat_orcs_b.t:0 "£option_eat_orcs_b_t£"
- anbi_eat_orcs_c.e:0 "£option_eat_orcs_c_e£"
- anbi_eat_orcs_c.g:0 "£option_eat_orcs_c_g£"
- anbi_eat_orcs_c.t:0 "£option_eat_orcs_c_t£"
- anbi_eat_goblin_a.e:0 "£option_eat_goblin_a_e£"
- anbi_eat_goblin_a.g:0 "£option_eat_goblin_a_g£"
- anbi_eat_goblin_a.t:0 "£option_eat_goblin_a_t£"
- anbi_eat_greenskin_liver.e:0 "£option_eat_greenskin_liver_e£"
- anbi_eat_greenskin_liver.g:0 "£option_eat_greenskin_liver_g£"
- anbi_eat_greenskin_liver.t:0 "£option_eat_greenskin_liver_t£"
- anbi_eat_troll.e:0 "£option_eat_troll_e£"
- anbi_eat_troll.g:0 "£option_eat_troll_g£"
- anbi_eat_troll.t:0 "£option_eat_troll_t£"
- anbi_eat_centaur.e:0 "£option_eat_centaur_e£"
- anbi_eat_centaur.g:0 "£option_eat_centaur_g£"
- anbi_eat_centaur.t:0 "£option_eat_centaur_t£"
- anbi_eat_evil_elven.e:0 "£option_eat_evil_elven_e£"
- anbi_eat_evil_elven.g:0 "£option_eat_evil_elven_g£"
- anbi_eat_evil_elven.t:0 "£option_eat_evil_elven_t£"
- anbi_eat_harpy.e:0 "£option_eat_harpy_e£"
- anbi_eat_harpy.g:0 "£option_eat_harpy_g£"
- anbi_eat_harpy.t:0 "£option_eat_harpy_t£"
- anbi_eat_gnollish.e:0 "£option_eat_gnollish_e£"
- anbi_eat_gnollish.g:0 "£option_eat_gnollish_g£"
- anbi_eat_gnollish.t:0 "£option_eat_gnollish_t£"
- anbi_eat_xianling.e:0 "£option_eat_xianling_e£"
- anbi_eat_xianling.g:0 "£option_eat_xianling_g£"
- anbi_eat_xianling.t:0 "£option_eat_xianling_t£"
- anbi_eat_ogre.e:0 "£option_eat_ogre_e£"
- anbi_eat_ogre.g:0 "£option_eat_ogre_g£"
- anbi_eat_ogre.t:0 "£option_eat_ogre_t£"
- anbi_eat_kobold.e:0 "£option_eat_kobold_e£"
- anbi_eat_kobold.g:0 "£option_eat_kobold_g£"
- anbi_eat_kobold.t:0 "£option_eat_kobold_t£"
- anbi_eat_khet.e:0 "£option_eat_khet_e£"
- anbi_eat_khet.g:0 "£option_eat_khet_g£"
- anbi_eat_khet.t:0 "£option_eat_khet_t£"
+ anbi_eat_orcs_a.e:0 "9eÛ–p‰w"
+ anbi_eat_orcs_a.g:0 "9eÛ–p‰w"
+ anbi_eat_orcs_a.t:0 "óû–p‰w"
+ anbi_eat_orcs_b.e:0 "9eÛäp‰w"
+ anbi_eat_orcs_b.g:0 "9eÛäp‰w"
+ anbi_eat_orcs_b.t:0 "óûäp‰w"
+ anbi_eat_orcs_c.e:0 "9eÛNˆ w"
+ anbi_eat_orcs_c.g:0 "9eÛNˆ w"
+ anbi_eat_orcs_c.t:0 "óûNˆ w"
+ anbi_eat_goblin_a.e:0 "9eÛ¸p"
+ anbi_eat_goblin_a.g:0 "9eÛ¸p"
+ anbi_eat_goblin_a.t:0 "óû¸p"
+ anbi_eat_greenskin_liver.e:0 "9eÛppw"
+ anbi_eat_greenskin_liver.g:0 "9eÛppw"
+ anbi_eat_greenskin_liver.t:0 "óûppw"
+ anbi_eat_troll.e:0 "9eÛT›dl"
+ anbi_eat_troll.g:0 "9eÛT›dl"
+ anbi_eat_troll.t:0 "óûT›dl"
+ anbi_eat_centaur.e:0 "9eÛlš‰w"
+ anbi_eat_centaur.g:0 "9eÛlš‰w"
+ anbi_eat_centaur.t:0 "óûlš‰w"
+ anbi_eat_evil_elven.e:0 "9eÛX¾|"
+ anbi_eat_evil_elven.g:0 "9eÛX¾|"
+ anbi_eat_evil_elven.t:0 "óûX¾|"
+ anbi_eat_harpy.e:0 "9eÛpžË†"
+ anbi_eat_harpy.g:0 "9eÛpžË†"
+ anbi_eat_harpy.t:0 "óûpžË†"
+ anbi_eat_gnollish.e:0 "9eÛzŒür"
+ anbi_eat_gnollish.g:0 "9eÛzŒür"
+ anbi_eat_gnollish.t:0 "óûzŒür"
+ anbi_eat_xianling.e:0 "9eÛÙNup"
+ anbi_eat_xianling.g:0 "9eÛÙNup"
+ anbi_eat_xianling.t:0 "óûÙNup"
+ anbi_eat_ogre.e:0 "9eÛkp•"
+ anbi_eat_ogre.g:0 "9eÛkp•"
+ anbi_eat_ogre.t:0 "óûkp•"
+ anbi_eat_kobold.e:0 "9eÛ×r4Y"
+ anbi_eat_kobold.g:0 "9eÛ×r4Y"
+ anbi_eat_kobold.t:0 "óû×r4Y"
+ anbi_eat_khet.e:0 "9eÛkyr"
+ anbi_eat_khet.g:0 "9eÛkyr"
+ anbi_eat_khet.t:0 "óûkyr"
+ anbi_AB1_food_menu_text:0 "–NwTÍyT7hß˜Pg„vAmeQÿÛß˜tó`ckŠegŠ¥cÑ°sžRÿÙSZWšRNGSNSbìN„váOðN0\n\n(WÙÌ‘RúQ„v*`ir™etÿÏk!kÐcGS—ˆmw 1 ¹pùpj™ß˜Pgÿv^—=T(uùR”^áOag0"
+ anbi_AB1_food_menu_tab_tt:0 "SbV§T*`ir™etùpj™§!ÜƒUS"
+ anbi_AB1_food_menu_close_text:0 "sQí•ÜƒUS"
+ anbi_AB1_food_menu_close_tt:0 "sQí•ÜƒUS"
+ anbi_AB1_food_menu_lack_tt:0 "ùpj™ß˜PgN³ÿ—‰§Y1§!¹p"
+ anbi_AB1_food_menu_upgrade_tt:0 "ˆmw§Y1§!¹pùpj™ß˜PgÿÐcGSå‹™et"
+ anbi_AB1_food_menu_max_tt:0 "å‹™etòT¾0R§Góû§!"
+
+ # 2026-11-04 ÃW¯eNWÜƒUS v2ÿ*jE^h˜˜ + Ïcð‡e,gFhÿŸS 184x473 þVl‡eWR	ÿ
+ anbi_AB1_escan_banner_title:0 "NNWú‹ÑSUS¡‹R"
+# ûu˜	c®”ÿagîv…ÇNu˜öeMbubÿÁ‰ skills/eu4-gui-menu §3	ÿ
+ anbi_AB1_escan_page_prev_tt:0 "§YNNu˜§!"
+ anbi_AB1_escan_page_next_tt:0 "§YNNu˜§!"
+ anbi_AB1_food_page_prev_tt:0 "§YNNu˜§!"
+ anbi_AB1_food_page_next_tt:0 "§YNNu˜§!"
+# åTz	c®”‡eHhÿbuttonText V(uÿybkØpqÛ4þV	ÿ
+ anbi_AB1_escan_proj_one_culture:0 "NNWú‹(uí‹¡‹R"
+ anbi_AB1_escan_proj_river_transport:0 "NNWú‹oÐ¡‹R"
+ anbi_AB1_escan_proj_great_city:0 "tó`ÎW¡‹R,rN6–µk"
+ anbi_AB1_escan_proj_great_city_2:0 "tó`ÎW¡‹R,rŒN6–µk"
+ anbi_AB1_escan_proj_great_city_3:0 "tó`ÎW¡‹R,r	N6–µk"
+ anbi_AB1_escan_proj_field:0 "œQNÄ‰R"
+ anbi_AB1_escan_proj_research:0 "xvz:SÄ‰R"
+ anbi_AB1_escan_proj_launch_prepare:0 "ntÑSS:W"
+ anbi_AB1_escan_proj_rocket:0 "kp­råTN:S"
+ anbi_AB1_escan_proj_one_lang:0 "aS¯eTXú‹hÆQí‹¡‹R"
+ anbi_AB1_escan_desc_text:0 "°s‚YÊNÿ^ýVòT6qÍ‘ú^ÿ	NaS¯eTXú‹RVŽNNßu0jO:N^ýV„v¬Nu0W:Sÿ	NaS¯eTXú‹SteT:NN*NÝQ¼pAucƒ„vteSOÿv^ekOhT¹0W:S ReQ§PO'Y‹NN§!„vÛz0\nÙÌ‘US:y†Nck(WÛLˆ„vy˜îv0òTŒRb„vy˜îvŒTïSLˆ„vy˜îv0"

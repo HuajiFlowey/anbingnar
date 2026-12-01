@@ -21,7 +21,7 @@ anbi_fake_daxugo_mission = {
 	}
 	Y98_expand_the_bureaucracy = {
 		icon = mission_invade_kheterata
-		position = 1
+		position = 2
 		provinces_to_highlight = {  } 
 
 		trigger = {
@@ -32,7 +32,7 @@ anbi_fake_daxugo_mission = {
 	}
 	Y98_outward_gaze = {
 		icon = mission_invade_kheterata
-		position = 1
+		position = 3
 		provinces_to_highlight = {  } 
 
 		trigger = {

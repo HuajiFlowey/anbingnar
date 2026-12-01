@@ -32,6 +32,26 @@ anbi_daxugo_harem_reform = {
 		has_daxugo_harem = yes
 		can_change_primary_culture = no
 	}
+
+}
+anbi_daxugo_pleasure_reform = {
+	icon = "chinese_palace"
+	allow_normal_conversion = no
+	valid_for_nation_designer = no
+
+	allow_convert = no
+	lock_level_when_selected = yes
+
+	potential = {
+		OR = {
+			have_had_reform = anbi_daxugo_pleasure_reform
+			has_reform = anbi_daxugo_pleasure_reform
+		}
+	}
+
+	government_abilities = {
+		anbi_daxugo_harem_pleasure_mechanic
+	}
 }
 anbi_daxugo_constitutional_government = {
 	icon = "ballot_box"
@@ -103,6 +123,38 @@ anbi_daxugo_yanshenize_reform = {
 
 	custom_attributes = {
 		block_cultural_union = yes
+	}
+}
+anbi_daxugo_yanshenize_2_reform = {
+	icon = "parliament"
+	valid_for_nation_designer = no
+
+	lock_level_when_selected = yes
+
+	potential = {
+		OR = {
+			have_had_reform = anbi_daxugo_yanshenize_2_reform
+			has_reform = anbi_daxugo_yanshenize_2_reform
+		}
+	}
+
+	trigger = {
+		tag = Y98
+	}
+
+	modifiers = {
+		global_autonomy = -0.025
+		governing_capacity_modifier = 0.05
+		global_tax_modifier = 0.1
+		stability_cost_modifier = -0.35
+		legitimacy = 0.3
+		devotion = 0.3
+		horde_unity = 0.3
+		republican_tradition = 0.15
+		production_efficiency = 0.1
+		land_forcelimit_modifier = 0.1
+		mages_mana_regen = 0.5
+		trade_efficiency = 0.1
 	}
 }
 
@@ -185,6 +237,8 @@ anbi_castanor_state_reform = {
 	lock_level_when_selected = yes
 
 	custom_attributes = {
+		immortal_rulers = yes # this is for the tooltip, and for ruler_is_immortal - must be set when using foreign_slave_rulers for immortality
+		foreign_slave_rulers = yes # this makes you immune to all death, as you trigger no events in on_death_foreign_slave_ruler
 		disables_estate_church = yes
 		patrician_castanor_mechanic = yes
 		can_change_primary_culture = no
@@ -220,6 +274,8 @@ anbi_castanor_empire_reform = {
 	royal_marriage = no
 
 	custom_attributes = {
+		immortal_rulers = yes # this is for the tooltip, and for ruler_is_immortal - must be set when using foreign_slave_rulers for immortality
+		foreign_slave_rulers = yes # this makes you immune to all death, as you trigger no events in on_death_foreign_slave_ruler
 		patrician_castanor_mechanic = yes
 		can_change_primary_culture = no
 		locked_government_type = yes
@@ -402,7 +458,7 @@ anbi_kuhai_united_yanshen = {
 		has_reform = anbi_kuhai_united_yanshen
 		OR = {
 			tag = Y27
-			tag = Z65
+			tag = AB5
 		}
 	}
 	modifiers = {
@@ -457,7 +513,7 @@ anbi_kuhai_twin_republic = {
 anbi_kuhai_yanshen_parliament = {
 	potential = {
 		has_reform = anbi_kuhai_yanshen_parliament
-		tag = Z65
+		tag = AB5
 	}
 
 	valid_for_nation_designer = no
@@ -482,7 +538,7 @@ anbi_kuhai_yanshen_parliament = {
 anbi_kuhai_zhengdao_path_department = {
 	potential = {
 		has_reform = anbi_kuhai_zhengdao_path_department
-		tag = Z65
+		tag = AB5
 	}
 
 	valid_for_nation_designer = no
@@ -719,7 +775,7 @@ anbi_kuhai_the_republican_beacon = {
 }
 anbi_kuhai_the_light_from_east = {
 	potential = {
-		tag = Z65
+		tag = AB5
 		has_reform = anbi_kuhai_the_light_from_east
 	}
 

@@ -1,7 +1,7 @@
 SpriteTypes = {
 	SpriteType = {
-		name = "GFX_anbi_merfolk_shipgirls_gui_bg"
-		texturefile = "gfx/interface/anbi_merfolk_shipgirls/anbi_merfolk_shipgirls_gui_bg.dds"
+		name = "GFX_anbi_merfolk_shipgirls_menu_bg"
+		texturefile = "gfx/interface/anbi_merfolk_shipgirls/anbi_merfolk_shipgirls_menu_bg.dds"
 		loadType = "INGAME"
 	}
 	SpriteType = {

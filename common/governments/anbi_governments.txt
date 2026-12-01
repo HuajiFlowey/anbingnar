@@ -1,6 +1,4 @@
-# anbingnar governments：本体 monarchy/republic 的改名快照（anbingnar_monarchy / anbi_republic）+ anbi 自有改革插入（均带 #anbi 标注）
-# 快照底本：Anbennar-PublicFork common/governments/00_governments.txt（2026-08-16 版）；2026-08-31 由 anbi_port_tools/sync_governments_202608.js 同步缺失条目 40 条（含共和制 T6 parliamentary_reform）+ vanrahar_rule_claw 层级迁移（T7→T6）
-# 本体更新后复跑：node sync_governments_202608.js check（预期差集仅剩 fanwang_administration / halessi_hegemon_reform 两处有意注释）
+# 本文件的设计说明/改动记录已迁出：skill eu4-mod-dev/references/comment-archive.md §12
 
 anbingnar_monarchy = {
 	reform_levels = {
@@ -481,6 +479,8 @@ anbingnar_monarchy = {
 			reforms = {
 				#anbi
 				anbi_castanor_the_true_cult_reform
+				anbi_daxugo_yanshenize_2_reform
+				anbi_daxugo_pleasure_reform
 
 				# papal_embassy_reform
 				# lands_for_the_monasteries_reform

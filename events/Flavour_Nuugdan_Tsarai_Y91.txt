@@ -346,7 +346,7 @@ country_event = {
 }
 
 #The plight of the upper raheni
-#11上罗祆收狗 任务取代
+#11 上罗祆收狗
 
 #Greasing Rung Palms
 #12整合古天国小弟
@@ -450,16 +450,16 @@ country_event = {
 	option = {
 		name = anbi_flavor_nuugdan_tsarai.19.a
 		ai_chance = { factor = 100 }
-			add_years_of_income = -0.1
-			add_mil_power = -100
-			add_country_modifier = {
-				name = Y98_brown_orc_shock_infantry
-				duration = -1
-			}
-			add_army_professionalism = -0.05
-			add_army_tradition = -10
-			add_accepted_culture = brown_orc
-			large_increase_of_orcish_tolerance_effect = yes
+		add_years_of_income = -0.1
+		add_mil_power = -100
+		add_country_modifier = {
+			name = Y98_brown_orc_shock_infantry
+			duration = -1
+		}
+		add_army_professionalism = -0.05
+		add_army_tradition = -10
+		anb_add_accepted_culture_or_dip_power = { culture = guwaadun free = yes }
+		large_increase_of_orcish_tolerance_effect = yes
 	}
 	
 	#reject the orcs
@@ -471,9 +471,8 @@ country_event = {
 }
 
 #Damestear of the east
-#20获取月泪，纯旧版洋人没活的体现
+#20 获取月泪
 
-# 原旧版废稿，安饼移除 21
 
 ##破面者灾难
 #Daxugo Disaster
@@ -1914,9 +1913,9 @@ country_event = {
 }
 
 #Bheng Temple
-#40-47旧盗脸灵和本古达克内容
+#40-47 盗脸灵与本古达克内容
 
-#48-60旧版本大徐改革
+#48-60 大徐改革
 #Great Daxugo Legal Code: Urban Areas
 country_event = {
 	id = flavor_nuugdan_tsarai.48
@@ -3358,7 +3357,7 @@ country_event = {
 }
 
 #fear of yanshen
-#77烟州梦魇，现原版shuvuush
+#77烟洲梦魇，现原版shuvuush
 #7879畜生oa反复触发的省份长elseif，洋人不会写别写
 #80-81节日比武胜利，现原版shuvuush
 #82-84纯畜生的手写省份修正给予

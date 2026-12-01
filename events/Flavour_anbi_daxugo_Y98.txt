@@ -1,8 +1,49 @@
 
 namespace = anbi_daxugo
-#无面女王伟大征服事件链 1-5 部分被注释并迁徙到他处
-#1原征服开始
+#开头介绍（0开头）
+country_event = {
+	id = anbi_daxugo.0
+	title = anbi_daxugo.0.t
+	desc = anbi_daxugo.0.d
+	picture = anbingnar_eventPicture
 
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = {
+		ai = no
+		tag = Y91
+	}
+
+	immediate = {
+		Y05 = { clr_country_flag = ljh_jiangdu_war_flag }
+		Y13 = { clr_country_flag = ljh_jiangdu_war_flag }
+	}
+
+	option = {
+		name = anbi_daxugo.0.a
+	}
+}
+#碳的自定义国家提示，感谢碳佬当年的支持
+country_event = {
+	id = anbi_daxugo.1
+	title = anbi_daxugo.1.t
+	desc = anbi_daxugo.1.d
+	picture = AIRSHIP_SKYPORT_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = {
+		ai = no
+		is_playing_custom_nation = yes
+		capital_scope = {
+			superregion = gozengun_superregion
+		}
+	}
+
+	option = {
+		name = anbi_daxugo.0.a
+	}
+}
 #2征服胜利
 country_event = {
 	id = anbi_daxugo.2
@@ -174,12 +215,13 @@ country_event = {
 	fire_only_once = yes
 	is_triggered_only = yes
 	immediate = {
-		hidden_effect = { set_estate_privilege = anbi_daxugo_waiqi_harem_privilege }
+		hidden_effect = { set_estate_privilege = anbi_daxugo_waiqi_harem_privilege  set_estate_privilege = anbi_daxugo_harem_actions_privilege }
 	}
 
 	option = {
 		name = anbi_daxugo.6.a
 		set_estate_privilege = anbi_daxugo_waiqi_harem_privilege
+		set_estate_privilege = anbi_daxugo_harem_actions_privilege
 	}
 }
 #7商婿殖产兴业
@@ -229,10 +271,6 @@ country_event = {
 		name = anbi_daxugo.15.a
 	}
 }
-
-#盗脸灵事件链6-11,为适应新版本盗脸灵机制而移除
-#12-14是先前版本的转线事件，已移除
-#15是共和走向的事件，已被移除
 
 #16湖人，完蛋了！
 country_event = {
@@ -364,9 +402,10 @@ country_event = {
 		}
 	}
 }
-#18为古瓦穆德神的补丁，为适应新版本而移除
-#19为处理命令的事件，为适应北方起义而移除
-#20为降低难度的无面永生事件，已移除
+
+
+
+
 
 
 #100 MT
@@ -471,6 +510,48 @@ country_event = {
 		}
 	}
 }
+#101龙大地精
+country_event = {
+	id = anbi_daxugo.101 #hobgoblins tyrant event
+	title = anbi_daxugo.101.t
+	desc = anbi_daxugo.101.d
+	picture = ONI_FORTRESS_eventPicture #needs better pic
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = anbi_daxugo.101.a #accept the hobgoblins
+		add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
+		large_increase_of_hobgoblin_tolerance_effect = yes
+		capital_scope = {
+			add_hobgoblin_minority_size_effect = yes
+		}
+		anb_add_accepted_culture_or_dip_power = { culture = dragon_command free = yes }
+		custom_tooltip = hobgoblin_elite_mercs_enabled_tt
+		custom_tooltip = merc_elite_no_army_prof_tt
+		hidden_effect = { 
+			unlock_merc_company = { merc_company = merc_bianfang_hobgoblin_army }
+		}
+	}
+	
+	option = {
+		name = anbi_daxugo.101.b #expel them from Haless
+		large_decrease_of_hobgoblin_tolerance_effect = yes
+		custom_tooltip = bianfang_raheni_appeased_tt
+		add_legitimacy = 10
+		hidden_effect = {
+			every_owned_province = {
+				limit = { culture_group = upper_raheni }
+				add_province_modifier = {
+					name = bianfang_upper_raheni_appeased_modifier
+					duration = 36500
+				}
+			}
+		}
+	}
+}
+
+
 
 #爱猫爱仙灵TV
 country_event = { 
@@ -584,39 +665,6 @@ country_event = {
 	}
 
 }
-
-#后宫烟化 - 已注释（保持原样）
-	# country_event = {
-	# 	id = anbi_daxugo.31416
-	# 	picture = QUEEN_AT_COUNCIL_TABLE_eventPicture
-	# 	title = anbi_daxugo.31416.t
-	# 	desc = anbi_daxugo.31416.d
-
-	# 	fire_only_once = yes
-		
-	# 	mean_time_to_happen = {
-	# 		days = 114
-	# 	}
-	# 	trigger = {
-	# 		4871 = {
-	# 			OR = {
-	# 				has_province_modifier = Y98_huagai_palace
-	# 				has_province_modifier = Y98_tanxiang_palace
-	# 				has_province_modifier = Y98_rahen_palace
-	# 				has_province_modifier = Y98_southest_palace
-	# 				has_province_modifier = Y98_harimari_palace
-	# 			}
-	# 		}
-	# 	}
-	# 	option = {
-	# 		name = anbi_daxugo.31416.a
-	# 		set_country_flag = Y98_marry_with_yan
-	# 		country_event = {
-	# 			id = anbi_daxugo.44446
-	# 		}
-	# 	}
-	# }
-
 
 #大巡游与holi
 country_event = {
@@ -828,6 +876,7 @@ country_event = {
 			duration = -1
 		}
 		set_ruler_flag = Y98_I_love_holi_cflag
+		anbi_daxugo_romance_start = { WHICH = 1 }
 		hidden_effect = {
 			country_event = {
 				id = anbi_daxugo.31427 days = 365
@@ -866,6 +915,7 @@ country_event = {
 
 	option = {
 		name = anbi_daxugo.31427.b
+		anbi_daxugo_romance_end = yes
 		clr_ruler_flag = Y98_I_love_holi_cflag
 		clr_country_flag = Y98_holi_is_watching_you
 		remove_country_modifier = Y98_I_love_holi
@@ -902,6 +952,7 @@ country_event = {
 
 	option = {
 		name = anbi_daxugo.31428.b
+		anbi_daxugo_romance_end = yes
 		clr_ruler_flag = Y98_I_love_holi_cflag		
 		clr_country_flag = Y98_holi_is_watching_you
 		remove_country_modifier = Y98_I_love_holi
@@ -990,6 +1041,7 @@ country_event = {
 			custom_tooltip = anbi_daxugo.31431_ct
 		}
 		remove_country_modifier = Y98_I_love_holi
+		anbi_daxugo_romance_end = yes
 		swap_non_generic_missions = yes
 	}
 }
@@ -1046,6 +1098,7 @@ country_event = {
 	
 	immediate = {
 		clr_country_flag = Y98_holi_is_watching_you
+		anbi_daxugo_romance_end = yes
 	}
 
 	option = {
@@ -1535,12 +1588,7 @@ country_event = {
 	desc = anbi_daxugo.31444.d
 	
 	fire_only_once = yes
-	trigger = {
-		has_country_flag = gowon_is_daxugo
-	}
-	mean_time_to_happen = {
-		days = 1
-	}
+	is_triggered_only = yes
 	immediate = {
 		hidden_effect = {
 			for = {
@@ -1641,6 +1689,7 @@ country_event = {
 		name = anbi_daxugo.31447.a
 		custom_tooltip = anbi_daxugo.31447_ct
 		set_country_flag = anbi_y98_I_love_wumou
+		anbi_daxugo_romance_start = { WHICH = 2 }
 		hidden_effect = {
 			set_variable = {
 				which = anbi_y98_wumou_test_battle
@@ -1706,6 +1755,7 @@ country_event = {
 			name = y98_wumou_consort_modifier
 			duration = -1
 		}
+		anbi_daxugo_romance_end = yes
 	}
 }
 #在追求中死亡
@@ -1734,6 +1784,7 @@ country_event = {
 		name = anbi_daxugo.31450.b
 		custom_tooltip = anbi_daxugo.31450_ct
 		clr_country_flag = anbi_y98_I_love_wumou
+		anbi_daxugo_romance_end = yes
 		hidden_effect = {
 			set_variable = {
 				which = anbi_y98_wumou_test_battle
@@ -1915,48 +1966,6 @@ country_event = {
 	}
 }
 
-
-#开头介绍（44444开头）
-country_event = {
-	id = anbi_daxugo.44444
-	title = anbi_daxugo.44444.t
-	desc = anbi_daxugo.44444.d
-	picture = anbingnar_eventPicture
-
-	fire_only_once = yes
-	is_triggered_only = yes
-	trigger = {
-		ai = no
-		tag = Y91
-	}
-
-	immediate = {
-		Y05 = { clr_country_flag = ljh_jiangdu_war_flag }
-		Y13 = { clr_country_flag = ljh_jiangdu_war_flag }
-	}
-
-	option = {
-		name = anbi_daxugo.44444.a
-	}
-}
-
-country_event = {
-	id = anbi_daxugo.44445
-	title = anbi_daxugo.44445.t
-	desc = anbi_daxugo.44445.d
-	picture = AIRSHIP_SKYPORT_eventPicture
-
-	fire_only_once = yes
-	is_triggered_only = yes
-	trigger = {
-		ai = no
-		is_playing_custom_nation = yes
-	}
-
-	option = {
-		name = anbi_daxugo.44444.a
-	}
-}
 #解释与鸣谢
 country_event = {
 	id = anbi_daxugo.44446
@@ -2006,8 +2015,8 @@ country_event = {
 country_event = {
 	id = anbi_daxugo.70000
 	picture = QUEEN_AT_COUNCIL_TABLE_eventPicture
-	title = anbi_daxugo.44445.t
-	desc = anbi_daxugo.44445.d
+	title = anbi_daxugo.1.t
+	desc = anbi_daxugo.1.d
 
 	hidden = yes
 
@@ -2025,7 +2034,7 @@ country_event = {
 	}
 
 	option = {
-		name = anbi_daxugo.44444.a
+		name = anbi_daxugo.0.a
 		every_owned_province = {
 			limit = {
 				NOT = {
@@ -2048,8 +2057,8 @@ country_event = {
 	id = anbi_daxugo.70001
 	picture = QUEEN_AT_COUNCIL_TABLE_eventPicture
 
-	title = anbi_daxugo.44445.t
-	desc = anbi_daxugo.44445.d
+	title = anbi_daxugo.1.t
+	desc = anbi_daxugo.1.d
 	hidden = yes
 
 	trigger = {
@@ -2064,7 +2073,7 @@ country_event = {
 	}
 
 	option = {
-		name = anbi_daxugo.44444.a
+		name = anbi_daxugo.0.a
 		every_owned_province = {
 			limit = {
 				superregion = escann_superregion
@@ -2075,6 +2084,268 @@ country_event = {
 			add_province_modifier = {
 				name = Y98_escann_rule_modifier
 				duration = -1
+			}
+		}
+	}
+}
+
+
+
+
+
+
+#31510：后宫托管周期提示（结算在 immediate）
+
+country_event = {
+	id = anbi_daxugo.31510
+	title = anbi_daxugo.31510.t
+	desc = anbi_daxugo.31510.d
+	picture = NOBLE_ESTATE_eventPicture
+	is_triggered_only = yes
+
+	#实际结算统一在 immediate（2026-12-01 起）；选项只负责展示 tooltip
+	immediate = {
+		if = {
+			limit = { NOT = { anbi_daxugo_romance_active = yes } } #感情线期间托管冻结
+			anbi_daxugo_harem_auto_cycle_run = yes
+		}
+	}
+
+	option = {
+		name = anbi_daxugo.31510.a
+		trigger = { has_country_flag = anbi_daxugo_harem_yanshen_auto_report }
+		custom_tooltip = anbi_daxugo_harem_auto_report_yanshen_ct
+	}
+	option = {
+		name = anbi_daxugo.31510.b
+		trigger = { has_country_flag = anbi_daxugo_harem_kai_auto_report }
+		custom_tooltip = anbi_daxugo_harem_auto_report_kai_ct
+	}
+	option = {
+		name = anbi_daxugo.31510.c
+		trigger = { has_country_flag = anbi_daxugo_harem_tanxiang_auto_report }
+		custom_tooltip = anbi_daxugo_harem_auto_report_tanxiang_ct
+	}
+	option = {
+		name = anbi_daxugo.31510.e
+		trigger = { has_country_flag = anbi_daxugo_harem_jinan_auto_report }
+		custom_tooltip = anbi_daxugo_harem_auto_report_jinan_ct
+	}
+	option = {
+		name = anbi_daxugo.31510.f
+		trigger = { has_country_flag = anbi_daxugo_harem_rahen_auto_report }
+		custom_tooltip = anbi_daxugo_harem_auto_report_rahen_ct
+	}
+	option = {
+		name = anbi_daxugo.31510.g
+		trigger = { has_country_flag = anbi_daxugo_harem_harimari_auto_report }
+		custom_tooltip = anbi_daxugo_harem_auto_report_harimari_ct
+	}
+	option = {
+		name = anbi_daxugo.31510.h
+		trigger = { has_country_flag = anbi_daxugo_harem_khet_auto_report }
+		custom_tooltip = anbi_daxugo_harem_auto_report_khet_ct
+	}
+	option = {
+		name = anbi_daxugo.31510.i
+		trigger = { has_country_flag = anbi_daxugo_harem_burwar_auto_report }
+		custom_tooltip = anbi_daxugo_harem_auto_report_burwar_ct
+	}
+	option = {
+		name = anbi_daxugo.31510.j
+		trigger = { always = yes }
+	}
+}
+
+#31600~31605：烟化、改俗风味事件链
+country_event = {
+	id = anbi_daxugo.31600
+	title = anbi_daxugo.31600.t
+	desc = anbi_daxugo.31600.d
+	picture = NOMAD_ESTATE_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = anbi_daxugo.31600.a
+		4842 = { add_center_of_trade_level = 1 }
+		jinqiu_area = {
+			change_culture = ROOT
+			change_religion = ROOT
+			add_base_tax = 1
+			add_base_production = 1
+			add_base_manpower = 1
+			add_permanent_province_modifier = {
+				name = anbi_Y91_jindeshi_valley_buff
+				duration = 7300
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbi_daxugo.31601
+	title = anbi_daxugo.31601.t
+	desc = anbi_daxugo.31601.d
+	picture = DISCIPLINED_SOLDIERS_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = anbi_daxugo.31601.a
+		4846 = {
+			add_base_manpower = -1
+			add_base_production = -1
+			add_base_tax = -1
+			change_religion = ROOT
+			change_culture = ROOT
+			add_permanent_province_modifier = {
+				name = anbi_Y91_jindeshi_valley_buff
+				duration = 7300
+			}
+		}
+		4826 = {
+			add_base_manpower = -1
+			add_base_production = -1
+			add_base_tax = -1
+			change_religion = ROOT
+			change_culture = ROOT
+			add_permanent_province_modifier = {
+				name = anbi_Y91_jindeshi_valley_buff
+				duration = 7300
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbi_daxugo.31602
+	title = anbi_daxugo.31602.t
+	desc = anbi_daxugo.31602.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = anbi_daxugo.31602.a
+		4859 = {
+			change_religion = ROOT
+			change_culture = ROOT
+			add_province_modifier = {
+				name = Y91_yanzhong_supply_system
+				duration = 3650
+			}
+			add_permanent_province_modifier = {
+				name = anbi_Y91_jindeshi_valley_buff
+				duration = 18250
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbi_daxugo.31603
+	title = anbi_daxugo.31603.t
+	desc = anbi_daxugo.31603.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = anbi_daxugo.31603.a
+		5406 = {
+			add_base_tax = -1
+			add_base_production = -1
+			add_base_manpower = -1
+		}
+		5408 = {
+			add_base_tax = -1
+			add_base_production = -1
+		}
+		5417 = {
+			add_base_tax = -1
+			add_base_manpower = -1
+		}
+		4923 = {
+			change_culture = ROOT
+			change_religion = ROOT
+			add_base_tax = 1
+			add_base_production = 1
+			add_base_manpower = 1
+			add_permanent_province_modifier = {
+				name = anbi_Y91_jindeshi_valley_buff
+				duration = 7300
+			}
+		}
+		4922 = {
+			change_culture = ROOT
+			change_religion = ROOT
+			add_base_tax = 1
+			add_base_production = 1
+			add_base_manpower = 1
+			add_permanent_province_modifier = {
+				name = anbi_Y91_jindeshi_valley_buff
+				duration = 7300
+			}
+		}
+		4918 = {
+			change_culture = ROOT
+			change_religion = ROOT
+			add_base_tax = 1
+			add_base_production = 1
+			add_base_manpower = 1
+			add_permanent_province_modifier = {
+				name = anbi_Y91_jindeshi_valley_buff
+				duration = 7300
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbi_daxugo.31604
+	title = anbi_daxugo.31604.t
+	desc = anbi_daxugo.31604.d
+	picture = WAR_OF_THE_ROSES_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = anbi_daxugo.31604.a
+		shamakhad_region = {
+			if = {
+				limit = { culture_group = upper_raheni }
+				change_culture = luoxian
+				change_religion = ROOT
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbi_daxugo.31605
+	title = anbi_daxugo.31605.t
+	desc = anbi_daxugo.31605.d
+	picture = BIG_STAR_IN_SKY_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = anbi_daxugo.31605.a
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					superregion = yanshen_superregion
+					culture = ROOT
+				}
+				change_culture = daxug
+				remove_province_modifier = anbi_Y91_jindeshi_valley_buff
 			}
 		}
 	}

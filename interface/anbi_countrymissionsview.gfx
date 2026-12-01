@@ -32,4 +32,47 @@ spriteTypes = {
 		effectFile = "gfx/FX/buttonstate.lua"
 		loadType = "INGAME"
 	}
+	spriteType = {
+		name = "GFX_anbi_AB1_escan_project_tab"
+		texturefile = "gfx//interface//anbi_mission_tabs//anbi_AB1_escan_project_tab.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_anbi_AB1_food_menu_tab"
+		texturefile = "gfx//interface//anbi_mission_tabs//anbi_AB1_food_menu_tab.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_anbi_AB3_shipgirl_tab"
+		texturefile = "gfx//interface//anbi_mission_tabs//anbi_AB3_shipgirl_tab.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_anbi_btn_transparent_200"
+		texturefile = "gfx//interface//anbi_menu_buttons//anbi_btn_transparent_200.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_anbi_AB1_btn_e_200"
+		texturefile = "gfx//interface//anbi_menu_buttons//anbi_AB1_btn_e_200.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_anbi_AB1_btn_g_200"
+		texturefile = "gfx//interface//anbi_menu_buttons//anbi_AB1_btn_g_200.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_anbi_AB1_btn_t_200"
+		texturefile = "gfx//interface//anbi_menu_buttons//anbi_AB1_btn_t_200.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_anbi_AB1_btn_d_200"
+		texturefile = "gfx//interface//anbi_menu_buttons//anbi_AB1_btn_d_200.dds"
+		loadType = "INGAME"
+	}
 }

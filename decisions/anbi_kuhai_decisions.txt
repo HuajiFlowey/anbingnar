@@ -9,7 +9,10 @@ country_decisions = {
 				}
 			}
 			has_country_flag = the_greatest_yanshen
-			tag = Y27
+			OR = {
+				tag = Y27
+				tag = AB5
+			}
 		}
 		allow = {
 			OR = {
@@ -559,7 +562,7 @@ country_decisions = {
 		color = { 225 225 225 }
 		potential = {
 			has_country_flag = anbi_kuhai_the_sky_is_feiten_cf
-			tag = Z65
+			tag = AB5
 			NOT = {
 				has_country_flag = anbi_kuhai_feiten_department_open
 			}
@@ -1074,7 +1077,7 @@ country_decisions = {
 		}
 		allow = {
 			4420 = {
-				country_or_subject_holds = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			1361 = {
 				is_strongest_trade_power = ROOT

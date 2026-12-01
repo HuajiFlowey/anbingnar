@@ -157,11 +157,8 @@ country_decisions = {
 		allow = {
 		}
 		effect = {
-			clr_country_flag = anbi_merfolk_shipgirl_reserach_menu_cf
 			hidden_effect = {
-				country_event = {
-					id = GUI_merfolk_shipgirls.1
-				}
+				anbi_AB3_shipgirl_menu_open = yes
 			}
 		}
 		ai_will_do = {

@@ -1,4 +1,4 @@
-#覆盖飞腾任务的原因：对本体任务树 potential 注入苦海排除块（NOT the_greatest_yanshen / kuhai_or_was_kuhai_target），防止本体飞腾任务树与苦海自有任务树抢占任务槽。#2026-08-30 以新版本体任务树为底重新生成；除 potential 外与本体一致。
+# 本文件的设计说明/改动记录已迁出：skill eu4-mod-dev/references/comment-archive.md §13
 feiten_missions_1_early = {
 	slot = 1
 	generic = no

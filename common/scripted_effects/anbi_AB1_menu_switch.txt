@@ -1,0 +1,36 @@
+# 血卡任务视图：两个自定义菜单（项目 / 料理）的互斥开关
+#
+# 为什么要互斥：两个面板都是 614×632、position 都是 (600,10)，一旦两个 panel_open 旗
+# 同时为真，两个 custom_window 会在同一位置整块叠在一起（后定义的压在先定义的上面），
+# 表现为文字/按钮互相穿帮。
+#
+# 约定：所有「打开菜单」的入口（custom_gui 的 tab、控制台决议、将来的任务/事件）
+# 一律调用这里的 effect，不要直接 set_country_flag —— 否则互斥会被绕过。
+#
+# 入口旗（本菜单是否已解锁）与展开旗（本菜单是否正打开）是两回事：
+#   anbi_ab1_the_castanor_development_menu_open / food_menu_GUI_open = 已解锁
+#   anbi_AB1_escan_panel_open / anbi_AB1_food_panel_open          = 正打开
+# 切换菜单时只动展开旗，入口旗保留。
+
+# 打开卡斯塔诺发展计划（埃斯坎工程）——同时关掉料理菜单
+anbi_AB1_menu_open_project = {
+	set_country_flag = anbi_AB1_escan_panel_open
+	clr_country_flag = anbi_AB1_food_panel_open
+	# 翻页状态（条目超过一页时才启用）也跟着复位，避免下次打开停在旧页
+	clr_country_flag = anbi_AB1_escan_page_1
+	clr_country_flag = anbi_AB1_escan_page_2
+}
+
+# 打开怪物料理烹饪菜单——同时关掉工程菜单
+anbi_AB1_menu_open_food = {
+	set_country_flag = anbi_AB1_food_panel_open
+	clr_country_flag = anbi_AB1_escan_panel_open
+	clr_country_flag = anbi_AB1_food_page_1
+	clr_country_flag = anbi_AB1_food_page_2
+}
+
+# 兜底：把两个视图都关掉（给控制台/调试用）
+anbi_AB1_menu_close_all = {
+	clr_country_flag = anbi_AB1_escan_panel_open
+	clr_country_flag = anbi_AB1_food_panel_open
+}

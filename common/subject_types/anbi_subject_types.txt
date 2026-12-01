@@ -1,6 +1,5 @@
 anbi_kuhai_republican_subject_state = {
     copy_from = default
-    can_have_great_projects_moved_by_overlord = no
 
     # Triggers:
     is_potential_overlord = {
@@ -14,76 +13,93 @@ anbi_kuhai_republican_subject_state = {
 
     # Properties:
     can_fight_independence_war = no
-    joins_overlords_wars = yes
     joins_colonial_wars = yes
-    is_voluntary = no
     overlord_can_attack = yes
     takes_diplo_slot = no
     base_liberty_desire = -10
     liberty_desire_negative_prestige = 1.0
-    relative_power_class = 1
     should_quit_wars_on_activation = no
-    can_have_subjects_of_other_types = no
-    uses_military_focus = no
     overlord_protects_external = yes
-    counts_for_borders = no
+    # counts_for_borders = no 这条决定了属国是否被视作非朝贡属国
 	overlord_enforce_peace_attacking = yes
-
-    can_use_claims = yes
-    share_rebel_popup = yes
     can_transfer_in_peace = no
-    can_set_mil_focus = yes
-    can_send_missionary_to_subject = yes
-    overlord_can_fabricate_for = yes
-    does_overlord_size_count_for_warscore_cost = no
-    can_concentrate_development = no
     extend_trading_range = yes
     
     liberty_desire_development_ratio = 0.05
     trust_on_start = 0								 # 1.0 represents the amount payed by vassals
 	liberty_desire_revolution = 0 
     
-    overlord_opinion_modifier = is_democratic_sphere_of_influence_overlord
-    subject_opinion_modifier = is_democratic_sphere_of_influence_subject
-    
-    can_fight = {
-    }
-    can_rival = {
-    }
-    can_ally = {
-    }
-    can_marry = {
-    }
-	forcelimit_to_overlord = 0				
-    naval_forcelimit_to_overlord = 0  				
-    manpower_to_overlord = 0   						
-    sailors_to_overlord = 0
+    overlord_opinion_modifier = is_anbi_kuhai_republican_subject_state_overlord
+    subject_opinion_modifier = is_anbi_kuhai_republican_subject_state_subject
 
     # Subject Interactions:
     # (continuous)
-    embargo_rivals = yes
     support_loyalists = yes
     subsidize_armies = yes
     send_officers = yes
     divert_trade= yes
     # (immediate)
-    placate_rulers = no
-    place_relative_on_throne = no
-    grant_province = yes
-    enforce_religion = yes
-    enforce_culture = no
-    grant_core_claim = no
-    takeondebt = yes
 	seize_territory = yes
     bestow_gifts = yes
     send_additional_troops = yes
-    demand_artifacts = no
-    demand_additional_tribute = no
-    conscript_general = yes
-    knowledge_sharing = yes
-    block_settlement_growth = no
-    allow_settlement_growth = no
 
     # Modifiers:
     modifier_subject = clear
+    modifier_subject = {
+       modifier = anbi_kuhai_republican_subject_state_modifier
+    }
+}
+
+anbi_wartime_ally = {
+    copy_from = default
+
+    sprite = GFX_icon_vassal
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_amvassal
+
+    # 唯一效果：跟随宗主参战
+    joins_overlords_wars = yes
+    joins_colonial_wars = no
+
+    pays_overlord = 0
+    forcelimit_to_overlord = 0
+    manpower_to_overlord = 0
+    naval_forcelimit_to_overlord = 0
+    sailors_to_overlord = 0
+    takes_diplo_slot = no
+    has_power_projection = no
+    uses_tariffs = no
+    transfer_trade_power = no
+    can_be_integrated = no
+    can_be_annexed = no
+    can_fight_independence_war = no
+    is_voluntary = no
+    can_release_in_peace = no
+    can_transfer_in_peace = no
+    can_release_and_play = no
+    can_use_claims = no
+    overlord_can_fabricate_for = no
+    can_gain_favors = no
+    forms_trade_companies = no
+    can_concentrate_development = no
+    can_have_subjects_of_other_types = yes
+    should_quit_wars_on_activation = no
+    counts_for_borders = yes
+    share_rebel_popup = no
+    gets_help_with_rebels = no
+    separatists_become_subjects = no
+    allows_taking_land_without_independence = no
+
+    # 忠诚度压到下限，保证开战时必定参战
+    base_liberty_desire = -10000
+    liberty_desire_development_ratio = 0
+    liberty_desire_negative_prestige = 0
+    liberty_desire_revolution = 0
+    relative_power_class = 0
+    trust_on_start = 0
+
+    modifier_subject = clear
+    modifier_overlord = clear
+    overlord_opinion_modifier = null
+    subject_opinion_modifier = null
 }

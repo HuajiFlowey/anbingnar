@@ -187,3 +187,44 @@ AB3_ideas = {
 		global_unrest = -2
 	}
 }
+
+Y98_new_ideas = {
+	trigger = {
+		tag = Y98
+	}
+	free = yes
+	start = {
+		cavalry_power = 0.2
+		advisor_cost = -0.15
+	}
+	bonus = {
+		max_absolutism = 10
+	}
+	anbi_Y98_third_conqueror_and_first_empire = {
+		core_creation = -0.1
+		stability_cost_modifier = -0.25
+	}
+	anbi_Y98_land_of_many = {
+		land_forcelimit_modifier = 0.2
+		global_manpower_modifier = 0.1
+	}
+	anbi_Y98_imperial_spears_and_yanshen_corps = { 
+		discipline = 0.05
+		cavalry_flanking = 0.5
+	}
+	anbi_the_harem_and_waiqi = {
+		governing_capacity_modifier = 0.15
+		monarch_admin_power = 1
+	}
+	anbi_Y98_prince_vassals = { 
+		administrative_efficiency = 0.05
+		reduced_liberty_desire_on_same_continent = 10
+	}
+	anbi_Y98_rite_of_following_heaven = { 
+		tolerance_own = 2
+		missionaries = 1
+	}
+	anbi_Y98_terror_birds_under_the_heaven = {
+		trade_goods_size_modifier = 0.1
+	}
+}

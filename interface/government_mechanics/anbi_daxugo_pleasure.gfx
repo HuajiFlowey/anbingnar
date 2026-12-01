@@ -1,0 +1,29 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_anbi_daxugo_pleasure_frame"
+		texturefile = "gfx/interface/government_mechanics/anbi_daxugo_pleasure/daxugo_harem_bar_frame.dds"
+		loadType = "INGAME"
+	}
+
+	progressbartype = {
+		name = "GFX_anbi_daxugo_pleasure_bar"
+		color = { 0.0 0.0 0.0 }
+		colortwo = { 1.0 1.0 1.0 }
+		textureFile1 = "gfx/interface/government_mechanics/anbi_daxugo_pleasure/anbi_daxugo_harem_bar_full.dds"
+		textureFile2 = "gfx/interface/government_mechanics/anbi_daxugo_pleasure/anbi_daxugo_harem_bar_empty.dds"
+		size = { x = 260 y = 20 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+
+	spriteType = {
+		name = "GFX_anbi_daxugo_pleasure"
+		texturefile = "gfx/interface/government_mechanics/anbi_daxugo_pleasure/anbi_daxugo_pleasure_icon.dds"
+		loadType = "INGAME"
+	}
+
+	spriteType = {
+		name = "GFX_monthly_anbi_daxugo_pleasure"
+		texturefile = "gfx/interface/ideas_eu4/anbi_daxugo_pleasure_monthly.dds"
+		loadType = "INGAME"
+	}
+}

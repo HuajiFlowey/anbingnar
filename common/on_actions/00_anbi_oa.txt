@@ -1,12 +1,13 @@
 on_startup = {
 	country_event = { id = flavor_nuugdan_tsarai.1 }
-	country_event = { id = anbi_daxugo.44444 }
-	country_event = { id = anbi_daxugo.44445 }
+	country_event = { id = anbi_daxugo.0 }
+	country_event = { id = anbi_daxugo.1 }
 	country_event = { id = bloody_castanor.1  days = 1 }
 	country_event = { id = anbi_merfolk.1 days = 1 }
 	country_event = { id = anbi_kuhai.10001 }
 	country_event = { id = anbitotal.1 }
 	country_event = { id = anbitotal.2 }
+	country_event = { id = anbi_refuge.1 }
 }
 
 on_queen_death = {
@@ -25,7 +26,6 @@ on_regent = {
 }
 
 on_monarch_death = {
-	country_event = { id = bloody_castanor.30 }
 	country_event = { id = anbi_daxugo.4 }
 	country_event = { id = anbi_daxugo.31433 }
 	country_event = { id = anbi_daxugo.31434 }

@@ -1,0 +1,45 @@
+namespace = anbi_refuge
+
+# 谟忒巴尔谷的先驱避难所苏醒：Qashdeam 部众进入封印，独立为避难所
+country_event = {
+	id = anbi_refuge.1
+	title = anbi_refuge.1.t
+	desc = anbi_refuge.1.d
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = U35
+		ai = no
+	}
+
+	option = {
+		name = anbi_refuge.1.a
+		2627 = {
+			add_core = A1B
+			cede_province = A1B
+			add_institution_embracement = {
+				which = feudalism
+				value = 100
+			}
+		}
+		switch_tag = A1B
+		A1B = {
+			change_government = tribal
+			change_technology_group = tech_bharbhen
+			define_ruler = {
+				name = "Alatheril"
+				dynasty = "Saelvir"
+				adm = 3
+				dip = 3
+				mil = 3
+				age = 43
+			}
+		}
+	}
+
+	option = {
+		name = anbi_refuge.1.b
+	}
+}

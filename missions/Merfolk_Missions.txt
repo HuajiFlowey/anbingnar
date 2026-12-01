@@ -340,39 +340,39 @@ anbi_merfolk_1 = {
 					suhratba_yahin_area = {
 						type = all
 						OR = {
-							country_or_subject_holds = ROOT
+							country_or_non_sovereign_subject_holds = ROOT
 							owner = { alliance_with = ROOT } 
 						}
 					}
 					suhratba_yaj_area = {
 						type = all
 						OR = {
-							country_or_subject_holds = ROOT
+							country_or_non_sovereign_subject_holds = ROOT
 							owner = { alliance_with = ROOT } 
 						}
 					}
 					baashi_badda_area = {
 						type = all
 						OR = {
-							country_or_subject_holds = ROOT
+							country_or_non_sovereign_subject_holds = ROOT
 							owner = { alliance_with = ROOT } 
 						}
 					}
 					6047 = {
 						OR = {
-							country_or_subject_holds = ROOT
+							country_or_non_sovereign_subject_holds = ROOT
 							owner = { alliance_with = ROOT } 
 						}
 					}
 					6048 = {
 						OR = {
-							country_or_subject_holds = ROOT
+							country_or_non_sovereign_subject_holds = ROOT
 							owner = { alliance_with = ROOT } 
 						}
 					}
 					6049 = {
 						OR = {
-							country_or_subject_holds = ROOT
+							country_or_non_sovereign_subject_holds = ROOT
 							owner = { alliance_with = ROOT } 
 						}
 					}
@@ -522,39 +522,39 @@ anbi_merfolk_1 = {
 							suhratba_yahin_area = {
 								type = all
 								OR = {
-									country_or_subject_holds = ROOT
+									country_or_non_sovereign_subject_holds = ROOT
 									owner = { alliance_with = ROOT } 
 								}
 							}
 							suhratba_yaj_area = {
 								type = all
 								OR = {
-									country_or_subject_holds = ROOT
+									country_or_non_sovereign_subject_holds = ROOT
 									owner = { alliance_with = ROOT } 
 								}
 							}
 							baashi_badda_area = {
 								type = all
 								OR = {
-									country_or_subject_holds = ROOT
+									country_or_non_sovereign_subject_holds = ROOT
 									owner = { alliance_with = ROOT } 
 								}
 							}
 							6047 = {
 								OR = {
-									country_or_subject_holds = ROOT
+									country_or_non_sovereign_subject_holds = ROOT
 									owner = { alliance_with = ROOT } 
 								}
 							}
 							6048 = {
 								OR = {
-									country_or_subject_holds = ROOT
+									country_or_non_sovereign_subject_holds = ROOT
 									owner = { alliance_with = ROOT } 
 								}
 							}
 							6049 = {
 								OR = {
-									country_or_subject_holds = ROOT
+									country_or_non_sovereign_subject_holds = ROOT
 									owner = { alliance_with = ROOT } 
 								}
 							}

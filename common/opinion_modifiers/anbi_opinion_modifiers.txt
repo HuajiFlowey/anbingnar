@@ -9,3 +9,9 @@ anbi_merfolk_wants_to_conquer = {
 anbi_merfolk_drinking = {
 	opinion = 100
 }
+is_anbi_kuhai_republican_subject_state_overlord = {
+	opinion = 25
+}
+is_anbi_kuhai_republican_subject_state_subject = {
+	opinion = 25
+}

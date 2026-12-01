@@ -1,0 +1,799 @@
+# 血卡「怪物料理烹饪菜单」——任务视图 tab + 面板
+# 入口：任务 anbi_ab1_eat_slowly 设 food_menu_GUI_open；tab 点开设 anbi_AB1_food_panel_open
+
+custom_window = {
+	name = anbi_AB1_food_menu_parent
+	potential = {
+		has_country_flag = food_menu_GUI_open
+		has_country_flag = anbi_AB1_food_panel_open
+		# 兜底：异常态（旧存档 / 控制台强加旗）两个展开旗同时为真时，工程面板优先渲染，避免两层叠在一起。
+		# 这里必须连入口旗一起判：只看展开旗的话，万一工程菜单被锁（入口旗没了）而展开旗残留，料理菜单会被永久压住。
+		NOT = {
+			AND = {
+				has_country_flag = anbi_ab1_the_castanor_development_menu_open
+				has_country_flag = anbi_AB1_escan_panel_open
+			}
+		}
+	}
+}
+
+custom_button = {
+	name = anbi_AB1_food_menu_tab
+	potential = {
+		has_country_flag = food_menu_GUI_open
+		NOT = { has_country_flag = anbi_AB1_food_panel_open }
+	}
+	trigger = { always = yes }
+	effect = {
+		# 走互斥开关：打开料理菜单的同时关掉工程菜单
+		hidden_effect = { anbi_AB1_menu_open_food = yes }
+	}
+	tooltip = anbi_AB1_food_menu_tab_tt
+}
+custom_button = {
+	name = anbi_AB1_food_menu_close
+	potential = { has_country_flag = anbi_AB1_food_panel_open }
+	trigger = { always = yes }
+	effect = {
+		hidden_effect = { clr_country_flag = anbi_AB1_food_panel_open }
+	}
+	tooltip = anbi_AB1_food_menu_close_tt
+}
+
+# 文本框
+custom_text_box = {
+	name = AB1_food_menus_title
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = AB1_food_menus_desc
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = anbi_AB1_food_menu_text
+	potential = { always = yes }
+}
+
+# 42 个食物按钮（14 菜 × e/g/t，同槽位互斥）
+custom_button = {
+	name = anbi_AB1_food_btn_orcs_a_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_orcs_a_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_orcs_a_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_orcs_a_upup }
+	}
+	trigger = {
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_orcs_a_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = orcs_a }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_orcs_a_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_orcs_a_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_orcs_a.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_orcs_a_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_orcs_b_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_orcs_b_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_orcs_b_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_orcs_b_upup }
+	}
+	trigger = {
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_orcs_b_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = orcs_b }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_orcs_b_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_orcs_b_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_orcs_b.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_orcs_b_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_orcs_c_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_orcs_c_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_orcs_c_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_orcs_c_upup }
+	}
+	trigger = {
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_orcs_c_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = orcs_c }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_orcs_c_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_orcs_c_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_orcs_c.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_orcs_c_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_goblin_a_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_goblin_a_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_goblin_a_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_goblin_a_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_goblin_a
+			has_global_flag = eat_goblin_a_up
+			has_global_flag = eat_goblin_a_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_goblin_a_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = goblin_a }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_goblin_a_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_goblin_a_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_goblin_a.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_goblin_a_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_greenskin_liver_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_greenskin_liver_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_greenskin_liver_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_greenskin_liver_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_greenskin_liver
+			has_global_flag = eat_greenskin_liver_up
+			has_global_flag = eat_greenskin_liver_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_greenskin_liver_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = greenskin_liver }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_greenskin_liver_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_greenskin_liver_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_greenskin_liver.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_greenskin_liver_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_troll_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_troll_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_troll_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_troll_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_troll
+			has_global_flag = eat_troll_up
+			has_global_flag = eat_troll_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_troll_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = troll }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_troll_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_troll_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_troll.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_troll_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_ogre_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_ogre_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_ogre_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_ogre_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_ogre
+			has_global_flag = eat_ogre_up
+			has_global_flag = eat_ogre_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_ogre_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = ogre }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_ogre_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_ogre_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_ogre.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_ogre_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_centaur_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_centaur_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_centaur_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_centaur_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_centaur
+			has_global_flag = eat_centaur_up
+			has_global_flag = eat_centaur_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_centaur_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = centaur }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_centaur_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_centaur_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_centaur.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_centaur_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_xianling_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_xianling_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_xianling_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_xianling_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_xianling
+			has_global_flag = eat_xianling_up
+			has_global_flag = eat_xianling_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_xianling_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = xianling }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_xianling_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_xianling_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_xianling.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_xianling_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_khet_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_khet_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_khet_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_khet_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_khet
+			has_global_flag = eat_khet_up
+			has_global_flag = eat_khet_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_khet_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = khet }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_khet_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_khet_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_khet.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_khet_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_evil_elven_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_evil_elven_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_evil_elven_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_evil_elven_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_evil_elven
+			has_global_flag = eat_evil_elven_up
+			has_global_flag = eat_evil_elven_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_evil_elven_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = evil_elven }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_evil_elven_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_evil_elven_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_evil_elven.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_evil_elven_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_kobold_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_kobold_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_kobold_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_kobold_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_kobold
+			has_global_flag = eat_kobold_up
+			has_global_flag = eat_kobold_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_kobold_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = kobold }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_kobold_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_kobold_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_kobold.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_kobold_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_harpy_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_harpy_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_harpy_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_harpy_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_harpy
+			has_global_flag = eat_harpy_up
+			has_global_flag = eat_harpy_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_harpy_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = harpy }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_harpy_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_harpy_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_harpy.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_harpy_upup
+		}
+	}
+custom_button = {
+	name = anbi_AB1_food_btn_gnollish_e
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		NOT = { check_variable = { FoodResearchV > 0.5 } }
+		NOT = { has_global_flag = eat_gnollish_upup }
+	}
+	trigger = {
+		hidden_trigger = { always = no }
+	}
+	effect = { }
+	tooltip = anbi_AB1_food_menu_lack_tt
+}
+custom_button = {
+	name = anbi_AB1_food_btn_gnollish_g
+	potential = {
+		has_country_flag = anbi_AB1_food_panel_open
+		check_variable = { FoodResearchV > 0.5 }
+		NOT = { has_global_flag = eat_gnollish_upup }
+	}
+	trigger = {
+		OR = {
+			has_global_flag = eat_gnollish
+			has_global_flag = eat_gnollish_up
+			has_global_flag = eat_gnollish_upup
+		}
+		check_variable = { FoodResearchV > 0.5 }
+		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_gnollish_upup
+		}
+	}
+	effect = {
+		anbi_ab1_the_food_cook = { food = gnollish }
+	}
+	tooltip = anbi_AB1_food_menu_upgrade_tt
+}
+	custom_icon = {
+		name = anbi_AB1_food_btn_gnollish_t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_gnollish_upup
+		}
+		tooltip = anbi_AB1_food_menu_max_tt
+	}
+	#终态标签（iconType 不能带文字，故单独文本框；节点名即本地化键）
+	custom_text_box = {
+		name = anbi_eat_gnollish.t
+		potential = {
+			has_country_flag = anbi_AB1_food_panel_open
+			has_global_flag = eat_gnollish_upup
+		}
+	}
+

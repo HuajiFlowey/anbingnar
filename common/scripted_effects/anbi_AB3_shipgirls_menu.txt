@@ -1,0 +1,46 @@
+# 人鱼「舰船少女计划」菜单的效果钩子
+# 开关与四项投入；研发结算仍在 anbi_merfolk_research_effect，本文件只搬运原 GUI_merfolk_shipgirls.1 选项的效果
+
+anbi_AB3_shipgirl_menu_open = {
+	set_country_flag = anbi_AB3_shipgirl_panel_open
+	clr_country_flag = anbi_AB1_food_panel_open
+	clr_country_flag = anbi_AB1_escan_panel_open
+}
+
+anbi_AB3_shipgirl_menu_close = {
+	clr_country_flag = anbi_AB3_shipgirl_panel_open
+}
+
+anbi_AB3_shipgirl_invest_tech = {
+	add_country_modifier = {
+		name = anbi_merfolk_shipgirls_tech_investment_buff
+		duration = 3650
+	}
+	change_variable = {
+		anbi_merfolk_shipgirls_tech_investment = 10
+	}
+}
+
+anbi_AB3_shipgirl_invest_cash = {
+	add_treasury = -1000
+	change_variable = {
+		anbi_merfolk_shipgirls_cash_investment = 1
+	}
+}
+
+anbi_AB3_shipgirl_invest_sailors = {
+	add_sailors = -10000
+	add_manpower = -10
+	change_variable = {
+		anbi_merfolk_shipgirls_sailors_investment = 3
+	}
+}
+
+anbi_AB3_shipgirl_invest_power = {
+	add_adm_power = -100
+	add_dip_power = -100
+	add_mil_power = -100
+	change_variable = {
+		anbi_merfolk_shipgirls_power_investment = 10
+	}
+}

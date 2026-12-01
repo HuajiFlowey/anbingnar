@@ -1,0 +1,22 @@
+
+setup_vision_south_aelantir = yes
+
+government = tribal
+add_government_reform = mteibhar_centralized_delath
+government_rank = 1
+primary_culture = anbi_refuge_elven
+religion = anbi_refuge_faith
+technology_group = tech_bharbhen
+capital = 2627
+
+1444.1.1 = {
+	monarch = {
+		name = "Alatheril"
+		dynasty = "Saelvir"
+		birth_date = 1401.3.12
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+	add_ruler_personality = just_personality
+}

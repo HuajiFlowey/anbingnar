@@ -253,3 +253,19 @@ east_sarhal_religion = {
 		fervor = yes
 	}
 }
+
+elven = {
+	anbi_refuge_faith = {
+		color = { 96 118 140 }
+		icon = 39
+		allowed_conversion = {
+		}
+		country = {
+			prestige_decay = -0.02
+			tolerance_heathen = 2
+		}
+		country_as_secondary = {
+			prestige_decay = -0.02
+		}
+	}
+}

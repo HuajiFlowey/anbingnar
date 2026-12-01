@@ -330,7 +330,7 @@ country_event = {
 		change_dip = 1
 	}
 }
-#与飞腾的联合
+#与飞腾的联合 9
 country_event = {
 	id = anbi_kuhai.9
 	title = anbi_kuhai.9.t
@@ -355,7 +355,7 @@ country_event = {
 		}
 	}
 }
-#成立飞腾补丁
+#成立飞腾补丁 23
 country_event = {
 	id = anbi_kuhai.23
 	title = anbi_kuhai.23.t
@@ -368,12 +368,15 @@ country_event = {
 	option = {
 		name = anbi_kuhai.23.a
 		change_tag_and_keep_color = { tag = Y20 } 
-		hidden_effect = { save_global_event_target_as = kuhai_or_was_kuhai_target } 
+		hidden_effect = {
+			save_global_event_target_as = kuhai_or_was_kuhai_target
+			save_global_event_target_as = feiten_or_was_feiten_target
+		}
 		override_country_name = "Y27_Y20_united_states"
 		anbi_add_kuhai_blue_var = yes
 	}
 }
-#挫败宁池氏阴谋集团
+#挫败宁池氏阴谋集团 10
 country_event = {
 	id = anbi_kuhai.10
 	title = anbi_kuhai.10.t
@@ -516,7 +519,7 @@ country_event = {
 		largest_increase_of_kobold_tolerance_effect = yes
 		anbi_add_kuhai_purple_var = yes
 		if = {
-			limit = { tag = Z65 }
+			limit = { tag = AB5 }
 			country_event = { id = anbi_kuhai.18 }
 		}
 	}
@@ -631,7 +634,7 @@ country_event = {
 		}
 	}
 }
-#烟州共和国，成立嘞！
+#烟洲共和国，成立嘞！ 16-17
 country_event = {
 	id = anbi_kuhai.16
 	title = anbi_kuhai.16.t
@@ -653,7 +656,7 @@ country_event = {
 		}
 	}
 }
-country_event = {
+country_event = { 
 	id = anbi_kuhai.17
 	title = anbi_kuhai.17.t
 	desc = anbi_kuhai.17.d
@@ -667,7 +670,7 @@ country_event = {
 		set_government_rank = 3
 		change_dip = 1
 		change_mil = 1
-		change_tag = Z65
+		change_tag = AB5
 		change_government_reform_progress = 50
 		add_government_reform = anbi_kuhai_united_yanshen
 		inherit = Y05
@@ -706,7 +709,7 @@ country_event = {
 
 	trigger = {
 		has_country_flag = the_greatest_yanshen
-		tag = Z65
+		tag = AB5
 		exists = Y85
 	}
 	is_triggered_only = yes
@@ -804,8 +807,15 @@ country_event = {
 		}
 	}
 
-	immediate = {
+
+	option = {
+		name = anbi_kuhai.21.a
+		remove_country_modifier = anbi_kuhai_defend_hobgoblin_buff_country
 		hidden_effect = {
+			every_owned_province = {
+				remove_province_modifier = anbi_kuhai_defend_hobgoblin_buff
+				remove_province_modifier = anbi_kuhai_defend_hobgoblin_buff2
+			}
 			white_peace = R62
 			R62 = {
 				every_owned_province = {
@@ -835,13 +845,15 @@ country_event = {
 						exists = R81
 					}
 					R81 = {
-						every_owned_province = {
-							random_list = {
-								1 = {
+						random_list = {
+							1 = {
+								every_owned_province = {
 									cede_province = R65
 									add_territorial_core = R65
 								}
-								1 = {
+							}
+							1 = {
+								every_owned_province = {
 									cede_province = R66
 									add_territorial_core = R66
 								}
@@ -853,48 +865,50 @@ country_event = {
 				release_all_possible_countries = yes
 				every_owned_province = {
 					remove_province_modifier = anbi_kuhai_the_end_of_command
-					limit = { 
-						superregion = vimdatrong_superregion
-					}
-					cede_province = R68
-					add_territorial_core = R68
-				}
-				every_owned_province = {
-					remove_province_modifier = anbi_kuhai_the_end_of_command
-					limit = { 
-						superregion = rahen_superregion
-						NOT = {
-							region = shamakhad_region
+					if = {
+						limit = { 
+							superregion = vimdatrong_superregion
 						}
+						cede_province = R68
+						add_territorial_core = R68
 					}
-					cede_province = R67
-					add_territorial_core = R67
-				}
-				every_owned_province = {
-					remove_province_modifier = anbi_kuhai_the_end_of_command
-					limit = { 
-						superregion = yanshen_superregion
+					else_if = {
+						limit = { 
+							superregion = rahen_superregion
+							NOT = {
+								region = shamakhad_region
+							}
+						}
+						cede_province = R67
+						add_territorial_core = R67
 					}
-					cede_province = R69
-					add_territorial_core = R69
+					else_if = {
+						limit = { 
+							superregion = yanshen_superregion
+						}
+						cede_province = R69
+						add_territorial_core = R69
+					}
 				}
-				every_owned_province = {
-					remove_province_modifier = anbi_kuhai_the_end_of_command
-					random_list = {
-						1 = {
+				random_list = {
+					1 = {
+						every_owned_province = {
 							cede_province = R94
-							add_territorial_core = R94 
+							add_territorial_core = R94
 						}
-						1 = {
+					}
+					1 = {
+						every_owned_province = {
 							cede_province = R95
 							add_territorial_core = R95
 						}
-						1 = {
+					}
+					1 = {
+						every_owned_province = {
 							cede_province = R96
 							add_territorial_core = R96
 						}
 					}
-					
 				}
 			}
 			every_country = {
@@ -911,17 +925,6 @@ country_event = {
 					}
 				}
 				set_country_flag = anbi_kuhai_republican_subject_state_cf
-			}
-		}
-	}
-
-	option = {
-		name = anbi_kuhai.21.a
-		remove_country_modifier = anbi_kuhai_defend_hobgoblin_buff_country
-		hidden_effect = {
-			every_owned_province = {
-				remove_province_modifier = anbi_kuhai_defend_hobgoblin_buff
-				remove_province_modifier = anbi_kuhai_defend_hobgoblin_buff2
 			}
 		}
 		add_prestige_or_monarch_power = { amount = 100 }
@@ -991,7 +994,7 @@ country_event = {
 		}
 		J33 = {
 			change_country_color = {
-				country = Z65
+				country = AB5
 			}
 			hidden_effect = {
 				change_government = anbi_republic
@@ -1070,7 +1073,6 @@ country_event = {
 		swap_non_generic_missions = yes
 	}
 }
-#原先的27由于无法实现预定效果而被移除。
 #反革命同盟
 country_event = {
 	id = anbi_kuhai.28
@@ -1105,7 +1107,7 @@ country_event = {
 			force_remove_rival = event_target:anbi_kuhai_is_F46_target
 			add_historical_friend = event_target:anbi_kuhai_is_G52_target
 			force_remove_rival = event_target:anbi_kuhai_is_G52_target
-			add_historical_rival = Z65
+			add_historical_rival = AB5
 		}
 		event_target:anbi_kuhai_is_F46_target = {
 			add_historical_friend = event_target:anbi_kuhai_is_B05_target
@@ -1114,7 +1116,7 @@ country_event = {
 			force_remove_rival = event_target:anbi_kuhai_is_G52_target
 			create_alliance = event_target:anbi_kuhai_is_B05_target
 			create_alliance = event_target:anbi_kuhai_is_G52_target
-			add_historical_rival = Z65
+			add_historical_rival = AB5
 		}
 		event_target:anbi_kuhai_is_G52_target = {
 			add_historical_friend = event_target:anbi_kuhai_is_B05_target
@@ -1122,9 +1124,9 @@ country_event = {
 			force_remove_rival = event_target:anbi_kuhai_is_B05_target
 			force_remove_rival = event_target:anbi_kuhai_is_F46_target
 			create_alliance = event_target:anbi_kuhai_is_B05_target
-			add_historical_rival = Z65
+			add_historical_rival = AB5
 		}
-		Z65 = {
+		AB5 = {
 			add_historical_rival = event_target:anbi_kuhai_is_F46_target
 			add_historical_rival = event_target:anbi_kuhai_is_G52_target
 			add_historical_rival = ROOT
@@ -1162,7 +1164,7 @@ country_event = {
 			hidden_effect = {
 				jade_mines_region = {
 					limit = {
-						country_or_subject_holds = ROOT
+						country_or_non_sovereign_subject_holds = ROOT
 					}
 					add_core = R81
 					cede_province = R81
@@ -1193,7 +1195,7 @@ country_event = {
 			hidden_effect = {
 				jade_mines_region = {
 					limit = {
-						country_or_subject_holds = ROOT
+						country_or_non_sovereign_subject_holds = ROOT
 					}
 					add_core = I22
 					cede_province = I22
@@ -2198,7 +2200,6 @@ country_event = {
 		
 	}
 }
-#被三势力断盟的事件(1002,在测试中发现此系统极其垃圾，已移除)
 #在战争中自动移交土地给盟友（1003，由于各种意外的外交情况，此系统已被移除。）
 #隐泉战争和平事件
 country_event = {
@@ -2472,7 +2473,7 @@ country_event = {
 			superregion = yanshen_superregion
 			is_state = yes
 		}		
-		tag = Z65
+		tag = AB5
 		has_government_attribute = anbi_kuhai_parliament
 	}
 	is_triggered_only = yes
@@ -2510,7 +2511,7 @@ country_event = {
 		}
 	}
 }
-#实现烟州省份自动减造核
+#实现烟洲省份自动减造核
 province_event = {
 	id = anbi_kuhai.1006
 	title = anbi_kuhai.1006.t
@@ -2522,7 +2523,7 @@ province_event = {
 
 	trigger = {
 		owner = {
-			tag = Z65
+			tag = AB5
 			has_country_flag = the_greatest_yanshen_founded
 		}
 		superregion = yanshen_superregion
@@ -2549,7 +2550,7 @@ province_event = {
 
 	trigger = {
 		owner = {
-			tag = Z65
+			tag = AB5
 			has_country_flag = the_greatest_yanshen
 			has_government_attribute = anbi_zhengdao_path_department
 		}		
@@ -2604,8 +2605,8 @@ country_event = {
 	picture = anbingnar_eventPicture
 
 	trigger = {
-		is_colonial_nation_of = Z65
-		Z65 = { has_country_flag = anbi_kuhai_the_world_is_ours_cf }		
+		is_colonial_nation_of = AB5
+		AB5 = { has_country_flag = anbi_kuhai_the_world_is_ours_cf }		
 	}
 	is_triggered_only = yes	
 	hidden = yes
@@ -2617,7 +2618,7 @@ country_event = {
 		}
 	}
 }
-#烟州选举(1010-1011)
+#烟洲选举(1010-1011)
 country_event = {
 	id = anbi_kuhai.1010
 	title = anbi_kuhai.1010.t
@@ -3089,7 +3090,7 @@ country_event = {
 		set_ruler_flag = human_ruler
 	}
 }
-#烟州速度，小子！
+#烟洲速度，小子！
 country_event = {
 	id = anbi_kuhai.1012
 	title = anbi_kuhai.1012.t
@@ -3178,7 +3179,7 @@ province_event = {
 
 	trigger = {
 		owner = {
-			tag = Z65
+			tag = AB5
 			has_country_flag = the_greatest_yanshen
 			OR = {
 				has_country_flag = anbi_kuhai_the_jade_question_dwarven
@@ -3215,13 +3216,13 @@ province_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		Z65 = {
+		AB5 = {
 			has_country_flag = anbi_kuhai_the_jade_question_dwarven
 		}
 		owner = {
 			tag = I22
 			is_subject_of_type_with_overlord = {
-				who = Z65
+				who = AB5
 				type = anbi_kuhai_republican_subject_state
 			}
 		}	
@@ -3314,7 +3315,7 @@ country_event = {
 }
 
 
-#烟州飞腾局任务（2000）
+#烟洲飞腾局任务（2000）
 country_event = {
 	id = anbi_kuhai.2000
 	title = anbi_kuhai.2000.t
@@ -3887,6 +3888,8 @@ country_event = {
 			name = anbi_kuhai_R62_command_sir_revolt_started
 			duration = 4380
 		}
+		add_manpower = 100
+		add_treasury = 1000
 	}
 }
 country_event = {
@@ -4075,7 +4078,7 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		has_global_flag = anbi_kuhai_the_great_war
-		tag = Z65
+		tag = AB5
 		OR = {
 			war_score_against = {
 				who = event_target:anbi_kuhai_is_B05_target
@@ -4097,7 +4100,7 @@ country_event = {
 			change_government = republic
 			override_country_name = anbi_B05_fail
 			change_country_color = {
-				country = Z65
+				country = AB5
 			}
 			add_country_modifier = {
 				name = anbi_kuhai_the_fail_country
@@ -4115,7 +4118,7 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		has_global_flag = anbi_kuhai_the_great_war
-		tag = Z65
+		tag = AB5
 		OR = {
 			war_score_against = {
 				who = event_target:anbi_kuhai_is_G52_target
@@ -4137,7 +4140,7 @@ country_event = {
 			change_government = republic
 			override_country_name = anbi_G52_fail
 			change_country_color = {
-				country = Z65
+				country = AB5
 			}
 			add_country_modifier = {
 				name = anbi_kuhai_the_fail_country
@@ -4155,7 +4158,7 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		has_global_flag = anbi_kuhai_the_great_war
-		tag = Z65
+		tag = AB5
 		OR = {
 			war_score_against = {
 				who = event_target:anbi_kuhai_is_F46_target
@@ -4177,7 +4180,7 @@ country_event = {
 			change_government = republic
 			override_country_name = anbi_F46_fail
 			change_country_color = {
-				country = Z65
+				country = AB5
 			}
 			add_country_modifier = {
 				name = anbi_kuhai_the_fail_country
@@ -4186,7 +4189,7 @@ country_event = {
 		}
 	}
 }
-#烟州，win！
+#烟洲，win！
 country_event = {
 	id = anbi_kuhai.10013
 	title = anbi_kuhai.10013.t
@@ -4219,7 +4222,7 @@ country_event = {
 		swap_non_generic_missions = yes
 	}
 }
-#烟州，lost！
+#烟洲，lost！
 country_event = {
 	id = anbi_kuhai.10014
 	title = anbi_kuhai.10014.t
@@ -4230,7 +4233,7 @@ country_event = {
 	trigger = {
 		has_global_flag = anbi_kuhai_the_great_war
 		has_country_flag = the_greatest_yanshen
-		tag = Z65
+		tag = AB5
 		OR = {
 			war_with = event_target:anbi_kuhai_is_F46_target
 			war_with = event_target:anbi_kuhai_is_G52_target
@@ -4940,7 +4943,7 @@ country_event = {
 						is_subject_of = ROOT
 						is_subject_of_type = anbi_kuhai_republican_subject_state
 					}
-					fangaula_superregion = {
+					south_salahad_superregion = {
 						type = all
 						owned_by = F28
 					}
@@ -5104,7 +5107,7 @@ country_event = {
 								is_subject_of = ROOT
 								is_subject_of_type = anbi_kuhai_republican_subject_state
 							}
-							fangaula_superregion = {
+							south_salahad_superregion = {
 								type = all
 								owned_by = F28
 							}
