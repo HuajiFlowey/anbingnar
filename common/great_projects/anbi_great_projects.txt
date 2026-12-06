@@ -2904,6 +2904,10 @@ anbi_daxugo_the_red_citadel = {
 	type = monument
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_the_red_citadel_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	can_use_modifiers_trigger = {
@@ -3126,6 +3130,10 @@ anbi_daxugo_bim_lau_necropolis = {
 		always = yes
 	}
 	build_trigger = {
+		has_province_flag = anbi_daxugo_bim_lau_necropolis_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	#tier data
@@ -3314,6 +3322,10 @@ anbi_daxugo_tabai_spirit_palace = {
 		owner = { tag = Y98 }
 	}
 	build_trigger = {
+		has_province_flag = anbi_daxugo_tabai_spirit_palace_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	tier_0 = {
@@ -3462,6 +3474,10 @@ anbi_daxugo_takta_lupulan = {
 	type = monument
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_takta_lupulan_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	can_use_modifiers_trigger = {
@@ -3631,6 +3647,10 @@ anbi_daxugo_sarisung_city = {
 
 	# Conditions to build the project
 	build_trigger = {
+		has_province_flag = anbi_daxugo_sarisung_city_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	# What happens when the project is built
@@ -3815,6 +3835,10 @@ anbi_daxugo_hall_of_endless_debate = {
 		always = yes
 	}
 	build_trigger = {
+		has_province_flag = anbi_daxugo_hall_of_endless_debate_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	#tier data
@@ -3966,6 +3990,10 @@ anbi_daxugo_holarohana = {
 	type = monument
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_holarohana_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	on_built = {
@@ -4117,6 +4145,10 @@ anbi_daxugo_bronze_dragon_academy = {
 	type = monument
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_bronze_dragon_academy_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	on_built = {}
@@ -4217,6 +4249,10 @@ anbi_daxugo_koroshesh_library = {
 	on_destroyed = {}
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_koroshesh_library_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	can_use_modifiers_trigger = {
@@ -4388,6 +4424,10 @@ anbi_daxugo_elikhet_pyramid = {
 	type = monument
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_elikhet_pyramid_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	on_built = {}
@@ -4488,6 +4528,10 @@ anbi_daxugo_mount_lazzaward = {
 	type = monument
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_mount_lazzaward_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	on_built = {
@@ -4680,6 +4724,10 @@ anbi_daxugo_quartz_cothon = {
 	type = monument
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_quartz_cothon_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	on_built = {
@@ -4874,6 +4922,10 @@ anbi_daxugo_queens_throne = {
 	type = monument
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_queens_throne_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	on_built = {
@@ -5069,6 +5121,10 @@ anbi_daxugo_eka_idulnazzar = {
 	type = monument
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_eka_idulnazzar_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	on_built = {
@@ -5257,6 +5313,10 @@ anbi_daxugo_xindikai_sanctum = {
 	type = monument
 
 	build_trigger = {
+		has_province_flag = anbi_daxugo_xindikai_sanctum_can_build
+		FROM = {
+			tag = Y98
+		}
 	}
 
 	on_built = {

@@ -509,13 +509,6 @@ guiTypes = {
 			iconType = { name = "anbi_harem_gal_mechanim_6" spriteType = "anbi_harem_gal_mechanim_6" position = { x = 80 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
 			iconType = { name = "anbi_harem_gal_mechanim_7" spriteType = "anbi_harem_gal_mechanim_7" position = { x = 80 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
 			iconType = { name = "anbi_harem_gal_mechanim_8" spriteType = "anbi_harem_gal_mechanim_8" position = { x = 79 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
-			iconType = { name = "anbi_harem_gal_troll_1" spriteType = "anbi_harem_gal_troll_1" position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
-			iconType = { name = "anbi_harem_gal_troll_2" spriteType = "anbi_harem_gal_troll_2" position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
-			iconType = { name = "anbi_harem_gal_troll_3" spriteType = "anbi_harem_gal_troll_3" position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
-			iconType = { name = "anbi_harem_gal_troll_4" spriteType = "anbi_harem_gal_troll_4" position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
-			iconType = { name = "anbi_harem_gal_troll_5" spriteType = "anbi_harem_gal_troll_5" position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
-			iconType = { name = "anbi_harem_gal_troll_6" spriteType = "anbi_harem_gal_troll_6" position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
-			iconType = { name = "anbi_harem_gal_troll_7" spriteType = "anbi_harem_gal_troll_7" position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
 			}
 
 #交互行动列表（144 个独立按钮，无 if/else_if 分派链；无文本框）
@@ -1343,7 +1336,7 @@ guiTypes = {
 					quadTextureSprite ="GFX_decree_button"
 					Orientation = "UPPER_LEFT"
 					buttonFont = "vic_18_black"
-					buttonText = "ANBI_DAXUGO_HAREM_button_3_marriage_harimari"
+					buttonText = "ANBI_DAXUGO_HAREM_button_4_marriage_harimari"
 					scripted = yes
 					position = { x = 40 y = 140 }
 				}
@@ -1353,7 +1346,7 @@ guiTypes = {
 					quadTextureSprite ="GFX_decree_button"
 					Orientation = "UPPER_LEFT"
 					buttonFont = "vic_18_black"
-					buttonText = "ANBI_DAXUGO_HAREM_button_4_marriage_harimari"
+					buttonText = "ANBI_DAXUGO_HAREM_button_7_marriage_harimari"
 					scripted = yes
 					position = { x = 40 y = 200 }
 				}
@@ -1388,15 +1381,15 @@ guiTypes = {
 					position = { x = 40 y = 380 }
 				}
 
-				guiButtonType = {
-					name = "anbi_daxugo_harem_menu_action_list_marriage_8_harimari"
-					quadTextureSprite ="GFX_decree_button"
-					Orientation = "UPPER_LEFT"
-					buttonFont = "vic_18_black"
-					buttonText = "ANBI_DAXUGO_HAREM_button_8_marriage_harimari"
-					scripted = yes
-					position = { x = 40 y = 440 }
-				}
+				#				guiButtonType = {
+#									name = "anbi_daxugo_harem_menu_action_list_marriage_8_harimari"
+#									quadTextureSprite ="GFX_decree_button"
+#									Orientation = "UPPER_LEFT"
+#									buttonFont = "vic_18_black"
+#									buttonText = "ANBI_DAXUGO_HAREM_button_8_marriage_harimari"
+#									scripted = yes
+#									position = { x = 40 y = 440 }
+#								}#				
 
 				guiButtonType = {
 					name = "anbi_daxugo_harem_menu_action_list_building_1_harimari"
@@ -1804,24 +1797,6 @@ guiTypes = {
 					position = { x = 40 y = 320 }
 				}
 
-				guiButtonType = {
-					name = "anbi_daxugo_harem_menu_action_list_special_7"
-					quadTextureSprite ="GFX_decree_button"
-					Orientation = "UPPER_LEFT"
-					buttonFont = "vic_18_black"
-					buttonText = "ANBI_DAXUGO_HAREM_button_7_special"
-					scripted = yes
-					position = { x = 40 y = 380 }
-				}
-
-				guiButtonType = {
-					name = "anbi_daxugo_harem_menu_action_list_special_8"
-					quadTextureSprite ="GFX_decree_button"
-					Orientation = "UPPER_LEFT"
-					buttonFont = "vic_18_black"
-					buttonText = "ANBI_DAXUGO_HAREM_button_8_special"
-					scripted = yes
-					position = { x = 40 y = 440 }
 							#托管齿轮（行动项）
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m1_start"
@@ -2591,7 +2566,6 @@ guiTypes = {
 				position = { x = 294 y = 453 }
 				scripted = yes
 			}
-}
 
 			}
 		}

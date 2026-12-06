@@ -1,4 +1,4 @@
-version="0.74"
+version="0.742"
 tags={
 	"Missions And Decisions"
 	"New Nations"

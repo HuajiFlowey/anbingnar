@@ -18,6 +18,62 @@ anbi_daxugo_harem_pleasure_mechanic = {
 			on_max_reached = {
 				custom_tooltip = anbi_daxugo_pleasure_max_ct
 			}
+			scaled_modifier = {
+				modifier = { 
+					missionaries = 5
+					cavalry_shock = 0.5
+					cavalry_fire = 0.5
+					cavalry_power = 0.5
+					cavalry_flanking = 1.5
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					mission_completed = anbi_Y91_integrate_moduk
+				}
+				modifier = { 
+					missionaries = 5
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					has_country_flag = anbi_Y91_military_school_choice_a
+				}
+				modifier = { 
+					cavalry_shock = 0.5
+					cavalry_fire = 0.5
+					cavalry_power = 0.5
+					cavalry_flanking = 1.5
+					cavalry_cost = 3
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					has_country_flag = anbi_Y91_military_school_choice_c
+				}
+				modifier = { 
+					cavalry_shock = 0.25
+					cavalry_fire = 0.25
+					cavalry_power = 0.25
+					cavalry_flanking = 0.75
+					cavalry_cost = 1.5
+					infantry_fire = 0.3
+					infantry_shock = 0.3
+					infantry_cost = 2
+					infantry_power = 0.25
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					has_country_flag = anbi_Y91_military_school_choice_b
+				}
+				modifier = { 
+					infantry_fire = 0.8
+					infantry_shock = 0.8
+					infantry_cost = 4
+					infantry_power = 0.5
+				}
+			}
 		}
 	}
 }

@@ -101,13 +101,6 @@ spriteTypes = {
 	spriteType = { name = "anbi_harem_gal_gnoll_5" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/gnoll/gnoll (5).dds" }
 	spriteType = { name = "anbi_harem_gal_gnoll_6" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/gnoll/gnoll (6).dds" }
 	spriteType = { name = "anbi_harem_gal_gnoll_7" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/gnoll/gnoll.dds" }
-	spriteType = { name = "anbi_harem_gal_troll_1" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/gnoll/gnoll (1).dds" }
-	spriteType = { name = "anbi_harem_gal_troll_2" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/gnoll/gnoll (2).dds" }
-	spriteType = { name = "anbi_harem_gal_troll_3" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/gnoll/gnoll (3).dds" }
-	spriteType = { name = "anbi_harem_gal_troll_4" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/gnoll/gnoll (4).dds" }
-	spriteType = { name = "anbi_harem_gal_troll_5" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/gnoll/gnoll (5).dds" }
-	spriteType = { name = "anbi_harem_gal_troll_6" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/gnoll/gnoll (6).dds" }
-	spriteType = { name = "anbi_harem_gal_troll_7" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/gnoll/gnoll.dds" }
 	spriteType = { name = "anbi_harem_gal_harpy_1" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/harpy/harpy (1).dds" }
 	spriteType = { name = "anbi_harem_gal_harpy_2" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/harpy/harpy (10).dds" }
 	spriteType = { name = "anbi_harem_gal_harpy_3" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/harpy/harpy (11).dds" }

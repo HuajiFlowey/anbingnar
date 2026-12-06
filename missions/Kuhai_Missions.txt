@@ -4,10 +4,14 @@ kuhai_history_2 = {
 	ai = yes
 	has_country_shield = yes
 	potential = {
-		always = no
+		OR = {
+			tag = Y27
+			was_tag = Y27
+		}
+		NOT = { has_country_flag = the_greatest_yanshen_development }
 	}
 
-	kuhai_history_1_1 = {
+	anbi_kuhai_history_1_1 = {
 		icon = mission_horde_trade
 		position = 1
 		provinces_to_highlight = {  } 
@@ -16,7 +20,9 @@ kuhai_history_2 = {
 			always = no
 		}
 
-		effect = {  }
+		effect = {  
+			custom_tooltip = kuhai_history_ct			
+		}
 	}
 }
 kuhai_history_3 = {
@@ -25,10 +31,14 @@ kuhai_history_3 = {
 	ai = yes
 	has_country_shield = yes
 	potential = {
-		always = no
+		OR = {
+			tag = Y27
+			was_tag = Y27
+		}
+		NOT = { has_country_flag = the_greatest_yanshen_development }
 	}
 
-	kuhai_history_2_1 = {
+	anbi_kuhai_history_2_1 = {
 		icon = mission_conquer_air
 		position = 1
 		provinces_to_highlight = {  } 
@@ -37,7 +47,9 @@ kuhai_history_3 = {
 			always = no
 		}
 
-		effect = {  }
+		effect = {  
+			custom_tooltip = kuhai_history_ct
+		}
 	}
 }
 kuhai_history_4 = {
@@ -46,10 +58,14 @@ kuhai_history_4 = {
 	ai = yes
 	has_country_shield = yes
 	potential = {
-		always = no
+		OR = {
+			tag = Y27
+			was_tag = Y27
+		}
+		NOT = { has_country_flag = the_greatest_yanshen_development }
 	}
 
-	kuhai_history_3_1 = {
+	anbi_kuhai_history_3_1 = {
 		icon = mission_desert_pilgrim
 		position = 1
 		provinces_to_highlight = {  } 
@@ -58,7 +74,9 @@ kuhai_history_4 = {
 			always = no
 		}
 
-		effect = {  }
+		effect = {  
+			custom_tooltip = kuhai_history_ct
+		}
 	}
 }
 kuhai_start_1 = {
@@ -440,16 +458,15 @@ kuhai_start_3 = {
 
 	anbi_kuhai_the_beginning = {
 		required_missions = {
-			kuhai_history_1_1
-			kuhai_history_2_1
-			kuhai_history_3_1
+			anbi_kuhai_history_1_1
+			anbi_kuhai_history_2_1
+			anbi_kuhai_history_3_1
 		}
 		icon = mission_che_the_cave_country
 		position = 2
 		provinces_to_highlight = {  } 
 
-		trigger = {
-			NOT = { has_disaster = anbi_kuhai_revolution } 
+		trigger = { 
 			stability = 1
 			if = {
 				limit = { is_subject = yes } 

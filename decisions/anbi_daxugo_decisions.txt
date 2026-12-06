@@ -225,44 +225,6 @@ country_decisions = {
 			add_heir_personality = mage_personality
 		}
 	}
-	#holi的任务罢了
-	Y98_holi_mission = {
-		major = yes
-		color = {
-			255 192 203
-		}
-		potential = {
-			NOT = {
-				has_country_flag = Y98_holi_mission_cf
-			}
-			has_country_flag = Y98_holi_consort
-			has_ruler_flag = Y98_holi_consort_r
-		}
-
-		allow = {
-			OR = {
-				ruler_is_powerful_mage = yes
-				court_mage = 3
-				estate_influence = {
-					estate = estate_mages
-					influence = 66
-				}
-			}
-			treasury = 10000
-			adm_power = 100
-			dip_power = 100
-			mil_power = 100
-		}
-
-		effect = {
-			custom_tooltip = Y98_holi_mission_ct
-			set_country_flag = Y98_holi_mission_cf
-			add_treasury = -10000
-			add_adm_power = -100
-			add_dip_power = -100
-			add_mil_power = -100
-		}
-	}
 	#追求乌眸
 	Y98_lovewumou = {
 		major = yes
@@ -284,15 +246,6 @@ country_decisions = {
 			}
 			if = {
 				limit = { 
-					has_country_flag = y98_is_parading
-				}
-				custom_trigger_tooltip = {
-					tooltip = y98_is_parading
-					always = no
-				}
-			}
-			if = {
-				limit = { 
 					has_country_flag = Y98_holi_is_watching_you
 				}
 				custom_trigger_tooltip = {
@@ -306,7 +259,7 @@ country_decisions = {
 			clr_country_flag = anbi_y98_can_love_wumou
 			hidden_effect = {
 				country_event = {
-					id = anbi_daxugo.31447
+					id = anbi_daxugo.30029
 				}
 			}
 			
@@ -338,7 +291,7 @@ country_decisions = {
 			clr_country_flag = anbi_y98_I_love_wumou
 			hidden_effect = {
 				country_event = {
-					id = anbi_daxugo.31448
+					id = anbi_daxugo.30030
 				}
 			}
 		}

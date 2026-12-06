@@ -2136,6 +2136,8 @@ country_event = {
 	#Please The Diguomao
 	option = {
 		name = anbi_flavor_nuugdan_tsarai.52.a
+		custom_tooltip = anbi_flavor_nuugdan_tsarai.52.a_ct
+		set_country_flag = anbi_Y91_military_school_choice_a
 		ai_chance = { factor = 100 }
 		add_country_modifier = {
 			name = Y9888_diguomao_war_conduct
@@ -2147,6 +2149,8 @@ country_event = {
 
 	option = {
 		name = anbi_flavor_nuugdan_tsarai.52.c
+		custom_tooltip = anbi_flavor_nuugdan_tsarai.52.c_ct
+		set_country_flag = anbi_Y91_military_school_choice_c
 		ai_chance = { factor = 100 }
 		add_country_modifier = {
 			name = Y9888_diguomao_academy_solidarity
@@ -2157,6 +2161,8 @@ country_event = {
 	#Please The Academy
 	option = {
 		name = anbi_flavor_nuugdan_tsarai.52.b
+		custom_tooltip = anbi_flavor_nuugdan_tsarai.52.b_ct
+		set_country_flag = anbi_Y91_military_school_choice_b
 		ai_chance = { factor = 100 }
 		add_country_modifier = {
 			name = Y9888_academy_war_conduct

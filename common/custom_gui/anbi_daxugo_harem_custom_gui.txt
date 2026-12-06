@@ -95,18 +95,11 @@ custom_button = {
 		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
 	}
 	effect = {
-		hidden_effect = {
-			#行动对象：设置选中宫殿变量（与立绘 flag 分离）
-			set_variable = { which = anbi_daxugo_harem_menu_selected value = 1 }
-			#立绘切换（原有逻辑不变）
-			anbi_harem_gal_clear = yes
-			set_country_flag = anbi_harem_gal_public_on
-			set_variable = {
-				which = anbi_harem_gal_public_count 
-				which = anbi_harem_gal_yanshen_count
-			}
-		}		
+		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 1 } }
+		anbi_harem_gal_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_yanshen_ct
+		anbi_daxugo_harem_menu_palace_focus = yes
+		anbi_daxugo_harem_menu_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_yanshen_tooltip
 }
@@ -123,18 +116,11 @@ custom_button = {
 		}
 	}
 	effect = {
-		hidden_effect = {
-			#行动对象：设置选中宫殿变量（与立绘 flag 分离）
-			set_variable = { which = anbi_daxugo_harem_menu_selected value = 2 }
-			#立绘切换（原有逻辑不变）
-			anbi_harem_gal_clear = yes
-			set_country_flag = anbi_harem_gal_public_on
-			set_variable = {
-				which = anbi_harem_gal_public_count  
-				which = anbi_harem_gal_kai_count
-			}
-		}		
+		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 2 } }
+		anbi_harem_gal_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_kai_ct
+		anbi_daxugo_harem_menu_palace_focus = yes
+		anbi_daxugo_harem_menu_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_kai_tooltip
 }
@@ -151,18 +137,11 @@ custom_button = {
 		}
 	}
 	effect = {
-		hidden_effect = {
-			#行动对象：设置选中宫殿变量（与立绘 flag 分离）
-			set_variable = { which = anbi_daxugo_harem_menu_selected value = 3 }
-			#立绘切换（原有逻辑不变）
-			anbi_harem_gal_clear = yes
-			set_country_flag = anbi_harem_gal_public_on
-			set_variable = {
-				which = anbi_harem_gal_public_count  
-				which = anbi_harem_gal_tanxiang_count
-			}
-		}		
+		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 3 } }
+		anbi_harem_gal_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_tanxiang_ct
+		anbi_daxugo_harem_menu_palace_focus = yes
+		anbi_daxugo_harem_menu_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_tanxiang_tooltip
 }
@@ -179,18 +158,11 @@ custom_button = {
 		}
 	}
 	effect = {
-		hidden_effect = {
-			#行动对象：设置选中宫殿变量（与立绘 flag 分离）
-			set_variable = { which = anbi_daxugo_harem_menu_selected value = 4 }
-			#立绘切换（原有逻辑不变）
-			anbi_harem_gal_clear = yes
-			set_country_flag = anbi_harem_gal_public_on
-			set_variable = {
-				which = anbi_harem_gal_public_count  
-				which = anbi_harem_gal_jinan_count
-			}
-		}		
+		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 4 } }
+		anbi_harem_gal_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_jinan_ct
+		anbi_daxugo_harem_menu_palace_focus = yes
+		anbi_daxugo_harem_menu_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_jinan_tooltip
 }
@@ -207,18 +179,11 @@ custom_button = {
 		}
 	}
 	effect = {
-		hidden_effect = {
-			#行动对象：设置选中宫殿变量（与立绘 flag 分离）
-			set_variable = { which = anbi_daxugo_harem_menu_selected value = 5 }
-			#立绘切换（原有逻辑不变）
-			anbi_harem_gal_clear = yes
-			set_country_flag = anbi_harem_gal_public_on
-			set_variable = {
-				which = anbi_harem_gal_public_count  
-				which = anbi_harem_gal_rahen_count
-			}
-		}		
+		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 5 } }
+		anbi_harem_gal_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_rahen_ct
+		anbi_daxugo_harem_menu_palace_focus = yes
+		anbi_daxugo_harem_menu_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_rahen_tooltip
 }
@@ -235,20 +200,11 @@ custom_button = {
 		}
 	}
 	effect = {
-		hidden_effect = {
-			#行动对象：设置选中宫殿变量（与立绘 flag 分离）
-			set_variable = { which = anbi_daxugo_harem_menu_selected value = 6 }
-			#立绘切换（原有逻辑不变）
-			anbi_harem_gal_clear = yes
-			# 按虎人宫当前池还原立绘；未抽过则默认虎人池
-			if = { limit = { is_variable_equal = { which = anbi_harem_gal_harimari_active value = 1 } } set_country_flag = anbi_harem_gal_gnoll_on }
-			else_if = { limit = { is_variable_equal = { which = anbi_harem_gal_harimari_active value = 2 } } set_country_flag = anbi_harem_gal_harimari_on }
-			else_if = { limit = { is_variable_equal = { which = anbi_harem_gal_harimari_active value = 3 } } set_country_flag = anbi_harem_gal_troll_on }
-			else_if = { limit = { is_variable_equal = { which = anbi_harem_gal_harimari_active value = 4 } } set_country_flag = anbi_harem_gal_centaur_on }
-			else_if = { limit = { is_variable_equal = { which = anbi_harem_gal_harimari_active value = 5 } } set_country_flag = anbi_harem_gal_mechanim_on }
-			else = { set_country_flag = anbi_harem_gal_harimari_on }
-		}
+		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 6 } }
+		anbi_harem_gal_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_harimari_ct
+		anbi_daxugo_harem_menu_palace_focus = yes
+		anbi_daxugo_harem_menu_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_harimari_tooltip
 }
@@ -265,14 +221,11 @@ custom_button = {
 		}
 	}
 	effect = {
-		hidden_effect = {
-			#行动对象：设置选中宫殿变量（与立绘 flag 分离）
-			set_variable = { which = anbi_daxugo_harem_menu_selected value = 7 }
-			#立绘切换（原有逻辑不变）
-			anbi_harem_gal_clear = yes
-			set_country_flag = anbi_harem_gal_khet_on
-		}
+		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 7 } }
+		anbi_harem_gal_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_khet_ct
+		anbi_daxugo_harem_menu_palace_focus = yes
+		anbi_daxugo_harem_menu_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_khet_tooltip
 }
@@ -289,16 +242,11 @@ custom_button = {
 		}
 	}
 	effect = {
-		hidden_effect = {
-			#行动对象：设置选中宫殿变量（与立绘 flag 分离）
-			set_variable = { which = anbi_daxugo_harem_menu_selected value = 8 }
-			#立绘切换（原有逻辑不变）
-			# 按布勒宫当前池还原立绘（池在选妃时抽定，切宫殿不重抽）
-			if = { limit = { is_variable_equal = { which = anbi_harem_gal_burwar_pool value = 1 } } set_country_flag = anbi_harem_gal_elven_on }
-			else_if = { limit = { is_variable_equal = { which = anbi_harem_gal_burwar_pool value = 2 } } set_country_flag = anbi_harem_gal_harpy_on }
-			else_if = { limit = { is_variable_equal = { which = anbi_harem_gal_burwar_pool value = 3 } } set_country_flag = anbi_harem_gal_gnoll_on }
-		}
+		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 8 } }
+		anbi_harem_gal_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_burwar_ct
+		anbi_daxugo_harem_menu_palace_focus = yes
+		anbi_daxugo_harem_menu_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_burwar_tooltip
 }
@@ -316,11 +264,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_1_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -353,11 +297,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_2_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -390,11 +330,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_3_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -427,11 +363,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_4_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -464,11 +396,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_5_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -501,11 +429,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_6_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -538,11 +462,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_7_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -575,11 +495,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_8_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -612,11 +528,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_1_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -649,11 +561,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_2_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -686,11 +594,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_3_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -723,11 +627,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_4_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -760,11 +660,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_5_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -797,11 +693,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_6_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -834,11 +726,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_7_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -871,11 +759,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_8_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -908,11 +792,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_1_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -945,11 +825,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_2_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -982,11 +858,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_3_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1019,11 +891,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_4_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1056,11 +924,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_5_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1093,11 +957,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_6_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1130,11 +990,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_7_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1167,11 +1023,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_8_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1204,11 +1056,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_1_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1241,11 +1089,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_2_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1278,11 +1122,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_3_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1315,11 +1155,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_4_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1352,11 +1188,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_5_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1389,11 +1221,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_6_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1426,11 +1254,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_7_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1463,11 +1287,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_8_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1500,11 +1320,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_1_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1537,11 +1353,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_2_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1574,11 +1386,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_3_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1611,11 +1419,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_4_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1648,11 +1452,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_5_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1685,11 +1485,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_6_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1722,11 +1518,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_7_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1759,11 +1551,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_8_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1796,11 +1584,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_1_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1833,11 +1617,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_2_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1870,11 +1650,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_3_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1907,11 +1683,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_4_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1944,11 +1716,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_5_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1981,11 +1749,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_6_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2018,11 +1782,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_7_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2055,11 +1815,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_8_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2092,11 +1848,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_1_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2129,11 +1881,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_2_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2166,11 +1914,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_3_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2203,11 +1947,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_4_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2240,11 +1980,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_5_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2277,11 +2013,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_6_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2314,11 +2046,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_7_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2351,11 +2079,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_8_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2388,11 +2112,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_1_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2425,11 +2145,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_2_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2462,11 +2178,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_3_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2499,11 +2211,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_4_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2536,11 +2244,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_5_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2573,11 +2277,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_6_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2610,11 +2310,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_7_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2647,11 +2343,7 @@ custom_button = {
 	trigger = {}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_8_automanaged
-		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-		if = {
-			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-			country_event = { id = anbi_daxugo.31510 }
-		}
+		anbi_daxugo_harem_menu_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -4011,10 +3703,10 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_3_harimari_available = yes
+		anbi_daxugo_harem_menu_action_marriage_4_harimari_available = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = harimari palace_value = 6 }
+		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = harimari palace_value = 6 }
 	}
 }
 
@@ -4027,10 +3719,10 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_4_harimari_available = yes
+		anbi_daxugo_harem_menu_action_marriage_7_harimari_available = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = harimari palace_value = 6 }
+		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = harimari palace_value = 6 }
 	}
 }
 
@@ -4082,21 +3774,21 @@ custom_button = {
 	}
 }
 
-custom_button = {
-	name = anbi_daxugo_harem_menu_action_list_marriage_8_harimari
-	potential = {
-		has_country_flag = anbi_daxugo_harem_open_menu_cf
-		has_reform = anbi_daxugo_harem_reform
-		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 1 } #marriage=1
-		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
-	}
-	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_8_harimari_available = yes
-	}
-	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = harimari palace_value = 6 }
-	}
-}
+# custom_button = {
+# 	name = anbi_daxugo_harem_menu_action_list_marriage_8_harimari
+# 	potential = {
+# 		has_country_flag = anbi_daxugo_harem_open_menu_cf
+# 		has_reform = anbi_daxugo_harem_reform
+# 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 1 } #marriage=1
+# 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
+# 	}
+# 	trigger = {
+# 		anbi_daxugo_harem_menu_action_marriage_8_harimari_available = yes
+# 	}
+# 	effect = {
+# 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = harimari palace_value = 6 }
+# 	}
+# }
 
 custom_button = {
 	name = anbi_daxugo_harem_menu_action_list_building_1_harimari
@@ -4684,8 +4376,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 		has_reform = anbi_daxugo_harem_reform
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
-		#占位：功能未实现，先隐藏（实现后删掉这一行）
-		always = no
 	}
 	trigger = {
 		anbi_daxugo_harem_menu_action_special_3_available = yes
@@ -4701,8 +4391,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 		has_reform = anbi_daxugo_harem_reform
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
-		#占位：功能未实现，先隐藏（实现后删掉这一行）
-		always = no
 	}
 	trigger = {
 		anbi_daxugo_harem_menu_action_special_4_available = yes
@@ -4718,8 +4406,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 		has_reform = anbi_daxugo_harem_reform
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
-		#占位：功能未实现，先隐藏（实现后删掉这一行）
-		always = no
 	}
 	trigger = {
 		anbi_daxugo_harem_menu_action_special_5_available = yes
@@ -4735,48 +4421,12 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 		has_reform = anbi_daxugo_harem_reform
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
-		#占位：功能未实现，先隐藏（实现后删掉这一行）
-		always = no
 	}
 	trigger = {
 		anbi_daxugo_harem_menu_action_special_6_available = yes
 	}
 	effect = {
 		anbi_daxugo_harem_menu_action_special_6 = yes
-	}
-}
-
-custom_button = {
-	name = anbi_daxugo_harem_menu_action_list_special_7
-	potential = {
-		has_country_flag = anbi_daxugo_harem_open_menu_cf
-		has_reform = anbi_daxugo_harem_reform
-		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
-		#占位：功能未实现，先隐藏（实现后删掉这一行）
-		always = no
-	}
-	trigger = {
-		anbi_daxugo_harem_menu_action_special_7_available = yes
-	}
-	effect = {
-		anbi_daxugo_harem_menu_action_special_7 = yes
-	}
-}
-
-custom_button = {
-	name = anbi_daxugo_harem_menu_action_list_special_8
-	potential = {
-		has_country_flag = anbi_daxugo_harem_open_menu_cf
-		has_reform = anbi_daxugo_harem_reform
-		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
-		#占位：功能未实现，先隐藏（实现后删掉这一行）
-		always = no
-	}
-	trigger = {
-		anbi_daxugo_harem_menu_action_special_8_available = yes
-	}
-	effect = {
-		anbi_daxugo_harem_menu_action_special_8 = yes
 	}
 }
 
@@ -4983,12 +4633,5 @@ custom_icon = { name = anbi_harem_gal_mechanim_5 potential = { has_country_flag 
 custom_icon = { name = anbi_harem_gal_mechanim_6 potential = { has_country_flag = anbi_harem_gal_mechanim_on is_variable_equal = { which = anbi_harem_gal_mechanim_count value = 6 } } }
 custom_icon = { name = anbi_harem_gal_mechanim_7 potential = { has_country_flag = anbi_harem_gal_mechanim_on is_variable_equal = { which = anbi_harem_gal_mechanim_count value = 7 } } }
 custom_icon = { name = anbi_harem_gal_mechanim_8 potential = { has_country_flag = anbi_harem_gal_mechanim_on is_variable_equal = { which = anbi_harem_gal_mechanim_count value = 8 } } }
-custom_icon = { name = anbi_harem_gal_troll_1 potential = { has_country_flag = anbi_harem_gal_troll_on is_variable_equal = { which = anbi_harem_gal_troll_count value = 1 } } }
-custom_icon = { name = anbi_harem_gal_troll_2 potential = { has_country_flag = anbi_harem_gal_troll_on is_variable_equal = { which = anbi_harem_gal_troll_count value = 2 } } }
-custom_icon = { name = anbi_harem_gal_troll_3 potential = { has_country_flag = anbi_harem_gal_troll_on is_variable_equal = { which = anbi_harem_gal_troll_count value = 3 } } }
-custom_icon = { name = anbi_harem_gal_troll_4 potential = { has_country_flag = anbi_harem_gal_troll_on is_variable_equal = { which = anbi_harem_gal_troll_count value = 4 } } }
-custom_icon = { name = anbi_harem_gal_troll_5 potential = { has_country_flag = anbi_harem_gal_troll_on is_variable_equal = { which = anbi_harem_gal_troll_count value = 5 } } }
-custom_icon = { name = anbi_harem_gal_troll_6 potential = { has_country_flag = anbi_harem_gal_troll_on is_variable_equal = { which = anbi_harem_gal_troll_count value = 6 } } }
-custom_icon = { name = anbi_harem_gal_troll_7 potential = { has_country_flag = anbi_harem_gal_troll_on is_variable_equal = { which = anbi_harem_gal_troll_count value = 7 } } }
 custom_icon = { name = anbi_harem_gal_romance_1 potential = { has_country_flag = anbi_harem_gal_romance_on is_variable_equal = { which = anbi_harem_gal_romance_count value = 1 } } }
 custom_icon = { name = anbi_harem_gal_romance_2 potential = { has_country_flag = anbi_harem_gal_romance_on is_variable_equal = { which = anbi_harem_gal_romance_count value = 2 } } }

@@ -809,7 +809,7 @@ country_event = {
 	}
 
 }
-##坎诺反血卡包围网
+##坎诺反血卡包围网12-13
 country_event = {
 	id = bloody_castanor.12
 	title = bloody_castanor.12.t
@@ -945,7 +945,7 @@ country_event = {
 		}
 	}
 }
-#包围网战争补丁
+#包围网战争补丁31
 country_event = {
 	id = bloody_castanor.31
 	title = bloody_castanor.31.t
@@ -990,7 +990,7 @@ country_event = {
 		}
 	}
 }
-#国内暴乱
+#国内暴乱14
 country_event = {
 	id = bloody_castanor.14
 	title = bloody_castanor.14.t
@@ -1044,7 +1044,7 @@ country_event = {
 		}
 	}
 }
-#战胜包围网
+#战胜包围网15
 country_event = {
 	id = bloody_castanor.15
 	title = bloody_castanor.15.t
@@ -1091,14 +1091,12 @@ country_event = {
 		}
 	}
 }
-#战时盟友厌战退出
+#战时盟友厌战退出 41-43
 country_event = {
 	id = bloody_castanor.41
 	title = bloody_castanor.41.t
 	picture = HRE_eventPicture
 	desc = bloody_castanor.41.d
-
-	fire_only_once = yes
 	major = yes
 
 	trigger = {
@@ -1239,7 +1237,7 @@ country_event = {
 		}
 	}
 }
-#战争分数-50判定
+#战争分数-50判定17
 country_event = {
 	id = bloody_castanor.17
 	title = bloody_castanor.17.t
@@ -1267,7 +1265,7 @@ country_event = {
 		}
 	}
 }
-#血卡斯塔诺的崩溃
+#血卡斯塔诺的崩溃18-20
 country_event = {
 	id = bloody_castanor.18
 	title = bloody_castanor.18.t
@@ -1719,52 +1717,7 @@ country_event = {
 		}
 	}
 }
-#血牙转生
-country_event = {
-	id = bloody_castanor.30
-	title = bloody_castanor.30.t
-	picture = HRE_eventPicture
-	desc = bloody_castanor.30.d
-
-	trigger = {
-		has_country_flag = AB1_panzer_bloodtooth_cf
-	}
-
-	is_triggered_only = yes
-
-	option = {
-		hidden_effect = {
-			define_ruler = {
-				name = Panzer
-				dynasty = Bloodtooth
-				religion = giantkin_regent_court
-				culture = ROOT
-				adm = 6
-				dip = 6 
-				mil = 6
-				age = 67
-				male = yes
-			}
-		}
-		hidden_effect = {
-			set_ruler_flag = immortal_ruler
-			add_ruler_personality = conqueror_personality
-			add_ruler_personality = inspiring_leader_personality
-		}
-		add_stability = -1
-		name = bloody_castanor.30.a
-	}
-
-	after = {
-		set_ruler_flag = banned_necromancy
-		set_ruler_flag = long_lived_ruler				
-		define_powerful_mage = {
-			type = ruler
-			saved_levels = immortal
-			witch_king = yes
-		}
-	}
-}
+#血牙转生30 （已用政体代替）
 #31为包围网补丁，已被占用，移动至上方
 #32为魔法补丁，已被占用，移动至上方,在0.74版本中被移除
 #反对革命

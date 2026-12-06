@@ -70,18 +70,7 @@ daxugo_rebellions = {
 
 		}
 		random_events = {
-			30 = 0
-			5 = flavor_nuugdan_tsarai.31 #Civil war hurts agriculture
-			5 = flavor_nuugdan_tsarai.32 #Army deserters
-			20 = flavor_nuugdan_tsarai.24 #rebel spawn
-			5 = flavor_nuugdan_tsarai.25 #harimari loyalists
-			5 = flavor_nuugdan_tsarai.26 #runsukhi loyalists
-			5 = flavor_nuugdan_tsarai.28 #general comes out of retirement
-			5 = flavor_nuugdan_tsarai.29 #odheongu rebellion
-			5 = flavor_nuugdan_tsarai.33 #noble rebel leader captured
-			5 = flavor_nuugdan_tsarai.36 #admin advisor betrayal
-			5 = flavor_nuugdan_tsarai.37 #diplo advisor betrayal
-			5 = flavor_nuugdan_tsarai.38 #mil advisor betrayal
+
 		}
 	}
 }

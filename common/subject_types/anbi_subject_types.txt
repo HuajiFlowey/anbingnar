@@ -103,3 +103,41 @@ anbi_wartime_ally = {
     overlord_opinion_modifier = null
     subject_opinion_modifier = null
 }
+
+# 藩王国：大徐在高峡国故地册封的世袭藩属（client_march 的定制版，数值与外交槽可按需调）
+anbi_daxugo_fanwang = {
+	copy_from = default
+
+	sprite = GFX_icon_vassal
+	diplomacy_overlord_sprite = GFX_diplomacy_leadvassal
+	diplomacy_subject_sprite = GFX_diplomacy_amvassal
+
+	count = march
+	created_by_overlord = yes
+	extend_trading_range = yes
+
+	joins_overlords_wars = yes
+	joins_colonial_wars = yes
+	takes_diplo_slot = yes
+	can_fight_independence_war = yes
+	can_be_integrated = no
+	can_be_annexed = no
+	can_release_in_peace = yes
+	can_transfer_in_peace = no
+	uses_tariffs = yes
+	counts_for_borders = yes
+	overlord_can_attack = yes
+	should_quit_wars_on_activation = no
+	overlord_enforce_peace_attacking = yes
+
+	base_liberty_desire = -40
+	liberty_desire_development_ratio = 0.05
+	liberty_desire_negative_prestige = 1.0
+	liberty_desire_revolution = 0
+	trust_on_start = 0
+
+	modifier_subject = clear
+	modifier_overlord = clear
+	overlord_opinion_modifier = null
+	subject_opinion_modifier = null
+}

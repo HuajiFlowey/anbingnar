@@ -22,7 +22,7 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "GFX_monthly_anbi_daxugo_pleasure"
+		name = "monthly_anbi_daxugo_pleasure"
 		texturefile = "gfx/interface/ideas_eu4/anbi_daxugo_pleasure_monthly.dds"
 		loadType = "INGAME"
 	}

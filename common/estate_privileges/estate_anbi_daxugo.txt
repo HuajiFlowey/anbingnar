@@ -27,14 +27,15 @@ anbi_daxugo_waiqi_harem_privilege = {
 	influence_scaled_conditional_modifier = {
 		is_bad = yes
 		trigger = {
+			NOT = { has_country_flag = anbi_daxugo_land_reform_done }
 			estate_influence = {
 				estate = estate_nobles
 				influence = 100
 			}
 		}
 		modifier = {
-			nobles_loyalty_modifier = -0.1
-			min_autonomy = 0.1
+			nobles_loyalty_modifier = -0.2
+			min_autonomy = 0.2
 			min_autonomy_in_territories = 0.1
 		}
 	}
@@ -116,6 +117,9 @@ anbi_daxugo_harem_actions_privilege = {
 	}
 	influence_scaled_conditional_modifier = {
 		is_bad = yes
+		trigger = {
+			NOT = { has_country_flag = anbi_daxugo_land_reform_done }
+		}
 		modifier = {
 			yearly_corruption = 0.2
 			global_autonomy = 0.1
@@ -504,5 +508,20 @@ anbi_daxugo_shangxu_harem_privilege = {
 	}
 	on_revoked = {
 		custom_tooltip = anbi_daxugo_shangxu_harem_privilege_ct
+	}
+	influence_scaled_conditional_modifier = {
+		trigger = { mission_completed = anbi_Y91_corruption_reform }
+		modifier = {
+			max_absolutism = 10
+			state_maintenance_cost = -0.1
+		}
+	}
+	influence_scaled_conditional_modifier = {
+		trigger = { mission_completed = anbi_Y91_foreign_trade }
+		modifier = {
+			gold_depletion_chance_modifier = -0.25
+			monthly_gold_inflation_modifier = -0.25
+			global_prosperity_growth = 0.1
+		}
 	}
 }

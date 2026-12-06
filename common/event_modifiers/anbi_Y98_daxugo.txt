@@ -1030,20 +1030,64 @@ anbi_Y91_coastal_yan_pacified = {
 #---- marriage_1 专属独立冷却：仅婚配行动一（marriage_1）使用；该冷却同时充当后宫行动周期的总闸（有冷却 = 本轮开启，冷却到期 = 本轮关闭、等待下一次选妃）----
 #维稳政策（效果待填）
 anbi_daxugo_harem_stability_autonomy_grant = {
+	global_autonomy = 0.05
+	global_unrest = -1
+	all_estate_loyalty_equilibrium = 0.1
 }
 anbi_daxugo_harem_stability_riot_suppression = {
+	legitimacy = -0.5
+	global_unrest = -1
+	all_estate_influence_modifier = -0.1
+	nobles_influence_modifier = 0.15
 }
 anbi_daxugo_harem_stability_northern_exile = {
+	nobles_influence_modifier = -0.2
+	global_autonomy = -0.05
+	diplomatic_annexation_cost = -0.1
+	global_unrest = -1
+	global_manpower = -10
 }
+anbi_daxugo_harem_stability_northern_exile_subjects = {
+	global_colonial_growth = 25
+	global_manpower = 20
+	manpower_recovery_speed = 0.05
+	technology_cost = -0.05
+}
+
 anbi_daxugo_harem_stability_eunuch_oversight = {
+	mages_influence_modifier = 0.2
+	spy_offence = 0.1
+	global_spy_defence = 0.1
+	mages_ruler_experience_mod = 0.1
+	mages_estate_experience_mod = 0.1
+	all_estate_influence_modifier = -0.05
+	all_estate_loyalty_equilibrium = 0.05
+	allow_free_estate_privilege_revocation = yes
 }
 anbi_daxugo_harem_stability_trade_charter = {
+	trade_efficiency = -0.1
+	global_own_trade_power = 0.2
+	global_foreign_trade_power = -0.25
 }
 anbi_daxugo_harem_stability_guard_promotion = {
+	global_unrest = -1
+	nobles_influence_modifier = -0.1
+	nobles_loyalty_modifier = -0.1
+	land_morale = 0.1
+	cavalry_power = 0.1
 }
 anbi_daxugo_harem_stability_corruption_probe = {
+	inflation_reduction = 0.1
+	yearly_corruption = -0.25
+	advisor_cost = -0.1
+	stability_cost_modifier = 0.1
+	global_tax_modifier = -0.1
 }
 anbi_daxugo_harem_stability_terror_bird_purge = {
+	all_estate_influence_modifier = -0.2
+	overextension_impact_modifier = -0.25
+	monthly_anbi_daxugo_pleasure = 2
+	global_unrest = 1
 }
 anbi_daxugo_harem_yanshen_marriage_1_cooldown = {
 }
@@ -1416,3 +1460,31 @@ anbi_daxugo_harem_autocycle_clock = {
 	hidden = yes
 }
 
+
+anbi_daxugo_land_reform_modifier = {
+	max_absolutism = 15
+	max_absolutism_effect = 0.1
+	administrative_efficiency = 0.025
+}
+
+anbi_daxugo_moduk_accord = {
+	missionaries = 1
+	tolerance_own = 2
+}
+
+anbi_daxugo_mint = {
+	local_gold_depletion_chance_modifier = -0.75
+	trade_goods_size = 2
+}
+
+anbi_daxugo_pugao_mine = {
+	local_production_efficiency = 0.5
+	artillery_fire = 0.1
+}
+
+anbi_daxugo_military_school_manpower = {
+	local_manpower_modifier = 0.25
+}
+
+anbi_haless_old_manufactory = { picture = "production_efficiency" }
+anbi_haless_khantaari_treasure = { trade_value_modifier = 0.2 }

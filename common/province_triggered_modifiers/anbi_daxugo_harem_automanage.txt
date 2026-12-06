@@ -28,7 +28,7 @@ anbi_daxugo_harem_automanage_global = {
 
 	#Province scope
 	on_activation = {
-		owner = { country_event = { id = anbi_daxugo.31510 } }
+		owner = { country_event = { id = anbi_daxugo.30038 } }
 	}
 
 	on_deactivation = {

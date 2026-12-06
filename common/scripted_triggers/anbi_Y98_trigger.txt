@@ -1362,34 +1362,76 @@ anbi_daxugo_harem_menu_action_building_8_yanshen_available = {
 
 anbi_daxugo_harem_menu_action_special_1_available = {
 	anbi_daxugo_harem_special_gate = yes
+	custom_trigger_tooltip = {
+		tooltip = anbi_daxugo_harem_special_1_blocked_ct
+		NOT = { has_country_flag = anbi_daxugo_harem_special_2_done }
+	}
 }
 
 anbi_daxugo_harem_menu_action_special_2_available = {
 	anbi_daxugo_harem_special_gate = yes
+	custom_trigger_tooltip = {
+		tooltip = anbi_daxugo_harem_special_2_blocked_ct
+		NOT = { has_country_flag = anbi_daxugo_harem_special_1_done }
+	}
+	mission_completed = anbi_Y91_yanshenize_the_gaoxiaguo
+	gowon_region = {
+		type = all
+		OR = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = no
+		}
+		NOT = { nationalism = 1 }
+		NOT = { unrest = 1 }
+	}
+	shuvuushudi_region = {
+		type = all
+		OR = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = no
+		}
+		NOT = { nationalism = 1 }
+		NOT = { unrest = 1 }
+	}
+	treasury = 1000
 }
 
 anbi_daxugo_harem_menu_action_special_3_available = {
+	always = no
 	anbi_daxugo_harem_special_gate = yes
+	mission_completed = anbi_Y91_integrate_moduk
+	OR = {
+		has_global_flag = rending_active
+		has_global_flag = rending_happened
+	}
 }
 
 anbi_daxugo_harem_menu_action_special_4_available = {
+	always = no
 	anbi_daxugo_harem_special_gate = yes
+	mission_completed = anbi_Y91_southern_island
+	has_global_flag = stormwall_open
 }
 
 anbi_daxugo_harem_menu_action_special_5_available = {
+	always = no
 	anbi_daxugo_harem_special_gate = yes
+	mission_completed = anbi_Y91_southern_island
+	has_country_flag = merfolk_opinion_allied
 }
 
 anbi_daxugo_harem_menu_action_special_6_available = {
+	always = no
 	anbi_daxugo_harem_special_gate = yes
-}
-
-anbi_daxugo_harem_menu_action_special_7_available = {
-	anbi_daxugo_harem_special_gate = yes
-}
-
-anbi_daxugo_harem_menu_action_special_8_available = {
-	anbi_daxugo_harem_special_gate = yes
+	mission_completed = anbi_Y91_yanshen_articles_flourishing_age
+	has_country_flag = anbi_harem_gal_public_on
+	has_country_flag = anbi_harem_gal_centaur_on
+	has_country_flag = anbi_harem_gal_dwarven_on
+	has_country_flag = anbi_harem_gal_elven_on
+	has_country_flag = anbi_harem_gal_harpy_on
+	has_country_flag = anbi_harem_gal_khet_on
+	has_country_flag = anbi_harem_gal_merfolk_on
+	has_country_flag = anbi_harem_gal_gnoll_on
 }
 
 
@@ -1493,15 +1535,15 @@ anbi_daxugo_harem_auto_burwar_any = {
 }
 # 消耗正统度的婚姻行动门槛：正统度不足 50 时不可手动执行
 anbi_daxugo_harem_legitimacy_gate = {
-	custom_trigger_tooltip = {
-		tooltip = anbi_daxugo_harem_legitimacy_gate_ct
-		legitimacy = 50
-	}
+	legitimacy = 50
 }
 
 # ── 感情线（2026-12-01）──
 anbi_daxugo_romance_active = {
-	has_country_flag = anbi_daxugo_romance_on
+	custom_trigger_tooltip = {
+		tooltip = anbi_daxugo_romance_active_tooltip
+		has_country_flag = anbi_daxugo_romance_on
+	}	
 }
 
 # special 后宫行动的总闸：礼乐值改革启用后才可点

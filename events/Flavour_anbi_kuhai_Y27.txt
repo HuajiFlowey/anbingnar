@@ -7,6 +7,10 @@ country_event = {
 	picture = COUNTRY_COLLAPSE_eventPicture
 
 	is_triggered_only = yes
+	trigger = {
+		ai = no
+		tag = Y27
+	}
 
 	immediate = {
 		hidden_effect = {
@@ -38,6 +42,9 @@ country_event = {
 			female = yes
 			age = 21
 		}
+		save_global_event_target_as = kuhai_or_was_kuhai_target
+		swap_free_idea_group = yes
+		swap_non_generic_missions = yes
 		hidden_effect = {
 			define_powerful_mage = {
 				type = ruler
@@ -60,13 +67,17 @@ country_event = {
 				hidden = yes
 			}
 			country_event = {
-				id = anbi_kuhai.200
+				id = anbi_kuhai.200 #黄恪传记
 				days = 365
 			}
+			country_event = {
+				id = anbi_kuhai.2 #接后续
+				days = 30
+			}
+			complete_mission = anbi_kuhai_history_1_1
+			complete_mission = anbi_kuhai_history_2_1
+			complete_mission = anbi_kuhai_history_3_1
 		}
-		save_global_event_target_as = kuhai_or_was_kuhai_target
-		swap_free_idea_group = yes
-		swap_non_generic_missions = yes
 	}
 }
 country_event = {
@@ -93,6 +104,7 @@ country_event = {
 				force_remove_rival = ROOT
 				add_historical_friend = Y26
 				add_historical_friend = Y05
+				set_country_flag = anbi_kuhai_family_ally
 			}
 			Y05 = {
 				force_remove_rival = Y20
@@ -100,6 +112,7 @@ country_event = {
 				force_remove_rival = ROOT
 				add_historical_friend = Y20
 				add_historical_friend = Y26
+				set_country_flag = anbi_kuhai_family_ally
 			}
 			Y26 = {
 				force_remove_rival = Y20
@@ -107,10 +120,12 @@ country_event = {
 				force_remove_rival = ROOT
 				add_historical_friend = Y20
 				add_historical_friend = Y05
+				set_country_flag = anbi_kuhai_family_ally
 			}
 			force_remove_rival = Y26
 			force_remove_rival = Y05
 			force_remove_rival = Y20
+			set_country_flag = anbi_kuhai_family_ally
 		}
 	}
 }
@@ -1017,7 +1032,7 @@ country_event = {
 
 	option = {
 		name = anbi_kuhai.25.a
-		custom_tooltip = anbi_daxugo.31453_ct
+		custom_tooltip = anbi_daxugo.30035_ct
 		4871 = {
 			add_base_tax = -3
 			add_base_production = -3
@@ -3723,7 +3738,7 @@ country_event = {
 
 	option = {
 		name = anbi_kuhai.10001.a
-		add_adm_power = 1
+		custom_tooltip = anbi_kuhai.10001_ct2
 	}
 	option = {
 		name = anbi_huhai.10001.b
@@ -4887,276 +4902,109 @@ country_event = {
 	picture = anbi_STREET_eventPicture
 
 	is_triggered_only = yes
-	trigger = {
-		OR = {
-			NOT = {
-				AND = {
-					S16 = {
-						is_subject_of = ROOT
-						is_subject_of_type = anbi_kuhai_republican_subject_state
-					}
-					djinnakah_superregion = {
-						type = all
-						owned_by = S16
-					}
-				}				
-			}
-			NOT = {
-				AND = {
-					S81 = {
-						is_subject_of = ROOT
-						is_subject_of_type = anbi_kuhai_republican_subject_state
-					}
-					taneyas_superregion = {
-						type = all
-						owned_by = S81
-					}
-				}					
-			}
-			NOT = {
-				AND = {
-					S71 = {
-						is_subject_of = ROOT
-						is_subject_of_type = anbi_kuhai_republican_subject_state
-					}
-					tanib_dajek_superregion = {
-						type = all
-						owned_by = S71
-					}
-				}						
-			}
-			NOT = {
-				AND = {
-					L23 = {
-						is_subject_of = ROOT
-						is_subject_of_type = anbi_kuhai_republican_subject_state
-					}
-					fangaula_superregion = {
-						type = all
-						owned_by = L23
-					}
-				}						
-			}
-			NOT = {
-				AND = {
-					F28 = {
-						is_subject_of = ROOT
-						is_subject_of_type = anbi_kuhai_republican_subject_state
-					}
-					south_salahad_superregion = {
-						type = all
-						owned_by = F28
-					}
-				}						
-			}
-		}
-	}
 
 	option = {
 		name = anbi_kuhai.10027.a
-		random_list = {
-			1 = {
-				trigger = {
-					NOT = {
-						AND = {
-							S16 = {
-								is_subject_of = ROOT
-								is_subject_of_type = anbi_kuhai_republican_subject_state
-							}
-							djinnakah_superregion = {
-								type = all
-								owned_by = S16
-							}
-						}						
-					}
-				}
-				S16 = {
-					override_country_name = anbi_S16_NEW
-					change_government = republic
-				}
-				hidden_effect = {
-					djinnakah_superregion = {
-						add_core = S16
-						cede_province = S16
-					}
-					create_subject = {
-						subject_type = anbi_kuhai_republican_subject_state
-						who = S16
-					}
-					S16 = {
-						add_country_modifier = {
-							name = anbi_kuhai_the_fail_country
-							duration = -1
-						}
-					} 
-				}
-			}
-			1 = {
-				trigger = {
-					NOT = {
-						AND = {
-							S81 = {
-								is_subject_of = ROOT
-								is_subject_of_type = anbi_kuhai_republican_subject_state
-							}
-							taneyas_superregion = {
-								type = all
-								owned_by = S81
-							}
-						}					
-					}
-				}
-				S81 = {
-					override_country_name = anbi_S81_NEW
-					change_government = republic
-				}
-				hidden_effect = {
-					taneyas_superregion = {
-						add_core = S81
-						cede_province = S81
-					}
-					create_subject = {
-						subject_type = anbi_kuhai_republican_subject_state
-						who = S81
-					}
-					S81 = {
-						add_country_modifier = {
-							name = anbi_kuhai_the_fail_country
-							duration = -1
-						}
-					} 
-				}
-			}
-			1 = {
-				trigger = {
-					NOT = {
-						AND = {
-							S71 = {
-								is_subject_of = ROOT
-								is_subject_of_type = anbi_kuhai_republican_subject_state
-							}
-							tanib_dajek_superregion = {
-								type = all
-								owned_by = S71
-							}
-						}						
-					}
-				}
-				S71 = {
-					override_country_name = anbi_S71_NEW
-					change_government = republic
-				}
-				hidden_effect = {
-					tanib_dajek_superregion = {
-						add_core = S71
-						cede_province = S71
-					}
-					create_subject = {
-						subject_type = anbi_kuhai_republican_subject_state
-						who = S71
-					}
-					S71 = {
-						add_country_modifier = {
-							name = anbi_kuhai_the_fail_country
-							duration = -1
-						}
-					} 
-				}
-			}
-			1 = {
-				trigger = {
-					NOT = {
-						AND = {
-							L23 = {
-								is_subject_of = ROOT
-								is_subject_of_type = anbi_kuhai_republican_subject_state
-							}
-							fangaula_superregion = {
-								type = all
-								owned_by = L23
-							}
-						}						
-					}
-				}
-				L23 = {
-					override_country_name = anbi_L23_NEW
-					change_government = republic
-				}
-				hidden_effect = {
-					fangaula_superregion = {
-						add_core = L23
-						cede_province = L23
-					}
-					create_subject = {
-						subject_type = anbi_kuhai_republican_subject_state
-						who = L23
-					}
-					L23 = {
-						add_country_modifier = {
-							name = anbi_kuhai_the_fail_country
-							duration = -1
-						}
-					} 
-				}
-			}
-			1 = {
-				trigger = {
-					NOT = {
-						AND = {
-							F28 = {
-								is_subject_of = ROOT
-								is_subject_of_type = anbi_kuhai_republican_subject_state
-							}
-							south_salahad_superregion = {
-								type = all
-								owned_by = F28
-							}
-						}						
-					}
-				}
-				F28 = {
-					override_country_name = anbi_F28_NEW
-					change_government = republic
-				}
-				hidden_effect = {
-					south_salahad_superregion = {
-						add_core = F28
-						cede_province = F28
-					}
-					create_subject = {
-						subject_type = anbi_kuhai_republican_subject_state
-						who = F28
-					}
-					F28 = {
-						add_country_modifier = {
-							name = anbi_kuhai_the_fail_country
-							duration = -1
-						}
-					} 
-				}
-			}
+		S16 = {
+			override_country_name = anbi_S16_NEW
+			change_government = republic
 		}
 		hidden_effect = {
-			country_event = {
-				id = anbi_kuhai.10028
+			djinnakah_superregion = {
+				add_core = S16
+				cede_province = S16
 			}
+			create_subject = {
+				subject_type = anbi_kuhai_republican_subject_state
+				who = S16
+			}
+			S16 = {
+				add_country_modifier = {
+					name = anbi_kuhai_the_fail_country
+					duration = -1
+				}
+			} 
 		}
+		F28 = {
+			override_country_name = anbi_F28_NEW
+			change_government = republic
+		}
+		hidden_effect = {
+			south_salahad_superregion = {
+				add_core = F28
+				cede_province = F28
+			}
+			create_subject = {
+				subject_type = anbi_kuhai_republican_subject_state
+				who = F28
+			}
+			F28 = {
+				add_country_modifier = {
+					name = anbi_kuhai_the_fail_country
+					duration = -1
+				}
+			} 
+		}
+		L23 = {
+			override_country_name = anbi_L23_NEW
+			change_government = republic
+		}
+		hidden_effect = {
+			fangaula_superregion = {
+				add_core = L23
+				cede_province = L23
+			}
+			create_subject = {
+				subject_type = anbi_kuhai_republican_subject_state
+				who = L23
+			}
+			L23 = {
+				add_country_modifier = {
+					name = anbi_kuhai_the_fail_country
+					duration = -1
+				}
+			} 
+		}
+		S71 = {
+			override_country_name = anbi_S71_NEW
+			change_government = republic
+		}
+		hidden_effect = {
+			tanib_dajek_superregion = {
+				add_core = S71
+				cede_province = S71
+			}
+			create_subject = {
+				subject_type = anbi_kuhai_republican_subject_state
+				who = S71
+			}
+			S71 = {
+				add_country_modifier = {
+					name = anbi_kuhai_the_fail_country
+					duration = -1
+				}
+			} 
+		}
+		S81 = {
+			override_country_name = anbi_S81_NEW
+			change_government = republic
+		}
+		hidden_effect = {
+			taneyas_superregion = {
+				add_core = S81
+				cede_province = S81
+			}
+			create_subject = {
+				subject_type = anbi_kuhai_republican_subject_state
+				who = S81
+			}
+			S81 = {
+				add_country_modifier = {
+					name = anbi_kuhai_the_fail_country
+					duration = -1
+				}
+			} 
+		}		
 	}
 }
-#自触发
-country_event = {
-	id = anbi_kuhai.10028
-	title = anbi_kuhai.10028.t
-	desc = anbi_kuhai.10028.d
-	picture = anbi_STREET_eventPicture
 
-	is_triggered_only = yes
-	hidden = yes
-
-	option = {
-		name = anbi_kuhai.10087.a
-		country_event = {
-			id = anbi_kuhai.10027
-		}
-	}
-}

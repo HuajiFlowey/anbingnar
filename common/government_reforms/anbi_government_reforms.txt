@@ -49,6 +49,14 @@ anbi_daxugo_pleasure_reform = {
 		}
 	}
 
+	modifiers = {
+		monthly_anbi_daxugo_pleasure = 1
+		accept_vassalization_reasons = 10
+		power_projection_from_insults = 10
+		legitimacy = -1
+		prestige_decay = -1
+	}
+
 	government_abilities = {
 		anbi_daxugo_harem_pleasure_mechanic
 	}
