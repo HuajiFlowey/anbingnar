@@ -7,6 +7,7 @@ country_event = {
 	picture = COUNTRY_COLLAPSE_eventPicture
 
 	is_triggered_only = yes
+	fire_only_once = yes
 	trigger = {
 		ai = no
 		tag = Y27
@@ -1032,7 +1033,7 @@ country_event = {
 
 	option = {
 		name = anbi_kuhai.25.a
-		custom_tooltip = anbi_daxugo.30035_ct
+		custom_tooltip = anbi_daxugo.2086_ct
 		4871 = {
 			add_base_tax = -3
 			add_base_production = -3
@@ -5008,3 +5009,256 @@ country_event = {
 	}
 }
 
+
+#烟州文化士气递增：第1档（1%）
+country_event = {
+	id = anbi_kuhai.3000
+	title = anbi_kuhai.3000.t
+	desc = anbi_kuhai.3000.d
+	picture = anbingnar_eventPicture
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	trigger = {
+		NOT = {
+			has_country_modifier = anbi_yanshen_morale_tier_1
+		}
+		num_of_owned_provinces_with = {
+			value = 1
+			culture = republic_yanshen
+		}
+		NOT = {
+			OR = {
+				has_country_modifier = anbi_yanshen_morale_tier_2
+				has_country_modifier = anbi_yanshen_morale_tier_3
+				has_country_modifier = anbi_yanshen_morale_tier_4
+				has_country_modifier = anbi_yanshen_morale_tier_5
+				has_country_modifier = anbi_yanshen_morale_tier_6
+			}
+		}
+	}
+
+	immediate = {
+		add_country_modifier = {
+			name = anbi_yanshen_morale_tier_1
+			duration = -1
+		}
+	}
+
+	option = {
+		name = anbi_kuhai.3000.a
+	}
+}
+
+#烟州文化士气递增：第2档（2.5%）
+country_event = {
+	id = anbi_kuhai.3001
+	title = anbi_kuhai.3001.t
+	desc = anbi_kuhai.3001.d
+	picture = anbingnar_eventPicture
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	trigger = {
+		NOT = {
+			has_country_modifier = anbi_yanshen_morale_tier_2
+		}
+		num_of_owned_provinces_with = {
+			value = 10
+			culture = republic_yanshen
+		}
+		has_country_modifier = anbi_yanshen_morale_tier_1
+		NOT = {
+			OR = {
+				has_country_modifier = anbi_yanshen_morale_tier_3
+				has_country_modifier = anbi_yanshen_morale_tier_4
+				has_country_modifier = anbi_yanshen_morale_tier_5
+				has_country_modifier = anbi_yanshen_morale_tier_6
+			}
+		}
+	}
+
+	immediate = {
+		remove_country_modifier = anbi_yanshen_morale_tier_1
+		add_country_modifier = {
+			name = anbi_yanshen_morale_tier_2
+			duration = -1
+		}
+	}
+
+	option = {
+		name = anbi_kuhai.3001.a
+	}
+}
+
+#烟州文化士气递增：第3档（5%）
+country_event = {
+	id = anbi_kuhai.3002
+	title = anbi_kuhai.3002.t
+	desc = anbi_kuhai.3002.d
+	picture = anbingnar_eventPicture
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	trigger = {
+		NOT = {
+			has_country_modifier = anbi_yanshen_morale_tier_3
+		}
+		num_of_owned_provinces_with = {
+			value = 25
+			culture = republic_yanshen
+		}
+		has_country_modifier = anbi_yanshen_morale_tier_2
+		NOT = {
+			OR = {
+				has_country_modifier = anbi_yanshen_morale_tier_4
+				has_country_modifier = anbi_yanshen_morale_tier_5
+				has_country_modifier = anbi_yanshen_morale_tier_6
+			}
+		}
+	}
+
+	immediate = {
+		remove_country_modifier = anbi_yanshen_morale_tier_1
+		remove_country_modifier = anbi_yanshen_morale_tier_2
+		add_country_modifier = {
+			name = anbi_yanshen_morale_tier_3
+			duration = -1
+		}
+	}
+
+	option = {
+		name = anbi_kuhai.3002.a
+	}
+}
+
+#烟州文化士气递增：第4档（7.5%）
+country_event = {
+	id = anbi_kuhai.3003
+	title = anbi_kuhai.3003.t
+	desc = anbi_kuhai.3003.d
+	picture = anbingnar_eventPicture
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	trigger = {
+		NOT = {
+			has_country_modifier = anbi_yanshen_morale_tier_4
+		}
+		num_of_owned_provinces_with = {
+			value = 50
+			culture = republic_yanshen
+		}
+		has_country_modifier = anbi_yanshen_morale_tier_3
+		NOT = {
+			OR = {
+				has_country_modifier = anbi_yanshen_morale_tier_5
+				has_country_modifier = anbi_yanshen_morale_tier_6
+			}
+		}
+	}
+
+	immediate = {
+		remove_country_modifier = anbi_yanshen_morale_tier_1
+		remove_country_modifier = anbi_yanshen_morale_tier_2
+		remove_country_modifier = anbi_yanshen_morale_tier_3
+		add_country_modifier = {
+			name = anbi_yanshen_morale_tier_4
+			duration = -1
+		}
+	}
+
+	option = {
+		name = anbi_kuhai.3003.a
+	}
+}
+
+#烟州文化士气递增：第5档（10%）
+country_event = {
+	id = anbi_kuhai.3004
+	title = anbi_kuhai.3004.t
+	desc = anbi_kuhai.3004.d
+	picture = anbingnar_eventPicture
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	trigger = {
+		NOT = {
+			has_country_modifier = anbi_yanshen_morale_tier_5
+		}
+		num_of_owned_provinces_with = {
+			value = 75
+			culture = republic_yanshen
+		}
+		has_country_modifier = anbi_yanshen_morale_tier_4
+		NOT = {
+			OR = {
+				has_country_modifier = anbi_yanshen_morale_tier_6
+			}
+		}
+	}
+
+	immediate = {
+		remove_country_modifier = anbi_yanshen_morale_tier_1
+		remove_country_modifier = anbi_yanshen_morale_tier_2
+		remove_country_modifier = anbi_yanshen_morale_tier_3
+		remove_country_modifier = anbi_yanshen_morale_tier_4
+		add_country_modifier = {
+			name = anbi_yanshen_morale_tier_5
+			duration = -1
+		}
+	}
+
+	option = {
+		name = anbi_kuhai.3004.a
+	}
+}
+
+#烟州文化士气递增：第6档（15%）
+country_event = {
+	id = anbi_kuhai.3005
+	title = anbi_kuhai.3005.t
+	desc = anbi_kuhai.3005.d
+	picture = anbingnar_eventPicture
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	trigger = {
+		NOT = {
+			has_country_modifier = anbi_yanshen_morale_tier_6
+		}
+		num_of_owned_provinces_with = {
+			value = 100
+			culture = republic_yanshen
+		}
+		has_country_modifier = anbi_yanshen_morale_tier_5
+	}
+
+	immediate = {
+		remove_country_modifier = anbi_yanshen_morale_tier_1
+		remove_country_modifier = anbi_yanshen_morale_tier_2
+		remove_country_modifier = anbi_yanshen_morale_tier_3
+		remove_country_modifier = anbi_yanshen_morale_tier_4
+		remove_country_modifier = anbi_yanshen_morale_tier_5
+		add_country_modifier = {
+			name = anbi_yanshen_morale_tier_6
+			duration = -1
+		}
+	}
+
+	option = {
+		name = anbi_kuhai.3005.a
+	}
+}

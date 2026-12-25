@@ -118,6 +118,8 @@
 
  anbi_beikdugang_arsenal:0 "wmNuQåT‚S"
  anbi_beikdugang_lights:0 "opkpKNè•"
+ anbi_beikdugang_arsenal_desc:0 "‰pkp<fYN„q„vwmNuQåT‚Sÿ:N^ýV0‚–I•.ZW9‚0­‹Ãu4lKbÿOwm†u2–¡RNÜmVOý	g†NZWžR„vOXb0"
+ anbi_beikdugang_lights_desc:0 "×wËzŽNFUï‰²Q„vopkpKNè•ÿ8TVNwÛV¹e„vFUÅeN’Qi–wÿO¿l¸S^6‚08fN=nãSú^¾‹åeÊvAuÛv0"
  anbi_balkhangfa_palace:0 "TÑ‘¿k"
  anbi_temple_of_undying_flame:0 "NmpKNkp^y™^"
  anbi_oracle_mountain:0 "^yŒúR"
@@ -140,6 +142,7 @@
  anbi_the_resurgence_huangke_b_desc:0 "ùR'Yup0N™^NN2mupLuÛLˆxvzÿv^Õ‹þV(W‚fkÀN0WNäS)YýVR.°e'Yup„vèT‹WåTz0"
  anbi_the_resurgence_huangke_c:0 "upLu‚‚¹p"
  anbi_the_resurgence_huangke_c_desc:0 "ùR'Yup0N™^NN2mupLuÛLˆxvzÿv^Õ‹þV(W‚fkÀN0WNäS)YýVR.°e'Yup„vèT‹WåTz0"
+ anbi_temple_of_undying_flame_tt:0 "ÿ‰R|™³uSsub	ÿNmpKNkp^y™^(WSV0W¡l	g×v8up„vÅ`µQNSôv¥cubN*N'Y‹W×v8upÿsub:Nôu²bê«Ž¾‹¡‹wîOYÙNbug"
 
  anbi_merfolk_mage_school:0 "b‰NëT^ÐccwfRb–"
  anbi_merfolk_mage_school_desc:0 "‹†6qÆY®všNlšÈTÉbºN|œ(WwmnKNŒp-N«ˆëAm¡Nÿ0N1Y†N'YÏ‘„v.ObNåwÆ‹ÿFO‹kYO„vºN|œ‹s²RkS–Ø=fÝOYu†NNWYSS	gbHe„vwmbT›Õl0\n‚YÊNÿ–NwÆY®všNKNÔˆßu»l(WF–0W„vYÏ‚ÿwºN|œkSuQVËY:N°eu„vºN|œNSS	g)YK„vF–0WÍyÏeYeˆcwmbT›ÕlÿYeˆcåTjO„vN­e¨cÛ¬Pu†Nú^¾‹N^SfRb–„v—Blÿb‰NëT^ÐccwfRb–àVdkú^b0"
@@ -152,3 +155,7 @@
  anbi_mission_branch_tab_2_tt:0 "Rbc:NÑSUSûN¡R"
  anbi_mission_branch_tab_1_glow_tt:0 "òT:N¦hûN¡R"
  anbi_mission_branch_tab_2_glow_tt:0 "òT:NÑSUSûN¡R"
+ anbi_great_project_bronze_dragon_academy_built_tt:0 "§YR—Ü”™ŸfRb–§!òTÏuK„b0"
+ anbi_great_project_elikhet_pyramid_built_tt:0 "§YOSïQyrÑ‘WRTX§!òTÏuK„b0"
+ anbi_great_project_queens_throne_ready_tt:0 "§YsY‹sKNµ^§!òTwQYÍ‘ú^agöN0"
+ anbi_great_project_crimson_height_tt:0 "§Yd¢uØš0W§!òT«ˆÁkmp0"

@@ -1,0 +1,30 @@
+# 人鱼「舰船少女计划」菜单的按钮态判定 —— scripted_triggers
+# 按血卡钩子标准：每个动作钩子 <base>_effect 配一个 <base>_available 判定。
+# 行为等价原则（重构不改游戏内交互）：
+#   - 投入 g 态：trigger 是「可投入」条件（不可投入时按钮为 e 态）→ 抽成 <x>_available；
+#     数值/点数条件由引擎原样显示，需要解释的修饰符条件才用 custom_trigger_tooltip。
+#   - 开关（tab / close）：trigger 原为 always = yes（永远可点）→ 不设 available。
+#   - e 态锁定按钮（trigger = always = no + 前置条件进 potential）→ 保持按钮内。
+# 结构对仗 anbi_AB3_menu_actions.txt（scripted_effects）。
+
+# ════ 舰船少女计划 —— 四项投入（g 态可投入判定）════
+
+anbi_AB3_shipgirl_action_tech_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_merfolk_shipgirls_tech_investmen_tt
+		NOT = { has_country_modifier = anbi_merfolk_shipgirls_tech_investment_buff }
+	}
+}
+anbi_AB3_shipgirl_action_cash_available = {
+	treasury = 0
+	NOT = { num_of_loans = 10 }
+}
+anbi_AB3_shipgirl_action_sailors_available = {
+	manpower = 10
+	sailors = 10000
+}
+anbi_AB3_shipgirl_action_power_available = {
+	adm_power = 0
+	dip_power = 0
+	mil_power = 0
+}

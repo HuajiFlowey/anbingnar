@@ -118,6 +118,7 @@ callaction = {
         }
         allow = { 
             OR = {
+                has_country_flag = anbi_kuhai_family_ally
                 overlord_of = FROM
                 is_subject_of = FROM
             }

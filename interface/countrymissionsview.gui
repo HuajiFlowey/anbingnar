@@ -305,6 +305,20 @@ guiTypes = {
 				scripted = yes
 			}
 
+			#飘带状态文本（节点名 = 本地化键；内容由 customizable_localization 决定）
+			instantTextBoxType = {
+				name = "anbi_daxugo_harem_status_text"
+				position = { x = 221 y = 195 }
+				font = "vic_18"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 292
+				maxHeight = 30
+				text = ""
+				orientation = "UPPER_LEFT"
+				format = centre
+				scripted = yes
+				alwaystransparent = yes
+			}
 			#立绘展示
 			windowType = {
 				name = "anbi_harem_gal_window"
@@ -509,9 +523,39 @@ guiTypes = {
 			iconType = { name = "anbi_harem_gal_mechanim_6" spriteType = "anbi_harem_gal_mechanim_6" position = { x = 80 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
 			iconType = { name = "anbi_harem_gal_mechanim_7" spriteType = "anbi_harem_gal_mechanim_7" position = { x = 80 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
 			iconType = { name = "anbi_harem_gal_mechanim_8" spriteType = "anbi_harem_gal_mechanim_8" position = { x = 79 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_1" spriteType = "anbi_harem_gal_common3_1"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_2" spriteType = "anbi_harem_gal_common3_2"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_3" spriteType = "anbi_harem_gal_common3_3"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_4" spriteType = "anbi_harem_gal_common3_4"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_5" spriteType = "anbi_harem_gal_common3_5"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_6" spriteType = "anbi_harem_gal_common3_6"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_7" spriteType = "anbi_harem_gal_common3_7"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_8" spriteType = "anbi_harem_gal_common3_8"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_9" spriteType = "anbi_harem_gal_common3_9"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_10" spriteType = "anbi_harem_gal_common3_10"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_11" spriteType = "anbi_harem_gal_common3_11"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_12" spriteType = "anbi_harem_gal_common3_12"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_13" spriteType = "anbi_harem_gal_common3_13"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_14" spriteType = "anbi_harem_gal_common3_14"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_15" spriteType = "anbi_harem_gal_common3_15"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_16" spriteType = "anbi_harem_gal_common3_16"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_17" spriteType = "anbi_harem_gal_common3_17"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_18" spriteType = "anbi_harem_gal_common3_18"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_19" spriteType = "anbi_harem_gal_common3_19"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_20" spriteType = "anbi_harem_gal_common3_20"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_21" spriteType = "anbi_harem_gal_common3_21"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_22" spriteType = "anbi_harem_gal_common3_22"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_23" spriteType = "anbi_harem_gal_common3_23"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_24" spriteType = "anbi_harem_gal_common3_24"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_25" spriteType = "anbi_harem_gal_common3_25"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_26" spriteType = "anbi_harem_gal_common3_26"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_27" spriteType = "anbi_harem_gal_common3_27"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_28" spriteType = "anbi_harem_gal_common3_28"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_29" spriteType = "anbi_harem_gal_common3_29"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
+				iconType = { name = "anbi_harem_gal_common3_30" spriteType = "anbi_harem_gal_common3_30"  position = { x = 0 y = 0 } Orientation = "UPPER_LEFT" scripted = yes }
 			}
 
-#交互行动列表（144 个独立按钮，无 if/else_if 分派链；无文本框）
+	#交互行动列表（144 个独立按钮，无 if/else_if 分派链；无文本框）
 			windowType = {
 				name = "anbi_daxugo_harem_menu_action_list"
 				backGround = ""
@@ -1336,7 +1380,7 @@ guiTypes = {
 					quadTextureSprite ="GFX_decree_button"
 					Orientation = "UPPER_LEFT"
 					buttonFont = "vic_18_black"
-					buttonText = "ANBI_DAXUGO_HAREM_button_4_marriage_harimari"
+					buttonText = "ANBI_DAXUGO_HAREM_button_3_marriage_harimari"
 					scripted = yes
 					position = { x = 40 y = 140 }
 				}
@@ -1346,7 +1390,7 @@ guiTypes = {
 					quadTextureSprite ="GFX_decree_button"
 					Orientation = "UPPER_LEFT"
 					buttonFont = "vic_18_black"
-					buttonText = "ANBI_DAXUGO_HAREM_button_7_marriage_harimari"
+					buttonText = "ANBI_DAXUGO_HAREM_button_4_marriage_harimari"
 					scripted = yes
 					position = { x = 40 y = 200 }
 				}
@@ -1381,15 +1425,15 @@ guiTypes = {
 					position = { x = 40 y = 380 }
 				}
 
-				#				guiButtonType = {
-#									name = "anbi_daxugo_harem_menu_action_list_marriage_8_harimari"
-#									quadTextureSprite ="GFX_decree_button"
-#									Orientation = "UPPER_LEFT"
-#									buttonFont = "vic_18_black"
-#									buttonText = "ANBI_DAXUGO_HAREM_button_8_marriage_harimari"
-#									scripted = yes
-#									position = { x = 40 y = 440 }
-#								}#				
+									guiButtonType = {
+					name = "anbi_daxugo_harem_menu_action_list_marriage_8_harimari"
+					quadTextureSprite ="GFX_decree_button"
+					Orientation = "UPPER_LEFT"
+					buttonFont = "vic_18_black"
+					buttonText = "ANBI_DAXUGO_HAREM_button_8_marriage_harimari"
+					scripted = yes
+					position = { x = 40 y = 440 }
+					}
 
 				guiButtonType = {
 					name = "anbi_daxugo_harem_menu_action_list_building_1_harimari"
@@ -1801,769 +1845,769 @@ guiTypes = {
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m1_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m1_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m1_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m1_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m1_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m1_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m1_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m1_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m1_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m1_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m1_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m1_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m1_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m1_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m1_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m1_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 33 }
+				position = { x = 17 y = 33 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m2_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m2_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m2_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m2_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m2_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m2_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m2_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m2_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m2_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m2_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m2_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m2_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m2_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m2_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m2_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m2_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 93 }
+				position = { x = 17 y = 93 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m3_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m3_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m3_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m3_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m3_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m3_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m3_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m3_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m3_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m3_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m3_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m3_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m3_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m3_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m3_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m3_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 153 }
+				position = { x = 17 y = 153 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m4_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m4_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m4_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m4_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m4_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m4_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m4_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m4_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m4_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m4_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m4_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m4_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m4_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m4_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m4_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m4_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 213 }
+				position = { x = 17 y = 213 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m5_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m5_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m5_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m5_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m5_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m5_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m5_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m5_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m5_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m5_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m5_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m5_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m5_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m5_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m5_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m5_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 273 }
+				position = { x = 17 y = 273 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m6_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m6_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m6_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m6_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m6_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m6_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m6_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m6_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m6_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m6_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m6_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m6_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m6_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m6_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m6_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m6_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 333 }
+				position = { x = 17 y = 333 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m7_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m7_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m7_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m7_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m7_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m7_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m7_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m7_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m7_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m7_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m7_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m7_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m7_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m7_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m7_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m7_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 393 }
+				position = { x = 17 y = 393 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m8_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_yanshen_m8_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m8_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_kai_m8_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m8_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_tanxiang_m8_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m8_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_jinan_m8_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m8_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_rahen_m8_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m8_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_harimari_m8_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m8_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_khet_m8_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m8_start"
 				quadTextureSprite = "anbi_daxugo_harem_gear_off"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 			guiButtonType = {
 				name = "anbi_daxugo_harem_menu_gear_burwar_m8_stop"
 				quadTextureSprite = "anbi_daxugo_harem_gear_on"
-				position = { x = 294 y = 453 }
+				position = { x = 17 y = 453 }
 				scripted = yes
 			}
 
@@ -3146,7 +3190,7 @@ guiTypes = {
 			#烹饪食材点数（loc 键 = AB1_food_menus_desc）
 			instantTextBoxType = {
 				name = "AB1_food_menus_desc"
-				position = { x = 262 y = 58 }
+				position = { x = 262 y = 80 }
 				font = "vic_18"
 				borderSize = { x = 0 y = 0 }
 				maxWidth = 320
@@ -3161,7 +3205,7 @@ guiTypes = {
 			#叙事描述（右上，紧接食材行）
 			instantTextBoxType = {
 				name = "anbi_AB1_food_menu_text"
-				position = { x = 262 y = 96 }
+				position = { x = 262 y = 112 }
 				font = "Main_14"
 				borderSize = { x = 0 y = 0 }
 				maxWidth = 320
@@ -3819,6 +3863,128 @@ guiTypes = {
 				scripted = yes
 				position = { x = 578 y = 8 }
 			}
+			#分区标题：料理笔记（loc 键 = anbi_AB1_food_menu_note_title）
+			instantTextBoxType = {
+				name = "anbi_AB1_food_menu_note_title"
+				position = { x = 254 y = 52 }
+				font = "vic_18"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 334
+				maxHeight = 28
+				text = ""
+				orientation = "UPPER_LEFT"
+				format = centre
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#列表区标题：怪物料理一览（loc 键 = anbi_AB1_food_menu_list_title）
+			instantTextBoxType = {
+				name = "anbi_AB1_food_menu_list_title"
+				position = { x = 24 y = 274 }
+				font = "vic_18"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 566
+				maxHeight = 24
+				text = ""
+				orientation = "UPPER_LEFT"
+				format = centre
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#图例标题（loc 键 = anbi_AB1_food_menu_legend_title）
+			instantTextBoxType = {
+				name = "anbi_AB1_food_menu_legend_title"
+				position = { x = 531 y = 338 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 60
+				maxHeight = 18
+				text = ""
+				orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#图例项：可烹饪（loc 键 = anbi_AB1_food_menu_legend_g）
+			instantTextBoxType = {
+				name = "anbi_AB1_food_menu_legend_g"
+				position = { x = 547 y = 358 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 58
+				maxHeight = 18
+				text = ""
+				orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#图例项：食材不足（loc 键 = anbi_AB1_food_menu_legend_e）
+			instantTextBoxType = {
+				name = "anbi_AB1_food_menu_legend_e"
+				position = { x = 547 y = 380 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 58
+				maxHeight = 18
+				text = ""
+				orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#图例项：至臻（loc 键 = anbi_AB1_food_menu_legend_t）
+			instantTextBoxType = {
+				name = "anbi_AB1_food_menu_legend_t"
+				position = { x = 547 y = 402 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 58
+				maxHeight = 18
+				text = ""
+				orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#进度标题：至臻进度（loc 键 = anbi_AB1_food_menu_progress_title）
+			instantTextBoxType = {
+				name = "anbi_AB1_food_menu_progress_title"
+				position = { x = 254 y = 208 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 334
+				maxHeight = 20
+				text = ""
+				orientation = "UPPER_LEFT"
+				format = centre
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#至臻进度计数（动态，见 customizable_localization/anbi_AB1_menu_dynamic.txt）（loc 键 = anbi_AB1_food_menu_upcount_text）
+			instantTextBoxType = {
+				name = "anbi_AB1_food_menu_upcount_text"
+				position = { x = 264 y = 224 }
+				font = "vic_22"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 120
+				maxHeight = 30
+				text = ""
+				orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#页脚题记（居中）（loc 键 = anbi_AB1_food_menu_footer）
+			instantTextBoxType = {
+				name = "anbi_AB1_food_menu_footer"
+				position = { x = 24 y = 570 }
+				font = "vic_18"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 566
+				maxHeight = 26
+				text = ""
+				orientation = "UPPER_LEFT"
+				format = centre
+				scripted = yes
+				alwaystransparent = yes
+			}
+
 		}
 
 		#卡斯塔诺发展计划 面板
@@ -3843,7 +4009,7 @@ guiTypes = {
 			iconType = {
 				name = "anbi_AB1_escan_map"
 				spriteType = "GFX_anbi_escan_map"
-				position = { x = 165 y = 51 }
+				position = { x = 101 y = 51 }
 				Orientation = "UPPER_LEFT"
 			}
 
@@ -3865,8 +4031,8 @@ guiTypes = {
 			#当前计划说明（custom_text_box）
 			instantTextBoxType = {
 				name = "anbi_AB1_escan_desc_text"
-				position = { x = 27 y = 240 }
-				font = "vic_14"
+				position = { x = 27 y = 250 }
+				font = "Main_14"
 				borderSize = { x = 0 y = 0 }
 				maxWidth = 560
 				maxHeight = 64
@@ -3889,7 +4055,7 @@ guiTypes = {
 			windowType = {
 				name = "anbi_AB1_escan_viewport"
 				backGround = ""
-				position = { x = 24 y = 310 }
+				position = { x = 24 y = 326 }
 				size = { x = 566 y = 222 }
 				Orientation = "UPPER_LEFT"
 
@@ -4553,6 +4719,128 @@ guiTypes = {
 					alwaystransparent = yes
 				}
 			}
+			#列表区标题：发展计划一览（loc 键 = anbi_AB1_escan_list_title）
+			instantTextBoxType = {
+				name = "anbi_AB1_escan_list_title"
+				position = { x = 24 y = 298 }
+				font = "vic_18"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 566
+				maxHeight = 24
+				text = ""
+				orientation = "UPPER_LEFT"
+				format = centre
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#图例标题（loc 键 = anbi_AB1_escan_legend_title）
+			instantTextBoxType = {
+				name = "anbi_AB1_escan_legend_title"
+				position = { x = 396 y = 64 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 110
+				maxHeight = 20
+				text = ""
+				orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#图例项：可启动（loc 键 = anbi_AB1_escan_legend_g）
+			instantTextBoxType = {
+				name = "anbi_AB1_escan_legend_g"
+				position = { x = 414 y = 90 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 90
+				maxHeight = 18
+				text = ""
+				orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#图例项：进行中（loc 键 = anbi_AB1_escan_legend_d）
+			instantTextBoxType = {
+				name = "anbi_AB1_escan_legend_d"
+				position = { x = 414 y = 110 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 90
+				maxHeight = 18
+				text = ""
+				orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#图例项：被占用（loc 键 = anbi_AB1_escan_legend_e）
+			instantTextBoxType = {
+				name = "anbi_AB1_escan_legend_e"
+				position = { x = 414 y = 130 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 90
+				maxHeight = 18
+				text = ""
+				orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#图例项：已完成（loc 键 = anbi_AB1_escan_legend_t）
+			instantTextBoxType = {
+				name = "anbi_AB1_escan_legend_t"
+				position = { x = 414 y = 150 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 90
+				maxHeight = 18
+				text = ""
+				orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#进度标题：计划进度（居中）（loc 键 = anbi_AB1_escan_progress_title）
+			instantTextBoxType = {
+				name = "anbi_AB1_escan_progress_title"
+				position = { x = 432 y = 176 }
+				font = "Main_14"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 110
+				maxHeight = 20
+				text = ""
+				orientation = "UPPER_LEFT"
+				format = centre
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#计划进度计数（动态，见 customizable_localization/anbi_AB1_menu_dynamic.txt）（loc 键 = anbi_AB1_escan_donecount_text）
+			instantTextBoxType = {
+				name = "anbi_AB1_escan_donecount_text"
+				position = { x = 432 y = 198 }
+				font = "vic_22"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 110
+				maxHeight = 30
+				text = ""
+				orientation = "UPPER_LEFT"
+				format = centre
+				scripted = yes
+				alwaystransparent = yes
+			}
+			#页脚题记（居中）（loc 键 = anbi_AB1_escan_footer）
+			instantTextBoxType = {
+				name = "anbi_AB1_escan_footer"
+				position = { x = 24 y = 566 }
+				font = "vic_18"
+				borderSize = { x = 0 y = 0 }
+				maxWidth = 566
+				maxHeight = 26
+				text = ""
+				orientation = "UPPER_LEFT"
+				format = centre
+				scripted = yes
+				alwaystransparent = yes
+			}
+
 		}
 
 

@@ -351,3 +351,27 @@ anbi_kuhai_the_world_war_buff = {
 anbi_kuhai_republican_subject_state_modifier = {
 	land_forcelimit = 1
 }
+
+anbi_yanshen_morale_tier_1 = {
+	land_morale = 0.01
+}
+
+anbi_yanshen_morale_tier_2 = {
+	land_morale = 0.025
+}
+
+anbi_yanshen_morale_tier_3 = {
+	land_morale = 0.05
+}
+
+anbi_yanshen_morale_tier_4 = {
+	land_morale = 0.075
+}
+
+anbi_yanshen_morale_tier_5 = {
+	land_morale = 0.10
+}
+
+anbi_yanshen_morale_tier_6 = {
+	land_morale = 0.15
+}

@@ -22,7 +22,13 @@ custom_window = {
 	}
 }
 
-# 无可视文本框：行动按钮文字由 buttonText 静态键直接提供
+# 行动按钮文字由 buttonText 静态键直接提供；飘带状态文本走 custom_text_box（文本由 customizable_localization 决定）
+
+# 飘带状态文本（节点名 = 本地化键）
+custom_text_box = {
+	name = anbi_daxugo_harem_status_text
+	potential = { always = yes }
+}
 
 #按钮
 custom_button = {
@@ -31,7 +37,9 @@ custom_button = {
 		has_reform = anbi_daxugo_harem_reform
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
+	}
 	effect = {
 		hidden_effect = {
 			set_variable = { which = anbi_daxugo_harem_menu_action_type value = 1 }
@@ -46,7 +54,9 @@ custom_button = {
 		has_reform = anbi_daxugo_harem_reform
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
+	}
 	effect = {
 		hidden_effect = {
 			set_variable = { which = anbi_daxugo_harem_menu_action_type value = 2 }
@@ -61,7 +71,9 @@ custom_button = {
 		has_reform = anbi_daxugo_harem_reform
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
+	}
 	effect = {
 		hidden_effect = {
 			set_variable = { which = anbi_daxugo_harem_menu_action_type value = 3 }
@@ -76,7 +88,9 @@ custom_button = {
 		has_reform = anbi_daxugo_harem_reform
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
+	}
 	effect = {
 		hidden_effect = {
 			set_variable = { which = anbi_daxugo_harem_menu_action_type value = 4 }
@@ -92,7 +106,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	} 
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
 	}
 	effect = {
 		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 1 } }
@@ -110,7 +123,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_huagai_palace
 		}
@@ -131,7 +143,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_tanxiang_palace
 		}
@@ -152,7 +163,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_southest_palace
 		}
@@ -173,7 +183,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_rahen_palace
 		}
@@ -194,7 +203,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_harimari_palace
 		}
@@ -215,7 +223,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_great_mage_palace
 		}
@@ -236,7 +243,6 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_bulwar_palace
 		}
@@ -2426,6 +2432,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_1_yanshen_tooltip
 }
 
 custom_button = {
@@ -2442,6 +2449,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_2_yanshen_tooltip
 }
 
 custom_button = {
@@ -2458,6 +2466,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_3_yanshen_tooltip
 }
 
 custom_button = {
@@ -2474,6 +2483,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_4_yanshen_tooltip
 }
 
 custom_button = {
@@ -2490,6 +2500,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_5_yanshen_tooltip
 }
 
 custom_button = {
@@ -2506,6 +2517,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_6_yanshen_tooltip
 }
 
 custom_button = {
@@ -2522,6 +2534,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_7_yanshen_tooltip
 }
 
 custom_button = {
@@ -2538,6 +2551,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_8_yanshen_tooltip
 }
 
 custom_button = {
@@ -2553,6 +2567,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_stability_action = { n = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_stability_1_tooltip
 }
 
 custom_button = {
@@ -2568,6 +2583,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_stability_action = { n = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_stability_2_tooltip
 }
 
 custom_button = {
@@ -2583,6 +2599,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_stability_action = { n = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_stability_3_tooltip
 }
 
 custom_button = {
@@ -2598,6 +2615,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_stability_action = { n = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_stability_4_tooltip
 }
 
 custom_button = {
@@ -2613,6 +2631,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_stability_action = { n = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_stability_5_tooltip
 }
 
 custom_button = {
@@ -2628,6 +2647,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_stability_action = { n = 6 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_stability_6_tooltip
 }
 
 custom_button = {
@@ -2643,6 +2663,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_stability_action = { n = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_stability_7_tooltip
 }
 
 custom_button = {
@@ -2658,6 +2679,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_stability_action = { n = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_stability_8_tooltip
 }
 
 custom_button = {
@@ -2674,6 +2696,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_1_yanshen_tooltip
 }
 
 custom_button = {
@@ -2690,6 +2713,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_2_yanshen_tooltip
 }
 
 custom_button = {
@@ -2706,6 +2730,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_3_yanshen_tooltip
 }
 
 custom_button = {
@@ -2722,6 +2747,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_4_yanshen_tooltip
 }
 
 custom_button = {
@@ -2738,6 +2764,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_5_yanshen_tooltip
 }
 
 custom_button = {
@@ -2754,6 +2781,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 6 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_6_yanshen_tooltip
 }
 
 custom_button = {
@@ -2770,6 +2798,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 7 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_7_yanshen_tooltip
 }
 
 custom_button = {
@@ -2786,6 +2815,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 8 palace = yanshen palace_value = 1 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_8_yanshen_tooltip
 }
 
 custom_button = {
@@ -2802,6 +2832,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_1_kai_tooltip
 }
 
 custom_button = {
@@ -2818,6 +2849,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_2_kai_tooltip
 }
 
 custom_button = {
@@ -2834,6 +2866,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_3_kai_tooltip
 }
 
 custom_button = {
@@ -2850,6 +2883,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_4_kai_tooltip
 }
 
 custom_button = {
@@ -2866,6 +2900,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_5_kai_tooltip
 }
 
 custom_button = {
@@ -2882,6 +2917,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_6_kai_tooltip
 }
 
 custom_button = {
@@ -2898,6 +2934,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_7_kai_tooltip
 }
 
 custom_button = {
@@ -2914,6 +2951,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_8_kai_tooltip
 }
 
 custom_button = {
@@ -2930,6 +2968,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_1_kai_tooltip
 }
 
 custom_button = {
@@ -2946,6 +2985,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_2_kai_tooltip
 }
 
 custom_button = {
@@ -2962,6 +3002,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_3_kai_tooltip
 }
 
 custom_button = {
@@ -2978,6 +3019,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_4_kai_tooltip
 }
 
 custom_button = {
@@ -2994,6 +3036,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = kai palace_value = 2 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_5_kai_tooltip
 }
 
 
@@ -3013,6 +3056,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_1_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3029,6 +3073,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_2_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3045,6 +3090,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_3_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3061,6 +3107,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_4_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3077,6 +3124,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_5_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3093,6 +3141,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_6_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3109,6 +3158,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_7_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3125,6 +3175,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_8_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3141,6 +3192,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_1_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3157,6 +3209,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_2_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3173,6 +3226,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_3_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3189,6 +3243,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_4_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3205,6 +3260,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_5_tanxiang_tooltip
 }
 
 custom_button = {
@@ -3221,6 +3277,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 6 palace = tanxiang palace_value = 3 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_6_tanxiang_tooltip
 }
 
 
@@ -3239,6 +3296,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_1_jinan_tooltip
 }
 
 custom_button = {
@@ -3255,6 +3313,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_2_jinan_tooltip
 }
 
 custom_button = {
@@ -3271,6 +3330,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_3_jinan_tooltip
 }
 
 custom_button = {
@@ -3287,6 +3347,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_4_jinan_tooltip
 }
 
 custom_button = {
@@ -3303,6 +3364,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_5_jinan_tooltip
 }
 
 custom_button = {
@@ -3319,6 +3381,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_6_jinan_tooltip
 }
 
 custom_button = {
@@ -3335,6 +3398,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_7_jinan_tooltip
 }
 
 custom_button = {
@@ -3351,6 +3415,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_8_jinan_tooltip
 }
 
 custom_button = {
@@ -3367,6 +3432,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_1_jinan_tooltip
 }
 
 custom_button = {
@@ -3383,6 +3449,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_2_jinan_tooltip
 }
 
 custom_button = {
@@ -3399,6 +3466,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_3_jinan_tooltip
 }
 
 custom_button = {
@@ -3415,6 +3483,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_4_jinan_tooltip
 }
 
 custom_button = {
@@ -3431,6 +3500,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = jinan palace_value = 4 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_5_jinan_tooltip
 }
 
 
@@ -3450,6 +3520,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_1_rahen_tooltip
 }
 
 custom_button = {
@@ -3466,6 +3537,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_2_rahen_tooltip
 }
 
 custom_button = {
@@ -3482,6 +3554,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_3_rahen_tooltip
 }
 
 custom_button = {
@@ -3498,6 +3571,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_4_rahen_tooltip
 }
 
 custom_button = {
@@ -3514,6 +3588,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_5_rahen_tooltip
 }
 
 custom_button = {
@@ -3530,6 +3605,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_6_rahen_tooltip
 }
 
 custom_button = {
@@ -3546,6 +3622,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_7_rahen_tooltip
 }
 
 custom_button = {
@@ -3562,6 +3639,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_8_rahen_tooltip
 }
 
 custom_button = {
@@ -3578,6 +3656,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_1_rahen_tooltip
 }
 
 custom_button = {
@@ -3594,6 +3673,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_2_rahen_tooltip
 }
 
 custom_button = {
@@ -3610,6 +3690,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_3_rahen_tooltip
 }
 
 custom_button = {
@@ -3626,6 +3707,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_4_rahen_tooltip
 }
 
 custom_button = {
@@ -3642,6 +3724,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_5_rahen_tooltip
 }
 
 custom_button = {
@@ -3658,6 +3741,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 6 palace = rahen palace_value = 5 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_6_rahen_tooltip
 }
 
 
@@ -3676,6 +3760,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = harimari palace_value = 6 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_1_harimari_tooltip
 }
 
 custom_button = {
@@ -3692,10 +3777,28 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = harimari palace_value = 6 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_2_harimari_tooltip
 }
 
 custom_button = {
 	name = anbi_daxugo_harem_menu_action_list_marriage_3_harimari
+	potential = {
+		has_country_flag = anbi_daxugo_harem_open_menu_cf
+		has_reform = anbi_daxugo_harem_reform
+		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 1 } #marriage=1
+		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
+	}
+	trigger = {
+		anbi_daxugo_harem_menu_action_marriage_3_harimari_available = yes
+	}
+	effect = {
+		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = harimari palace_value = 6 }
+	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_3_harimari_tooltip
+}
+
+custom_button = {
+	name = anbi_daxugo_harem_menu_action_list_marriage_4_harimari
 	potential = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 		has_reform = anbi_daxugo_harem_reform
@@ -3708,22 +3811,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = harimari palace_value = 6 }
 	}
-}
-
-custom_button = {
-	name = anbi_daxugo_harem_menu_action_list_marriage_4_harimari
-	potential = {
-		has_country_flag = anbi_daxugo_harem_open_menu_cf
-		has_reform = anbi_daxugo_harem_reform
-		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 1 } #marriage=1
-		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
-	}
-	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_7_harimari_available = yes
-	}
-	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = harimari palace_value = 6 }
-	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_4_harimari_tooltip
 }
 
 custom_button = {
@@ -3740,6 +3828,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = harimari palace_value = 6 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_5_harimari_tooltip
 }
 
 custom_button = {
@@ -3754,8 +3843,10 @@ custom_button = {
 		anbi_daxugo_harem_menu_action_marriage_6_harimari_available = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = harimari palace_value = 6 }
+		country_event = { id = anbi_daxugo.1000 }
+		set_country_flag = anbi_daxugo_harem_harimari_marriage_6_used
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_6_harimari_tooltip
 }
 
 custom_button = {
@@ -3770,25 +3861,29 @@ custom_button = {
 		anbi_daxugo_harem_menu_action_marriage_7_harimari_available = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = harimari palace_value = 6 }
+		country_event = { id = anbi_daxugo.1001 }
+		set_country_flag = anbi_daxugo_harem_harimari_marriage_7_used
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_7_harimari_tooltip
 }
 
-# custom_button = {
-# 	name = anbi_daxugo_harem_menu_action_list_marriage_8_harimari
-# 	potential = {
-# 		has_country_flag = anbi_daxugo_harem_open_menu_cf
-# 		has_reform = anbi_daxugo_harem_reform
-# 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 1 } #marriage=1
-# 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
-# 	}
-# 	trigger = {
-# 		anbi_daxugo_harem_menu_action_marriage_8_harimari_available = yes
-# 	}
-# 	effect = {
-# 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = harimari palace_value = 6 }
-# 	}
-# }
+custom_button = {
+	name = anbi_daxugo_harem_menu_action_list_marriage_8_harimari
+	potential = {
+		has_country_flag = anbi_daxugo_harem_open_menu_cf
+		has_reform = anbi_daxugo_harem_reform
+		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 1 } #marriage=1
+		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
+	}
+	trigger = {
+		anbi_daxugo_harem_menu_action_marriage_8_harimari_available = yes
+	}
+	effect = {
+		country_event = { id = anbi_daxugo.1002 }
+		set_country_flag = anbi_daxugo_harem_harimari_marriage_8_used
+	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_8_harimari_tooltip
+}
 
 custom_button = {
 	name = anbi_daxugo_harem_menu_action_list_building_1_harimari
@@ -3804,6 +3899,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = harimari palace_value = 6 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_1_harimari_tooltip
 }
 
 custom_button = {
@@ -3820,6 +3916,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = harimari palace_value = 6 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_2_harimari_tooltip
 }
 
 custom_button = {
@@ -3836,6 +3933,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = harimari palace_value = 6 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_3_harimari_tooltip
 }
 
 custom_button = {
@@ -3852,6 +3950,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = harimari palace_value = 6 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_4_harimari_tooltip
 }
 
 custom_button = {
@@ -3868,6 +3967,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = harimari palace_value = 6 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_5_harimari_tooltip
 }
 
 
@@ -3887,6 +3987,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_1_khet_tooltip
 }
 
 custom_button = {
@@ -3903,6 +4004,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_2_khet_tooltip
 }
 
 custom_button = {
@@ -3919,6 +4021,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_3_khet_tooltip
 }
 
 custom_button = {
@@ -3935,6 +4038,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_4_khet_tooltip
 }
 
 custom_button = {
@@ -3951,6 +4055,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_5_khet_tooltip
 }
 
 custom_button = {
@@ -3967,6 +4072,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_6_khet_tooltip
 }
 
 custom_button = {
@@ -3983,6 +4089,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_7_khet_tooltip
 }
 
 custom_button = {
@@ -3999,6 +4106,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_8_khet_tooltip
 }
 
 custom_button = {
@@ -4015,6 +4123,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_1_khet_tooltip
 }
 
 custom_button = {
@@ -4031,6 +4140,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_2_khet_tooltip
 }
 
 custom_button = {
@@ -4047,6 +4157,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_3_khet_tooltip
 }
 
 custom_button = {
@@ -4063,6 +4174,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_4_khet_tooltip
 }
 
 custom_button = {
@@ -4079,6 +4191,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_5_khet_tooltip
 }
 
 custom_button = {
@@ -4095,6 +4208,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 6 palace = khet palace_value = 7 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_6_khet_tooltip
 }
 
 
@@ -4113,6 +4227,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_1_burwar_tooltip
 }
 
 custom_button = {
@@ -4129,6 +4244,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_2_burwar_tooltip
 }
 
 custom_button = {
@@ -4145,6 +4261,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_3_burwar_tooltip
 }
 
 custom_button = {
@@ -4161,6 +4278,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_4_burwar_tooltip
 }
 
 custom_button = {
@@ -4177,6 +4295,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_5_burwar_tooltip
 }
 
 custom_button = {
@@ -4193,6 +4312,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_6_burwar_tooltip
 }
 
 custom_button = {
@@ -4209,6 +4329,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_7_burwar_tooltip
 }
 
 custom_button = {
@@ -4225,6 +4346,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_marriage_8_burwar_tooltip
 }
 
 custom_button = {
@@ -4241,6 +4363,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_1_burwar_tooltip
 }
 
 custom_button = {
@@ -4257,6 +4380,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_2_burwar_tooltip
 }
 
 custom_button = {
@@ -4273,6 +4397,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_3_burwar_tooltip
 }
 
 custom_button = {
@@ -4289,6 +4414,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_4_burwar_tooltip
 }
 
 custom_button = {
@@ -4305,6 +4431,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_5_burwar_tooltip
 }
 
 custom_button = {
@@ -4321,6 +4448,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 6 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_6_burwar_tooltip
 }
 
 custom_button = {
@@ -4337,6 +4465,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_palace_action = { kind = building n = 7 palace = burwar palace_value = 8 }
 	}
+	tooltip = anbi_daxugo_harem_menu_action_building_7_burwar_tooltip
 }
 
 
@@ -4353,6 +4482,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_action_special_1 = yes
 	}
+	tooltip = anbi_daxugo_harem_menu_action_special_1_tooltip
 }
 
 custom_button = {
@@ -4368,6 +4498,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_action_special_2 = yes
 	}
+	tooltip = anbi_daxugo_harem_menu_action_special_2_tooltip
 }
 
 custom_button = {
@@ -4383,6 +4514,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_action_special_3 = yes
 	}
+	tooltip = anbi_daxugo_harem_menu_action_special_3_tooltip
 }
 
 custom_button = {
@@ -4398,6 +4530,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_action_special_4 = yes
 	}
+	tooltip = anbi_daxugo_harem_menu_action_special_4_tooltip
 }
 
 custom_button = {
@@ -4413,6 +4546,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_action_special_5 = yes
 	}
+	tooltip = anbi_daxugo_harem_menu_action_special_5_tooltip
 }
 
 custom_button = {
@@ -4428,6 +4562,7 @@ custom_button = {
 	effect = {
 		anbi_daxugo_harem_menu_action_special_6 = yes
 	}
+	tooltip = anbi_daxugo_harem_menu_action_special_6_tooltip
 }
 
 #anbi_harem_gal_centaur_count
@@ -4635,3 +4770,33 @@ custom_icon = { name = anbi_harem_gal_mechanim_7 potential = { has_country_flag 
 custom_icon = { name = anbi_harem_gal_mechanim_8 potential = { has_country_flag = anbi_harem_gal_mechanim_on is_variable_equal = { which = anbi_harem_gal_mechanim_count value = 8 } } }
 custom_icon = { name = anbi_harem_gal_romance_1 potential = { has_country_flag = anbi_harem_gal_romance_on is_variable_equal = { which = anbi_harem_gal_romance_count value = 1 } } }
 custom_icon = { name = anbi_harem_gal_romance_2 potential = { has_country_flag = anbi_harem_gal_romance_on is_variable_equal = { which = anbi_harem_gal_romance_count value = 2 } } }
+custom_icon = { name = anbi_harem_gal_common3_1 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 1 } } }
+custom_icon = { name = anbi_harem_gal_common3_2 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 2 } } }
+custom_icon = { name = anbi_harem_gal_common3_3 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 3 } } }
+custom_icon = { name = anbi_harem_gal_common3_4 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 4 } } }
+custom_icon = { name = anbi_harem_gal_common3_5 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 5 } } }
+custom_icon = { name = anbi_harem_gal_common3_6 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 6 } } }
+custom_icon = { name = anbi_harem_gal_common3_7 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 7 } } }
+custom_icon = { name = anbi_harem_gal_common3_8 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 8 } } }
+custom_icon = { name = anbi_harem_gal_common3_9 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 9 } } }
+custom_icon = { name = anbi_harem_gal_common3_10 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 10 } } }
+custom_icon = { name = anbi_harem_gal_common3_11 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 11 } } }
+custom_icon = { name = anbi_harem_gal_common3_12 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 12 } } }
+custom_icon = { name = anbi_harem_gal_common3_13 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 13 } } }
+custom_icon = { name = anbi_harem_gal_common3_14 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 14 } } }
+custom_icon = { name = anbi_harem_gal_common3_15 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 15 } } }
+custom_icon = { name = anbi_harem_gal_common3_16 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 16 } } }
+custom_icon = { name = anbi_harem_gal_common3_17 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 17 } } }
+custom_icon = { name = anbi_harem_gal_common3_18 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 18 } } }
+custom_icon = { name = anbi_harem_gal_common3_19 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 19 } } }
+custom_icon = { name = anbi_harem_gal_common3_20 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 20 } } }
+custom_icon = { name = anbi_harem_gal_common3_21 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 21 } } }
+custom_icon = { name = anbi_harem_gal_common3_22 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 22 } } }
+custom_icon = { name = anbi_harem_gal_common3_23 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 23 } } }
+custom_icon = { name = anbi_harem_gal_common3_24 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 24 } } }
+custom_icon = { name = anbi_harem_gal_common3_25 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 25 } } }
+custom_icon = { name = anbi_harem_gal_common3_26 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 26 } } }
+custom_icon = { name = anbi_harem_gal_common3_27 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 27 } } }
+custom_icon = { name = anbi_harem_gal_common3_28 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 28 } } }
+custom_icon = { name = anbi_harem_gal_common3_29 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 29 } } }
+custom_icon = { name = anbi_harem_gal_common3_30 potential = { has_country_flag = anbi_harem_gal_common3_on is_variable_equal = { which = anbi_harem_gal_common3_count value = 30 } } }

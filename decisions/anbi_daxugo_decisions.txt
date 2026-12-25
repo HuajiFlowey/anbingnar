@@ -214,7 +214,6 @@ country_decisions = {
 		major = yes
 		potential = {
 			has_custom_ideas = yes
-			has_country_flag = Y98_holi_consort
 		}
 
 		allow = {
@@ -259,7 +258,7 @@ country_decisions = {
 			clr_country_flag = anbi_y98_can_love_wumou
 			hidden_effect = {
 				country_event = {
-					id = anbi_daxugo.30029
+					id = anbi_daxugo.2083
 				}
 			}
 			
@@ -291,7 +290,7 @@ country_decisions = {
 			clr_country_flag = anbi_y98_I_love_wumou
 			hidden_effect = {
 				country_event = {
-					id = anbi_daxugo.30030
+					id = anbi_daxugo.2084
 				}
 			}
 		}

@@ -1,4 +1,6 @@
 #大徐后宫：礼乐值（大数值累积资源，无月度增长，靠事件/任务/菜单瞬间结算）
+# 2026-12-18 重构：删 scaled_modifier（数值不再携带 buff），buff 全移入分档事件（R1/R2）
+# 说明见 docs/decisions-harem-pleasure-tiers.md §R1-R5
 anbi_daxugo_harem_pleasure_mechanic = {
 	alert_icon_gfx = GFX_alerticons_government_mechanics
 	alert_icon_index = 18
@@ -17,61 +19,73 @@ anbi_daxugo_harem_pleasure_mechanic = {
 			is_good = yes
 			on_max_reached = {
 				custom_tooltip = anbi_daxugo_pleasure_max_ct
-			}
-			scaled_modifier = {
-				modifier = { 
-					missionaries = 5
-					cavalry_shock = 0.5
-					cavalry_fire = 0.5
-					cavalry_power = 0.5
-					cavalry_flanking = 1.5
+				# 当前档位已生效 buff 一览（R4：engine 表现相似写法，upstream 19_end_time 同构）
+				if = {
+					limit = {
+						has_country_modifier = anbi_daxugo_pleasure_tier_8
+					}
+					custom_tooltip = anbi_daxugo_pleasure_buffs_tier8_ct
 				}
-			}
-			scaled_modifier = {
-				trigger = {
-					mission_completed = anbi_Y91_integrate_moduk
+				if = {
+					limit = {
+						has_country_modifier = anbi_daxugo_pleasure_tier_7
+					}
+					custom_tooltip = anbi_daxugo_pleasure_buffs_tier7_ct
 				}
-				modifier = { 
-					missionaries = 5
+				if = {
+					limit = {
+						has_country_modifier = anbi_daxugo_pleasure_tier_6
+					}
+					custom_tooltip = anbi_daxugo_pleasure_buffs_tier6_ct
 				}
-			}
-			scaled_modifier = {
-				trigger = {
-					has_country_flag = anbi_Y91_military_school_choice_a
+				if = {
+					limit = {
+						has_country_modifier = anbi_daxugo_pleasure_tier_5
+					}
+					custom_tooltip = anbi_daxugo_pleasure_buffs_tier5_ct
 				}
-				modifier = { 
-					cavalry_shock = 0.5
-					cavalry_fire = 0.5
-					cavalry_power = 0.5
-					cavalry_flanking = 1.5
-					cavalry_cost = 3
+				if = {
+					limit = {
+						has_country_modifier = anbi_daxugo_pleasure_tier_4
+					}
+					custom_tooltip = anbi_daxugo_pleasure_buffs_tier4_ct
 				}
-			}
-			scaled_modifier = {
-				trigger = {
-					has_country_flag = anbi_Y91_military_school_choice_c
+				if = {
+					limit = {
+						has_country_modifier = anbi_daxugo_pleasure_tier_3
+					}
+					custom_tooltip = anbi_daxugo_pleasure_buffs_tier3_ct
 				}
-				modifier = { 
-					cavalry_shock = 0.25
-					cavalry_fire = 0.25
-					cavalry_power = 0.25
-					cavalry_flanking = 0.75
-					cavalry_cost = 1.5
-					infantry_fire = 0.3
-					infantry_shock = 0.3
-					infantry_cost = 2
-					infantry_power = 0.25
+				if = {
+					limit = {
+						has_country_modifier = anbi_daxugo_pleasure_tier_2
+					}
+					custom_tooltip = anbi_daxugo_pleasure_buffs_tier2_ct
 				}
-			}
-			scaled_modifier = {
-				trigger = {
-					has_country_flag = anbi_Y91_military_school_choice_b
+				if = {
+					limit = {
+						has_country_modifier = anbi_daxugo_pleasure_tier_1
+					}
+					custom_tooltip = anbi_daxugo_pleasure_buffs_tier1_ct
 				}
-				modifier = { 
-					infantry_fire = 0.8
-					infantry_shock = 0.8
-					infantry_cost = 4
-					infantry_power = 0.5
+				# 军校三选一 buff 显示：按 flag 用 if 块展示对应效果（R3/R4）
+				if = {
+					limit = {
+						has_country_flag = anbi_Y91_military_school_choice_a
+					}
+					custom_tooltip = anbi_daxugo_mil_school_a_ct
+				}
+				if = {
+					limit = {
+						has_country_flag = anbi_Y91_military_school_choice_c
+					}
+					custom_tooltip = anbi_daxugo_mil_school_c_ct
+				}
+				if = {
+					limit = {
+						has_country_flag = anbi_Y91_military_school_choice_b
+					}
+					custom_tooltip = anbi_daxugo_mil_school_b_ct
 				}
 			}
 		}

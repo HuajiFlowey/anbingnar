@@ -94,6 +94,7 @@ country_decisions = {
 	daxugo_nation = { #Daxugo
 		major = yes
 		potential = {
+			NOT = { tag = Y98 }
 			technology_group = tech_shuvuush
 			was_never_end_game_tag_trigger = yes
 		}
@@ -626,7 +627,15 @@ country_decisions = {
 					primary_culture = haiwai
 				}
 			}
-			NOT = { tag = Y91 } #ANBI
+			NOT = { #ANBI
+				OR = {
+					tag = Y91
+					tag = Y98
+					tag = Y27
+					tag = AB5
+					tag = Y89
+				}
+			}	
 			normal_or_historical_nations = yes
 			was_never_end_game_tag_trigger = yes
 		}

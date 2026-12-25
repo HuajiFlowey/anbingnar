@@ -222,4 +222,34 @@ spriteTypes = {
 	spriteType = { name = "anbi_harem_gal_mechanim_8" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/mechanim/mechanim (8).dds" }
 	spriteType = { name = "anbi_harem_gal_romance_1" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/romance/holi.dds" }
 	spriteType = { name = "anbi_harem_gal_romance_2" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/romance/wumou.dds" }
+	spriteType = { name = "anbi_harem_gal_common3_1" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (1).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_2" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (2).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_3" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (3).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_4" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (4).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_5" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (5).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_6" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (6).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_7" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (7).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_8" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (8).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_9" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (9).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_10" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (10).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_11" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (11).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_12" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (12).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_13" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (13).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_14" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (14).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_15" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (15).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_16" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (16).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_17" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (17).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_18" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (18).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_19" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (19).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_20" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (20).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_21" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (21).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_22" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (22).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_23" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (23).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_24" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (24).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_25" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (25).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_26" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (26).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_27" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (27).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_28" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (28).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_29" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (29).dds" }
+	spriteType = { name = "anbi_harem_gal_common3_30" textureFile = "gfx/interface/anbi_daxugo_harem_galgeme/common3/common3 (30).dds" }
 }

@@ -4429,26 +4429,21 @@ bloody_canstanor_eating_5 = {
 			anbi_ab1_the_food_research_subtract = yes
 			custom_tooltip = anbi_ab1_the_labs_of_orcs_food_ct
 			set_country_flag = anbi_ab1_the_labs_of_orcs_food_cf
-			tooltip = {
-				random_owned_province = {
-					limit = {
-						trade_goods = livestock
-					}
-					add_province_modifier = {
-						name = anbi_ab1_cross_food
-						duration = -1
+			if = {
+				limit = {
+					NOT = {
+						OR = {
+							has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_1
+							has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_2
+							has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_3
+							has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_4
+							has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_5
+						}
 					}
 				}
-			}
-			hidden_effect = {
-				every_owned_province = {
-					limit = {
-						trade_goods = livestock
-					}
-					add_province_modifier = {
-						name = anbi_ab1_cross_food
-						duration = -1
-					}
+				add_country_modifier = {
+					name = anbi_ab1_the_labs_of_orcs_food_modifier_1
+					duration = -1
 				}
 			}
 		}

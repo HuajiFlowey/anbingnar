@@ -1,0 +1,582 @@
+# 血卡两个自定义菜单（卡斯塔诺发展计划 / 怪物烹饪）的按钮态判定 —— scripted_triggers
+# 按大徐后宫钩子标准：每个动作钩子 <base>_effect 配一个 <base>_available 判定。
+# 行为等价原则（重构不改游戏内交互）：
+#   - g 态（可启动）：potential 控制显隐，trigger 原本是 hidden_trigger = { always = yes }（永远可点），
+#     故不设 start_available；启动动作 effect 抽成 _start_effect 钩子。
+#   - d 态（可完成）：trigger 是完成前置条件（可点判定）→ 抽成 _finish_available。
+#   - e 态（锁定展示）：trigger 是前置条件 + hidden_trigger = no（永远不可点）→ 保持按钮内，effect 空。
+#   - 烹饪 g 态：trigger 是烹饪可点判定 → 抽成 _cook_available。
+# 结构对仗 anbi_AB1_menu_actions.txt（scripted_effects）。
+
+# ════ 卡斯塔诺发展计划（埃斯坎工程）—— d 态完成判定 ════
+
+anbi_AB1_escan_action_one_culture_finish_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		inner_castanor_region = {
+			type = all
+			OR = {
+				NOT = { culture_group = escanni }
+				AND = { culture_group = escanni culture = ROOT }
+			}
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		west_castanor_region = {
+			type = all
+			OR = {
+				NOT = { culture_group = escanni }
+				AND = { culture_group = escanni culture = ROOT }
+			}
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		south_castanor_region = {
+			type = all
+			OR = {
+				NOT = { culture_group = escanni }
+				AND = { culture_group = escanni culture = ROOT }
+			}
+		}
+	}
+	anbi_ab1_the_escanni_button_d = { project = escanni_one_culture }
+}
+
+anbi_AB1_escan_action_river_transport_finish_available = {
+	num_of_owned_provinces_with = {
+		value = 7
+		OR = {
+			region = inner_castanor_region
+			region = west_castanor_region
+			region = south_castanor_region
+		}
+		province_has_center_of_trade_of_level = 2
+		has_trade_building_trigger = yes
+	}
+	anbi_ab1_the_escanni_button_d = { project = escanni_river_transport }
+}
+
+anbi_AB1_escan_action_field_finish_available = {
+	development_in_provinces = {
+		value = 800
+		region = south_castanor_region
+	}
+	development_in_provinces = {
+		value = 800
+		region = west_castanor_region
+	}
+	num_of_owned_provinces_with = {
+		value = 40
+		has_manpower_building_trigger = yes
+		OR = {
+			region = west_castanor_region
+			region = south_castanor_region
+		}
+	}
+	num_of_owned_provinces_with = {
+		value = 40
+		has_forcelimit_building_trigger = yes
+		OR = {
+			region = west_castanor_region
+			region = south_castanor_region
+		}
+	}
+	anbi_ab1_the_escanni_button_d = { project = escanni_field }
+}
+
+anbi_AB1_escan_action_great_city_finish_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		829 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		830 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		841 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		839 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		834 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		840 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		843 = {
+			development = 30
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		castonath_area = {
+			type = all
+			development = 50
+			has_tax_building_trigger = yes
+			has_production_or_gold_building_trigger = yes
+			has_courthouse_building_trigger = yes
+		}
+	}
+	anbi_ab1_the_escanni_button_d = { project = escanni_great_city }
+}
+
+anbi_AB1_escan_action_great_city_2_finish_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		castonath_area = {
+			type = all
+			development = 100
+			num_of_times_expanded_infrastructure = 2
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		southgate_area = {
+			type = all
+			development = 30
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		nortmere_area = {
+			type = all
+			development = 30
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		lower_nath_area = {
+			type = all
+			development = 30
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		upper_nath_area = {
+			type = all
+			development = 30
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		trialmount_area = {
+			type = all
+			development = 30
+		}
+	}
+	anbi_ab1_the_escanni_button_d = { project = escanni_great_city_2 }
+}
+
+anbi_AB1_escan_action_great_city_3_finish_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		castonath_area = {
+			type = all
+			development = 200
+			num_of_times_expanded_infrastructure = 3
+		}
+	}
+	development_in_provinces = {
+		region = inner_castanor_region
+		value = 1500
+	}
+	anbi_ab1_the_escanni_button_d = { project = escanni_great_city_3 }
+}
+
+anbi_AB1_escan_action_research_finish_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		4097 = {
+			has_fort_building_trigger = yes
+			base_production = 20
+			has_building = mage_tower
+			has_production_or_gold_building_trigger = yes
+		}
+	}
+	adm_power = 100
+	dip_power = 100
+	mil_power = 100
+	innovativeness = 50
+	anbi_ab1_the_escanni_button_d = { project = escanni_research }
+}
+
+anbi_AB1_escan_action_launch_prepare_finish_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		774 = {
+			development = 40
+			has_production_or_gold_building_trigger = yes
+			num_of_times_expanded_infrastructure = 1
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		773 = {
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		772 = {
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		785 = {
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		786 = {
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_escan_tt_progress
+		782 = {
+			has_building = mage_tower
+			has_fort_building_trigger = yes
+		}
+	}
+	anbi_ab1_the_escanni_button_d = { project = escanni_launch_prepare }
+}
+
+anbi_AB1_escan_action_rocket_finish_available = {
+	treasury = 100000
+	adm_power = 300
+	dip_power = 300
+	mil_power = 300
+	anbi_ab1_the_escanni_button_d = { project = escanni_rocket }
+}
+
+anbi_AB1_escan_action_one_lang_finish_available = {
+	num_of_owned_provinces_with = {
+		value = 300
+		culture = ROOT
+	}
+	anbi_ab1_the_escanni_button_d = { project = escanni_one_lang }
+}
+
+# ════ 怪物料理烹饪菜单 —— g 态烹饪判定 ════
+
+anbi_AB1_food_action_orcs_a_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_orcs_a_upup
+		}
+	}
+}
+anbi_AB1_food_action_orcs_b_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_orcs_b_upup
+		}
+	}
+}
+anbi_AB1_food_action_orcs_c_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_orcs_c_upup
+		}
+	}
+}
+anbi_AB1_food_action_goblin_a_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_goblin_a
+			has_global_flag = eat_goblin_a_up
+			has_global_flag = eat_goblin_a_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_goblin_a_upup
+		}
+	}
+}
+anbi_AB1_food_action_greenskin_liver_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_greenskin_liver
+			has_global_flag = eat_greenskin_liver_up
+			has_global_flag = eat_greenskin_liver_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_greenskin_liver_upup
+		}
+	}
+}
+anbi_AB1_food_action_troll_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_troll
+			has_global_flag = eat_troll_up
+			has_global_flag = eat_troll_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_troll_upup
+		}
+	}
+}
+anbi_AB1_food_action_ogre_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_ogre
+			has_global_flag = eat_ogre_up
+			has_global_flag = eat_ogre_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_ogre_upup
+		}
+	}
+}
+anbi_AB1_food_action_centaur_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_centaur
+			has_global_flag = eat_centaur_up
+			has_global_flag = eat_centaur_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_centaur_upup
+		}
+	}
+}
+anbi_AB1_food_action_xianling_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_xianling
+			has_global_flag = eat_xianling_up
+			has_global_flag = eat_xianling_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_xianling_upup
+		}
+	}
+}
+anbi_AB1_food_action_khet_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_khet
+			has_global_flag = eat_khet_up
+			has_global_flag = eat_khet_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_khet_upup
+		}
+	}
+}
+anbi_AB1_food_action_evil_elven_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_evil_elven
+			has_global_flag = eat_evil_elven_up
+			has_global_flag = eat_evil_elven_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_evil_elven_upup
+		}
+	}
+}
+anbi_AB1_food_action_kobold_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_kobold
+			has_global_flag = eat_kobold_up
+			has_global_flag = eat_kobold_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_kobold_upup
+		}
+	}
+}
+anbi_AB1_food_action_harpy_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_harpy
+			has_global_flag = eat_harpy_up
+			has_global_flag = eat_harpy_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_harpy_upup
+		}
+	}
+}
+anbi_AB1_food_action_gnollish_cook_available = {
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		OR = {
+			has_global_flag = eat_gnollish
+			has_global_flag = eat_gnollish_up
+			has_global_flag = eat_gnollish_upup
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		check_variable = { FoodResearchV > 0.5 }
+	}
+	custom_trigger_tooltip = {
+		tooltip = anbi_AB1_food_menu_lack_tt
+		NOT = {
+			has_estate_privilege = estate_eat_all_monster
+			has_global_flag = eat_gnollish_upup
+		}
+	}
+}

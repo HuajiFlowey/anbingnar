@@ -5,15 +5,15 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_great_project_anbi_beikdugang_arsenal"	
-		texturefile = "gfx//interface//anbi_great_projects//great_project_doges_palace.dds"
+		texturefile = "gfx//interface//great_projects//great_project_doges_palace.dds"
 	}
 	spriteType = {
 		name = "GFX_great_project_anbi_balkhangfa_palace"	
-		texturefile = "gfx//interface//anbi_great_projects//great_project_ellora_caves.dds"
+		texturefile = "gfx//interface//great_projects//great_project_ellora_caves.dds"
 	}
 	spriteType = {
 		name = "GFX_great_project_anbi_beikdugang_lights"	
-		texturefile = "gfx//interface//anbi_great_projects//great_project_tortuga_island.dds"
+		texturefile = "gfx//interface//great_projects//great_project_tortuga_island.dds"
 	}
 	spriteType = {
 		name = "GFX_great_project_anbi_temple_of_undying_flame"

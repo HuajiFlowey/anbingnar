@@ -299,3 +299,120 @@ anbi_ab2_release_wartime_allies = {
 		grant_independence = yes
 	}
 }
+
+
+#东坎诺发展计划：年度自动发展（国家作用域调用，参数 COUNT POINTS CAP TOTAL）
+anbi_ab1_annual_dev_tier = {
+	every_owned_province = {
+		limit = { has_province_flag = anbi_ab1_annual_dev_picked_tmp }
+		clr_province_flag = anbi_ab1_annual_dev_picked_tmp
+	}
+	for = {
+		amount = $COUNT$
+		effect = "anbi_ab1_annual_dev_pick = { POINTS=$POINTS$ CAP=$CAP$ TOTAL=$TOTAL$ }"
+	}
+	every_owned_province = {
+		limit = { has_province_flag = anbi_ab1_annual_dev_picked_tmp }
+		clr_province_flag = anbi_ab1_annual_dev_picked_tmp
+	}
+}
+
+#一次年度名额：先补低于 10 的合格省，否则从低于本档单省上限的省中选一个未选过的省
+anbi_ab1_annual_dev_pick = {
+	if = {
+		limit = {
+			NOT = {
+				development_in_provinces = {
+					value = $TOTAL$
+					OR = {
+						region = inner_castanor_region
+						region = west_castanor_region
+						region = south_castanor_region
+					}
+				}
+			}
+			any_owned_province = {
+				OR = {
+					region = inner_castanor_region
+					region = west_castanor_region
+					region = south_castanor_region
+				}
+				NOT = { has_province_flag = anbi_ab1_annual_dev_picked_tmp }
+				development < $CAP$
+			}
+		}
+		if = {
+			limit = {
+				any_owned_province = {
+					OR = {
+						region = inner_castanor_region
+						region = west_castanor_region
+						region = south_castanor_region
+					}
+					NOT = { has_province_flag = anbi_ab1_annual_dev_picked_tmp }
+					development < 10
+				}
+			}
+			random_owned_province = {
+				limit = {
+					OR = {
+						region = inner_castanor_region
+						region = west_castanor_region
+						region = south_castanor_region
+					}
+					NOT = { has_province_flag = anbi_ab1_annual_dev_picked_tmp }
+					development < 10
+				}
+				set_province_flag = anbi_ab1_annual_dev_picked_tmp
+				for = {
+					amount = $POINTS$
+					effect = "anbi_ab1_annual_dev_point = { CAP=10 TOTAL=$TOTAL$ }"
+				}
+			}
+		}
+		else = {
+			random_owned_province = {
+				limit = {
+					OR = {
+						region = inner_castanor_region
+						region = west_castanor_region
+						region = south_castanor_region
+					}
+					NOT = { has_province_flag = anbi_ab1_annual_dev_picked_tmp }
+					development < $CAP$
+				}
+				set_province_flag = anbi_ab1_annual_dev_picked_tmp
+				for = {
+					amount = $POINTS$
+					effect = "anbi_ab1_annual_dev_point = { CAP=$CAP$ TOTAL=$TOTAL$ }"
+				}
+			}
+		}
+	}
+}
+
+#在选中省份作用域执行：每加 1 点都重查单省上限和三区总量上限
+anbi_ab1_annual_dev_point = {
+	if = {
+		limit = {
+			ROOT = {
+				NOT = {
+					development_in_provinces = {
+						value = $TOTAL$
+						OR = {
+							region = inner_castanor_region
+							region = west_castanor_region
+							region = south_castanor_region
+						}
+					}
+				}
+			}
+			development < $CAP$
+		}
+		random_list = {
+			1 = { add_base_tax = 1 }
+			1 = { add_base_production = 1 }
+			1 = { add_base_manpower = 1 }
+		}
+	}
+}

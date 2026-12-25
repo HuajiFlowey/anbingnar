@@ -35,11 +35,8 @@ on_regent = {
 on_monarch_death = {
 	events = {
 		anbi_daxugo.4
-		anbi_daxugo.30015
-		anbi_daxugo.30016
-		anbi_daxugo.30019
-		anbi_daxugo.30032
-		anbi_daxugo.30033
+		anbi_daxugo.2047
+		anbi_daxugo.2089
 	}
 }
 
@@ -137,6 +134,26 @@ on_death_election = {
 on_five_year_pulse = {
 	events = {
 		anbi_kuhai.1005
+	}
+}
+
+on_yearly_pulse = {
+	events = {
+		bloody_castanor.1018
+	}
+	# 故土烟化脉冲：explore_the_gaoxiaguo 完成后，自完成日起每满 3 年一次（完成时那次在任务 effect 里）
+	if = {
+		limit = {
+			has_country_flag = anbi_daxugo_yanshen_pulse_on
+		}
+		change_variable = { which = anbi_daxugo_yanshen_pulse_counter value = 1 }
+		if = {
+			limit = {
+				check_variable = { which = anbi_daxugo_yanshen_pulse_counter value = 3 }
+			}
+			change_variable = { which = anbi_daxugo_yanshen_pulse_counter value = -3 }
+			anbi_daxugo_yanshen_pulse_effect = yes
+		}
 	}
 }
 

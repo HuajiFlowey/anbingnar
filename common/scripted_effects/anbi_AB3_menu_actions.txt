@@ -1,0 +1,55 @@
+# 人鱼「舰船少女计划」菜单的动作钩子 —— scripted_effects
+# 按血卡钩子标准：每个动作一个 <base>_effect 钩子，GUI 按钮 effect 调用它；
+# 判定配 <base>_available（见 anbi_AB3_menu_triggers.txt）。
+# 行为等价：钩子体 = 原 GUI 按钮 effect 逐字搬移，不改任何数值/条件/顺序。
+# 结构对仗 anbi_AB3_menu_triggers.txt。
+
+# ════ 菜单开关（tab / close）════
+
+# 打开舰船少女研发菜单（互斥关掉血卡两个面板）
+anbi_AB3_menu_switch_open_effect = {
+	set_country_flag = anbi_AB3_shipgirl_panel_open
+	clr_country_flag = anbi_AB1_food_panel_open
+	clr_country_flag = anbi_AB1_escan_panel_open
+}
+# 关闭舰船少女研发菜单
+anbi_AB3_menu_switch_close_effect = {
+	clr_country_flag = anbi_AB3_shipgirl_panel_open
+}
+
+# ════ 舰船少女计划 —— 四项投入（g 态）════
+
+# 科研投入
+anbi_AB3_shipgirl_action_tech_effect = {
+	add_country_modifier = {
+		name = anbi_merfolk_shipgirls_tech_investment_buff
+		duration = 3650
+	}
+	change_variable = {
+		anbi_merfolk_shipgirls_tech_investment = 10
+	}
+}
+# 物资投入
+anbi_AB3_shipgirl_action_cash_effect = {
+	add_treasury = -1000
+	change_variable = {
+		anbi_merfolk_shipgirls_cash_investment = 1
+	}
+}
+# 人力投入
+anbi_AB3_shipgirl_action_sailors_effect = {
+	add_sailors = -10000
+	add_manpower = -10
+	change_variable = {
+		anbi_merfolk_shipgirls_sailors_investment = 3
+	}
+}
+# 点数投入
+anbi_AB3_shipgirl_action_power_effect = {
+	add_adm_power = -100
+	add_dip_power = -100
+	add_mil_power = -100
+	change_variable = {
+		anbi_merfolk_shipgirls_power_investment = 10
+	}
+}

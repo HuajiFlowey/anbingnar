@@ -5,3 +5,220 @@ palace_of_divine_call = {
 		}
 	}
 }
+temple_of_undying_flame = {
+	tier_3 = {
+		on_upgraded = {
+			if = {
+				limit = { 5214 = { NOT = { has_province_flag = province_has_facestealer } } }
+				remove_province_modifier = facestealer_2
+				custom_tooltip = anbi_temple_of_undying_flame_tt
+			}
+		}
+	}
+}
+
+bim_lau_necropolis = {
+	build_trigger = {
+		if = {
+			limit = { has_province_flag = destroyed_monument_flag }
+			custom_trigger_tooltip = {
+				tooltip = monument_destroyed_tt
+				NOT = { has_province_flag = destroyed_monument_flag }
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_bim_lau_necropolis_can_build }
+		}
+	}
+}
+
+takta_lupulan = {
+	build_trigger = {
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_takta_lupulan_can_build }
+		}
+	}
+}
+
+bronze_dragon_academy = {
+	build_trigger = {
+		custom_trigger_tooltip = {
+			tooltip = anbi_great_project_bronze_dragon_academy_built_tt
+			has_global_flag = bronze_dragon_academy_built
+		}
+		NOT = { 466 = { has_great_project = { type = bronze_dragon_academy } } }
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_bronze_dragon_academy_can_build }
+		}
+	}
+}
+
+the_red_citadel = {
+	build_trigger = {
+		if = {
+			limit = { has_province_flag = destroyed_monument_flag }
+			custom_trigger_tooltip = {
+				tooltip = monument_destroyed_tt
+				NOT = { has_province_flag = destroyed_monument_flag }
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_the_red_citadel_can_build }
+		}
+	}
+}
+
+sarisung_city = {
+	build_trigger = {
+		if = {
+            limit = { has_province_flag = sarisung_destroyed_flag }
+            custom_trigger_tooltip = {
+                tooltip = monument_destroyed_tt
+                NOT = { has_province_flag = sarisung_destroyed_flag }
+            }
+        }
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_sarisung_city_can_build }
+		}
+	}
+}
+
+koroshesh_library = {
+	build_trigger = {
+		if = {
+            limit = { has_province_flag = korashesh_destroyed_flag }
+            custom_trigger_tooltip = {
+                tooltip = monument_destroyed_tt
+                NOT = { has_province_flag = korashesh_destroyed_flag }
+            }
+        }
+		if = {
+			limit = { owner = { tag = F29 } }
+			custom_trigger_tooltip = {
+				tooltip = zokka_koroshesh_usage_tt
+				owner = { has_country_flag = zokka_library_flag }
+			}
+		}
+		else = {
+			OR = {
+				culture_group = kheteratan
+				culture = sorrowmane_gnoll
+				culture = delta_gnome
+			}
+			has_owner_accepted_culture = yes
+			owner = { OR = { medium_tolerance_gnomish_race_trigger = yes high_tolerance_gnomish_race_trigger = yes } }
+		}
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_koroshesh_library_can_build }
+		}
+	}
+}
+
+mount_lazzaward = {
+	build_trigger = {
+        if = {
+            limit = { has_province_flag = lazzaward_destroyed_flag }
+            custom_trigger_tooltip = {
+                tooltip = monument_destroyed_tt
+                NOT = { has_province_flag = lazzaward_destroyed_flag }
+            }
+        }
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_mount_lazzaward_can_build }
+		}
+	}
+}
+
+hall_of_endless_debate = {
+	build_trigger = {
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_hall_of_endless_debate_can_build }
+		}
+	}
+}
+
+holarohana = {
+	build_trigger = {
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_holarohana_can_build }
+		}
+	}
+}
+
+quartz_cothon = {
+	build_trigger = {
+		has_owner_accepted_culture = yes
+		has_owner_religion = yes
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_quartz_cothon_can_build }
+		}
+	}
+}
+
+tabai_spirit_palace = {
+	build_trigger = {
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_tabai_spirit_palace_can_build }
+		}
+	}
+}
+
+elikhet_pyramid = {
+	build_trigger = {
+		custom_trigger_tooltip = {
+			tooltip = anbi_great_project_elikhet_pyramid_built_tt
+			has_global_flag = elikhet_pyramid_built
+		}
+		NOT = { 475 = { has_great_project = { type = elikhet_pyramid } } }
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_elikhet_pyramid_can_build }
+		}
+	}
+}
+
+queens_throne = {
+	build_trigger = {
+		NOT = {
+			custom_trigger_tooltip = {
+				tooltip = anbi_great_project_queens_throne_ready_tt
+				has_province_flag = queens_throne_skewered_drake_can_build
+			}
+			custom_trigger_tooltip = {
+				tooltip = anbi_great_project_crimson_height_tt
+				has_province_flag = crimson_height_flag # Masked Butcher destroyed it
+			}
+		}
+		if = {
+            limit = { has_province_flag = queens_throne_destroyed_flag }
+            custom_trigger_tooltip = {
+                tooltip = monument_destroyed_tt
+                NOT = { has_province_flag = queens_throne_destroyed_flag }
+            }
+        }
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_queens_throne_can_build }
+		}
+	}
+}
+
+eka_idulnazzar = {
+	build_trigger = {
+		custom_trigger_tooltip = {
+			tooltip = anbi_daxugo_harem_old_wonder_available_tt
+			NOT = { has_province_flag = anbi_daxugo_eka_idulnazzar_can_build }
+		}
+	}
+}

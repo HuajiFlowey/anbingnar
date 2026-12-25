@@ -122,7 +122,6 @@ yan = {
 		primary = AB5
 		province = {
 			culture_conversion_cost = 0.01
-			land_morale = 0.001
 		}
 		country = {
 			manpower_in_own_culture_provinces = 0.25

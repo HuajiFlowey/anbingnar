@@ -87,6 +87,7 @@ anbi_shuvuush_1 = {
 					limit = { province_has_facestealer_trigger = yes }
 					subtract_facestealer_effect = yes
 					subtract_facestealer_effect = yes
+					subtract_facestealer_effect = yes
 				}
 				5214 = {
 					face_stealers_rebels = 10
@@ -120,7 +121,7 @@ anbi_shuvuush_1 = {
 
 		trigger = {  
 			5214 = {
-				has_fort_or_magic_trigger = yes
+				has_fort_building_trigger = yes
 				cavalry_in_province = 30
 				infantry_in_province = 20
 			}
@@ -269,7 +270,7 @@ anbi_shuvuush_2 = {
 				region = khaashalg_region
 			}
 			num_of_owned_provinces_with = {
-				value = 10
+				value = 3
 				is_core = ROOT
 				region = moduk_region
 			}
@@ -855,38 +856,6 @@ anbi_danggun_4 = {
 		}
 	}
 }
-anbi_daxugo_parade = {
-	slot = 5
-	generic = no
-	ai = yes
-	has_country_shield = yes
-	potential = {
-		tag = Y98
-		has_country_flag = daxugo_rebellions_finished
-	}
-}
-anbi_daxugo_marry_with_yanshen_god = {
-	slot = 5
-	generic = no
-	ai = yes
-	has_country_shield = yes
-	potential = {
-		tag = Y98
-		has_country_flag = daxugo_rebellions_finished
-		has_country_flag = Y98_holi_consort
-	}
-}
-anbi_daxugo_not_marry_with_yanshen_god = {
-	slot = 5
-	generic = no
-	ai = yes
-	has_country_shield = yes
-	potential = {
-		tag = Y98
-		has_country_flag = daxugo_rebellions_finished
-		NOT = { has_country_flag = Y98_holi_consort } 
-	}
-}
 anbi_nuugdan_tsarai_1 = {
 	slot = 1
 	generic = no
@@ -1048,13 +1017,13 @@ anbi_nuugdan_tsarai_1 = {
 
 		effect = {
 			complex_dynamic_effect = {
-				first_custom_tooltip = "anbi_Y91_plight_of_the_upper_raheni_R62_in_war"
+				first_custom_tooltip = anbi_Y91_plight_of_the_upper_raheni_R62_in_war
 				first_limit = "R62 = { is_in_war = { casus_belli = cb_revolt_of_the_north } }"
 				first_effect = "custom_tooltip = anbi_Y91_plight_of_the_upper_raheni_R62_in_war_ct join_all_offensive_wars_of = R78 shamakhad_region = { add_permanent_claim = ROOT  }"
-				second_custom_tooltip = "anbi_Y91_plight_of_the_upper_raheni_R62_win"
+				second_custom_tooltip = anbi_Y91_plight_of_the_upper_raheni_R62_win
 				second_limit = "R62 = { has_country_flag = command_sir_revolt_victory }"
 				second_effect = " add_country_modifier = { name = anbi_Y91_plight_of_the_upper_raheni_buff duration = 36500 } add_manpower = 10 shamakhad_region = { add_permanent_claim = ROOT discover_country = ROOT} "
-				third_custom_tooltip = "anbi_Y91_plight_of_the_upper_raheni_R62_loss"
+				third_custom_tooltip = anbi_Y91_plight_of_the_upper_raheni_R62_loss
 				third_limit = "NOT = { exists = R62 }"
 				third_effect = "shamakhad_region = { add_permanent_claim = ROOT }"
 			}
@@ -1085,7 +1054,7 @@ anbi_nuugdan_tsarai_1 = {
 
 		effect = {
 			country_event_with_insight = {
-				id = anbi_daxugo.30042
+				id = anbi_daxugo.2103
 				insight_tooltip = anbi_Y91_liberation_for_shamakhad_ct
 			}
 			shamakhad_region = {
@@ -1099,7 +1068,17 @@ anbi_nuugdan_tsarai_1 = {
 		icon = give_him_back_his_legions
 		position = 11
 		required_missions = { anbi_Y91_liberation_for_shamakhad } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			region = shamakhad_region
+			is_capital = yes
+			owner = { is_subject = yes }
+			NOT = {
+				num_of_units_in_province = {
+					amount = 10
+					who = ROOT
+				}
+			}
+		}
 
 		trigger = {
 			custom_trigger_tooltip = {
@@ -1154,26 +1133,15 @@ anbi_nuugdan_tsarai_1 = {
 		trigger = {
 			shamakhad_region = {
 				type = all
-				owned_by = ROOT
-			}
-			if = {
-				limit = { has_estate = estate_nobles } 
-				estate_loyalty = {
-					estate = estate_nobles
-					loyalty = 60
-				}
-				estate_influence = {
-					estate = estate_nobles
-					influence = 40
-				}
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			else = { adm_power = 100 } 
-			adm_power = 450
+			adm_power = 250
 		}
 
 		effect = {
-			country_event_with_insight = { id = anbi_daxugo.30043 insight_tooltip = anbi_Y91_build_up_upper_rahen_insight }
-			add_adm_power = -450
+			country_event_with_insight = { id = anbi_daxugo.2104 insight_tooltip = anbi_Y91_build_up_upper_rahen_insight }
+			add_adm_power = -250
 			if = {
 				limit = { has_estate = estate_nobles } 
 				add_estate_loyalty = {
@@ -1229,7 +1197,7 @@ anbi_nuugdan_tsarai_2 = {
 				province_id = 4842
 				province_id = 4845
 			}
-			NOT = { owned_by = ROOT } 
+			NOT = { country_or_non_sovereign_subject_holds = ROOT } 
 		}
 
 		trigger = {
@@ -1242,7 +1210,7 @@ anbi_nuugdan_tsarai_2 = {
 		}
 
 		effect = {
-			country_event_with_insight = { id = anbi_daxugo.30039 insight_tooltip = anbi_Y91_jindeshi_valley_insight }
+			country_event_with_insight = { id = anbi_daxugo.2100 insight_tooltip = anbi_Y91_jindeshi_valley_insight }
 			jiangszun_area = { add_permanent_claim = ROOT } 
 			bianfang_area = { add_permanent_claim = ROOT } 
 			tianszi_area = { add_permanent_claim = ROOT } 
@@ -1314,7 +1282,7 @@ anbi_nuugdan_tsarai_2 = {
 					amount = 5
 				}
 			}
-			country_event_with_insight = { id = anbi_daxugo.30040 insight_tooltip = anbi_Y91_razer_of_upper_yanshen_insight }
+			country_event_with_insight = { id = anbi_daxugo.2101 insight_tooltip = anbi_Y91_razer_of_upper_yanshen_insight }
 			upper_yanshen_region = {
 				add_permanent_claim = ROOT
 			}
@@ -1325,7 +1293,10 @@ anbi_nuugdan_tsarai_2 = {
 		icon = mission_thinking_king
 		position = 9
 		required_missions = { anbi_Y91_razer_of_upper_yanshen } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			superregion = yanshen_superregion
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
 
 		trigger = {
 			OR = {
@@ -1342,7 +1313,7 @@ anbi_nuugdan_tsarai_2 = {
 
 		effect = {
 			custom_tooltip = anbi_Y91_integrating_the_tuiista_jaal_ct
-			country_event_with_insight = { id = anbi_daxugo.30044 insight_tooltip = anbi_Y91_integrating_the_tuiista_jaal_insight }
+			country_event_with_insight = { id = anbi_daxugo.2105 insight_tooltip = anbi_Y91_integrating_the_tuiista_jaal_insight }
 			anb_add_accepted_culture_or_dip_power = { culture = daxug }
 			add_country_modifier = {
 				name = anbi_Y91_integrating_the_tuiista_jaal_buff
@@ -1529,7 +1500,7 @@ anbi_nuugdan_tsarai_3 = {
 				cede_province = ROOT
 				add_territorial_core = ROOT
 			}
-			country_event_with_insight = { id = anbi_daxugo.30041 insight_tooltip = anbi_Y91_yanchung_logistics_insight }
+			country_event_with_insight = { id = anbi_daxugo.2102 insight_tooltip = anbi_Y91_yanchung_logistics_insight }
 			gungi_area = { add_permanent_claim = ROOT }
 			luoyip_area = { add_permanent_claim = ROOT }
 			jyutsai_area = { add_permanent_claim = ROOT }
@@ -1743,7 +1714,7 @@ anbi_nuugdan_tsarai_4 = {
 		}
 
 		effect = {
-			country_event_with_insight = { id = anbi_daxugo.30042 insight_tooltip = anbi_Y91_fields_for_the_fearless_insight }
+			country_event_with_insight = { id = anbi_daxugo.2103 insight_tooltip = anbi_Y91_fields_for_the_fearless_insight }
 			add_horde_unity = 10
 			jianzhong_area = { add_permanent_claim = ROOT } 
 			xuanbing_area = { add_permanent_claim = ROOT }
@@ -1887,7 +1858,7 @@ anbi_daxugo_gaoxiaguo_4 = {
 			nomsyulhan_region = {
 				type = all
 				country_or_non_sovereign_subject_holds = ROOT
-				NOT = { local_unrest = 1 }				
+				NOT = { unrest = 1 }				
 			}
 		}
 		effect = {
@@ -1954,7 +1925,11 @@ anbi_daxugo_gaoxiaguo_4 = {
 				base_production = 5
 				has_production_building_trigger = yes
 			}
-			check_variable = { which = anbi_daxugo_pleasure value = 100000 }
+			has_government_power = {
+				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
+				power_type = anbi_daxugo_pleasure
+				value = 100000
+			}
 		}
 		effect = {
 			6801 = {
@@ -2042,7 +2017,9 @@ anbi_daxugo_gaoxiaguo_5 = {
 			anbi_Y91_develop_economy
 		}
 		provinces_to_highlight = {
-			
+			region = khaashalg_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			is_city = yes
 		}
 		trigger = {
 			khaashalg_region = {
@@ -2060,6 +2037,11 @@ anbi_daxugo_gaoxiaguo_5 = {
 		}
 		effect = {
 			custom_tooltip = anbi_Y91_yanshenize_the_gaoxiaguo_unlock_ct
+			add_splendor = 200
+			add_prestige = 20
+			add_adm_power = 50
+			add_dip_power = 50
+			add_mil_power = 50
 		}
 	}
 	anbi_Y91_explore_the_gaoxiaguo = {
@@ -2069,10 +2051,15 @@ anbi_daxugo_gaoxiaguo_5 = {
 			anbi_Y91_yanshenize_the_gaoxiaguo
 		}
 		provinces_to_highlight = {
-			
+			superregion = gozengun_superregion
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
 		}
 		trigger = {
-			has_country_flag = anbi_daxugo_harem_special_2_done
+			custom_trigger_tooltip = {
+				tooltip = anbi_Y91_explore_the_gaoxiaguo_ctt
+				has_country_flag = anbi_daxugo_harem_special_2_done
+			}
 			gozengun_superregion = {
 				type = all
 				OR = {
@@ -2085,6 +2072,8 @@ anbi_daxugo_gaoxiaguo_5 = {
 			custom_tooltip = anbi_Y91_explore_the_gaoxiaguo_tt1
 			custom_tooltip = anbi_Y91_explore_the_gaoxiaguo_tt2
 			set_country_flag = anbi_daxugo_yanshen_pulse_on
+			hidden_effect = { change_variable = { which = anbi_daxugo_yanshen_pulse_counter value = 0 } }
+			
 			anbi_daxugo_yanshen_pulse_effect = yes
 		}
 	}
@@ -2095,7 +2084,24 @@ anbi_daxugo_gaoxiaguo_5 = {
 			anbi_Y91_explore_the_gaoxiaguo
 		}
 		provinces_to_highlight = {
-			
+			OR = {
+				AND = {
+					superregion = gozengun_superregion
+					is_city = yes
+					NOT = { religion = ROOT }
+				}
+				AND = {
+					continent = asia
+					NOT = { country_or_non_sovereign_subject_holds = ROOT }
+					OR = {
+						has_province_modifier = temple_complex
+						has_province_modifier = damaged_temple_complex
+						has_province_modifier = derelict_temple_complex
+						has_province_modifier = corrupted_temple_complex
+						has_province_modifier = corrupted_temple_complex_inactive
+					}
+				}
+			}
 		}
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -2135,6 +2141,17 @@ anbi_daxugo_gaoxiaguo_5 = {
 				name = anbi_daxugo_moduk_accord
 				duration = -1
 			}
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						OR = {
+							religion = transmutative_path
+							religion = accretive_path
+						}
+					}
+					change_religion = ROOT
+				}
+			}			
 		}
 	}
 	anbi_Y91_conquer_the_laker = {
@@ -2287,7 +2304,11 @@ anbi_daxugo_1 = {
 		icon = mission_a_million_rice_fields
 		position = 13
 		required_missions = { anbi_Y91_daxugo_reforms } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			superregion = yanshen_superregion
+			owned_by = ROOT
+			controlled_by = REB
+		}
 
 		trigger = {  
 			legitimacy_equivalent = 80
@@ -2381,13 +2402,13 @@ anbi_daxugo_1 = {
 				has_production_manufactory_or_gold_trigger = yes
 
 			}
-			trading_bonus = {
-				trade_goods = tea
-				value = yes
-			}
-			trading_bonus = {
+			trade_goods_produced_amount = {
 				trade_goods = sugar
-				value = yes
+				amount = 10
+			}
+			trade_goods_produced_amount = {
+				trade_goods = tea
+				amount = 10
 			}
 			treasury = 100
 		}
@@ -2455,7 +2476,7 @@ anbi_daxugo_1 = {
 				estate_loyalty = { estate = estate_burghers loyalty = 60 }
 				estate_influence = { estate = estate_burghers influence = 30 }
 			}
-			trade_income = 20
+			trade_income_percentage = 20
 		}
 
 		effect = {
@@ -2517,13 +2538,13 @@ anbi_daxugo_1 = {
 		required_missions = { anbi_Y91_monopoly_rahen_bay } 
 		provinces_to_highlight = {
 			region = rakhadesh_region
-			NOT = { owned_by = ROOT } 
+			NOT = { country_or_non_sovereign_subject_holds = ROOT } 
 		}
 
 		trigger = {
 			rakhadesh_region = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 
@@ -2550,7 +2571,7 @@ anbi_daxugo_1 = {
 							owned_by = ROOT
 							has_great_project = {
 								type = palace_of_divine_call
-								tier = 2
+								tier = 1
 							}
 						}
 					}
@@ -2559,7 +2580,7 @@ anbi_daxugo_1 = {
 					superregion = rahen_superregion
 					NOT = {
 						AND = {
-							owned_by = ROOT
+							country_or_non_sovereign_subject_holds = ROOT
 							is_core = ROOT
 						}
 					}
@@ -2570,14 +2591,12 @@ anbi_daxugo_1 = {
 		trigger = {
 			treasury = 5000
 			adm_power = 200
-			manpower = 10
 			4871 = {
 				owned_by = ROOT
 				has_great_project = {
 					type = palace_of_divine_call
 					tier = 3
 				}
-				NOT = { has_province_modifier = palace_is_building_Y98 } 
 			}
 			rahen_superregion = {
 				type = all
@@ -2598,6 +2617,7 @@ anbi_daxugo_1 = {
 				}
 			}
 			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }
+			anbi_daxugo_harem_grant_palace_privileges = yes
 			add_government_power = {
 				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
 				power_type = anbi_daxugo_pleasure
@@ -2689,7 +2709,9 @@ anbi_daxugo_1 = {
 		icon = mission_establish_high_seas_navy
 		position = 25
 		required_missions = { anbi_Y91_cross_the_golden_highway } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			province_id = 1309
+		}
 
 		trigger = {
 			1309 = {
@@ -2795,6 +2817,7 @@ anbi_daxugo_2 = {
 
 		trigger = {
 			4834 = {
+				country_or_non_sovereign_subject_holds = ROOT
 				OR = {
 					fort_level = 2
 					any_neighbor_province = {
@@ -2804,6 +2827,7 @@ anbi_daxugo_2 = {
 				}
 			}
 			4836 = {
+				country_or_non_sovereign_subject_holds = ROOT
 				OR = {
 					fort_level = 2
 					any_neighbor_province = {
@@ -2813,6 +2837,7 @@ anbi_daxugo_2 = {
 				}
 			}
 			4808 = {
+				country_or_non_sovereign_subject_holds = ROOT
 				OR = {
 					fort_level = 2
 					any_neighbor_province = {
@@ -2855,7 +2880,7 @@ anbi_daxugo_2 = {
 				has_manpower_building_trigger = yes
 				development = 20
 			}
-			land_size = 75
+			army_size = 75
 			land_forcelimit = 100
 			has_reform = anbi_daxugo_pleasure_reform
 		}
@@ -2881,7 +2906,7 @@ anbi_daxugo_2 = {
 				crown_land_share = 60
 			}
 			land_forcelimit = 200
-			land_size = 100
+			army_size = 100
 			estate_influence = { estate = estate_nobles influence = 100 }
 			4871 = {
 				OR = {
@@ -2892,7 +2917,11 @@ anbi_daxugo_2 = {
 					has_province_modifier = Y98_harimari_palace
 				}
 			}
-			check_variable = { which = anbi_daxugo_pleasure value = 100000 }
+			has_government_power = {
+				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
+				power_type = anbi_daxugo_pleasure
+				value = 100000
+			}
 			legitimacy = 80
 		}
 
@@ -2919,29 +2948,29 @@ anbi_daxugo_2 = {
 				area = phangban_area
 				area = li_btei_area
 			}
-			NOT = { owned_by = ROOT } 
+			NOT = { country_or_non_sovereign_subject_holds = ROOT } 
 		}
 
 		trigger = {
 			semphrerong_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			khirnadhiman_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			khiraspid_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			phangban_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			li_btei_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 
@@ -2950,6 +2979,11 @@ anbi_daxugo_2 = {
 			kharunyana_estuary_area = { add_permanent_claim = ROOT } 
 			reanthung_area = { add_permanent_claim = ROOT } 
 			dhenbasana_estuary_area = { add_permanent_claim = ROOT } 
+			add_government_power = {
+				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
+				power_type = anbi_daxugo_pleasure
+				value = 1000
+			}
 		}
 	}
 
@@ -2965,7 +2999,7 @@ anbi_daxugo_2 = {
 						area = dhenbasana_estuary_area
 						area = reanthung_area
 					}
-					NOT = { owned_by = ROOT } 
+					NOT = { country_or_non_sovereign_subject_holds = ROOT } 
 				}
 				AND = {
 					province_id = 1361
@@ -2977,15 +3011,15 @@ anbi_daxugo_2 = {
 		trigger = {
 			kharunyana_estuary_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			reanthung_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			dhenbasana_estuary_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 			1361 = { is_strongest_trade_power = ROOT } 
 		}
@@ -3014,7 +3048,7 @@ anbi_daxugo_2 = {
 			OR = {
 				AND = {
 					all_province = { culture_group = harimari } 
-					NOT = { owned_by = ROOT } 
+					NOT = { country_or_non_sovereign_subject_holds = ROOT } 
 				}
 				AND = {
 					province_id = 4871
@@ -3046,7 +3080,6 @@ anbi_daxugo_2 = {
 					type = palace_of_divine_call
 					tier = 2
 				}
-				NOT = { has_province_modifier = palace_is_building_Y98 } 
 			}
 		}
 
@@ -3063,7 +3096,8 @@ anbi_daxugo_2 = {
 					duration = -1
 				}
 			}
-			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }				
+			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }
+			anbi_daxugo_harem_grant_palace_privileges = yes
 		}
 	}
 
@@ -3089,10 +3123,6 @@ anbi_daxugo_2 = {
 					influence = 90
 				}
 			}
-			num_of_owned_provinces_with = {
-				value = 20
-				superregion = deepwoods_superregion
-			}
 			treasury = 200000
 		}
 
@@ -3100,7 +3130,7 @@ anbi_daxugo_2 = {
 			add_treasury = -200000
 			custom_tooltip = Y98_great_palace
 			country_event = {
-				id = anbi_daxugo.1006
+				id = anbi_daxugo.2000
 				days = 30
 			}
 		}
@@ -3243,15 +3273,17 @@ anbi_daxugo_3 = {
 		icon = mission_asian_trader
 		position = 15
 		required_missions = { anbi_Y91_jiangszun_unification } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			superregion = yanshen_superregion
+			owned_by = ROOT
+			NOT = { religion = ROOT }
+		}
 
 		trigger = {
-			calc_true_if = {
-				amount = 50
-				all_owned_province = {
-					superregion = yanshen_superregion
-					religion = ROOT
-				}
+			num_of_owned_provinces_with = {
+				value = 50
+				superregion = yanshen_superregion
+				religion = ROOT
 			}
 		}
 
@@ -3375,10 +3407,6 @@ anbi_daxugo_3 = {
 			add_adm_power = -50
 			add_dip_power = -50
 			add_mil_power = -50
-			custom_tooltip = Y91_east_dwarf_agreement_ct
-			set_country_flag = Y91_east_dwarf_agreement_flag
-			custom_tooltip = Y91_sigai_subject_to_ct
-			set_country_flag = Y91_sigai_subject_to_flag
 			medium_increase_of_dwarven_tolerance_effect = yes
 			medium_increase_of_elven_tolerance_effect = yes
 			medium_increase_of_half_elven_tolerance_effect = yes
@@ -3441,14 +3469,12 @@ anbi_daxugo_3 = {
 		trigger = {
 			treasury = 2000
 			adm_power = 100
-			manpower = 10
 			4871 = {
 				owned_by = ROOT
 				has_great_project = {
 					type = palace_of_divine_call
 					tier = 2
 				}
-				NOT = { has_province_modifier = palace_is_building_Y98 } 
 			}
 		}
 
@@ -3462,7 +3488,8 @@ anbi_daxugo_3 = {
 					duration = -1
 				}
 			}
-			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }		
+			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }
+			anbi_daxugo_harem_grant_palace_privileges = yes
 			add_government_power = {
 				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
 				power_type = anbi_daxugo_pleasure
@@ -3551,10 +3578,6 @@ anbi_daxugo_3 = {
 		}
 
 		effect = {
-			add_country_modifier = {
-				name = "A_hawk_screaming_for_a_bloody_war"
-				duration = -1
-			}
 			nuzurbokh_region = { add_permanent_claim = ROOT } 
 			moduk_region = { add_permanent_claim = ROOT } 
 			bulwar_superregion = { add_permanent_claim = ROOT } 
@@ -3600,29 +3623,38 @@ anbi_daxugo_3 = {
 		effect = {
 			4884 = {
 				add_gnomish_minority_size_effect = yes
+				add_kobold_minority_size_effect = yes
 			}
 			4871 = {
 				add_gnomish_minority_size_effect = yes
+				add_kobold_minority_size_effect = yes
 			}
 			4879 = {
 				add_gnomish_minority_size_effect = yes
+				add_kobold_minority_size_effect = yes
 			}
 			4859 = {
 				add_gnomish_minority_size_effect = yes
+				add_kobold_minority_size_effect = yes
 			}
 			4842 = {
 				add_gnomish_minority_size_effect = yes
+				add_kobold_minority_size_effect = yes
 			}
 			4846 = {
 				add_gnomish_minority_size_effect = yes
+				add_kobold_minority_size_effect = yes
 			}
 			4826 = {
 				add_gnomish_minority_size_effect = yes
+				add_kobold_minority_size_effect = yes
 			}
 			4868 = {
 				add_gnomish_minority_size_effect = yes
+				add_kobold_minority_size_effect = yes
 			}
 			largest_increase_of_gnomish_tolerance_effect = yes
+			largest_increase_of_kobold_tolerance_effect = yes
 			add_years_of_income = 2
 		}
 	}
@@ -3636,12 +3668,17 @@ anbi_daxugo_3 = {
 		trigger = {
 			num_artifice_inventions_discovered = { VAL = 6 } 
 			OR = {
-				high_tolerance_gnomish_race_trigger = yes
+				medium_tolerance_kobold_race_trigger = yes
 				medium_tolerance_gnomish_race_trigger = yes
 			}
 			estate_loyalty = {
 				estate = estate_artificers
 				loyalty = 60
+			}
+			has_government_power = {
+				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
+				power_type = anbi_daxugo_pleasure
+				value = 750000
 			}
 		}
 
@@ -3650,6 +3687,8 @@ anbi_daxugo_3 = {
 				name = "Y91_yanshen_articles_flourishing_age"
 				duration = -1
 			}
+			anbi_daxugo_pleasure_add = { VAL = 50000 }
+			custom_tooltip = anbi_Y91_yanshen_articles_flourishing_age_unlock_ct
 			4884 = {
 				add_base_manpower = 1
 				add_base_production = 1
@@ -3738,7 +3777,14 @@ anbi_daxugo_4 = {
 		icon = mission_swear_fealty_knight
 		position = 13
 		required_missions = { anbi_Y91_daxugo_reforms } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			superregion = yanshen_superregion
+			owned_by = ROOT
+			OR = {
+				controlled_by = REB
+				culture = beikling
+			}
+		}
 
 		trigger = { 
 			legitimacy_equivalent = 80
@@ -3770,12 +3816,6 @@ anbi_daxugo_4 = {
 					culture = beikling
 				}
 				has_building = mage_tower
-			}
-			NOT = {
-				num_of_owned_provinces_with = {
-					value = 5
-					religion = devouring_path
-				}
 			}
 		} 
 
@@ -3812,7 +3852,7 @@ anbi_daxugo_4 = {
 			}
 			OR = {
 				num_of_owned_provinces_with = { value = 10 religion = devouring_path }
-				NOT = { any_owned_province = { religion = devouring_path } }
+				NOT = { num_of_owned_provinces_with = { value = 5 religion = devouring_path } }
 			}
 			4871 = { has_building = mage_tower }
 		}
@@ -3821,7 +3861,7 @@ anbi_daxugo_4 = {
 			custom_tooltip = anbi_daxugo_harem_unlock_stability_4_ct #解锁后宫行动「噬道奴仆」
 		
 			clear_mages_organization_effect = yes
-			add_estate_privilege = estate_mages_organization_constabularies
+			set_estate_privilege = estate_mages_organization_constabularies
 			4842 = { add_building = university }} 
 	}
 
@@ -3856,8 +3896,9 @@ anbi_daxugo_4 = {
 				}
 			}
 			OR = {
-				check_variable = {
-					which = anbi_daxugo_pleasure
+				has_government_power = {
+					mechanic_type = anbi_daxugo_harem_pleasure_mechanic
+					power_type = anbi_daxugo_pleasure
 					value = 1000
 				}
 				absolutism = 50
@@ -3903,7 +3944,11 @@ anbi_daxugo_4 = {
 				tooltip = anbi_Y91_corruption_reform_ctt
 				check_variable = { anbi_daxugo_complete_palace = 3 }
 			}
-			check_variable = { which = anbi_daxugo_pleasure value = 200000 }
+			has_government_power = {
+				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
+				power_type = anbi_daxugo_pleasure
+				value = 200000
+			}
 			legitimacy = 80
 			OR = {
 				estate_loyalty = { estate = estate_mages loyalty = 60 }
@@ -4079,6 +4124,10 @@ anbi_daxugo_4 = {
 				power_type = anbi_daxugo_pleasure
 				value = 10000
 			}
+			add_estate_loyalty = {
+				estate = estate_burghers
+				loyalty = 50
+			}
 		}
 	}
 
@@ -4106,14 +4155,12 @@ anbi_daxugo_4 = {
 		trigger = {
 			treasury = 2000
 			adm_power = 100
-			manpower = 10
 			4871 = {
 				owned_by = ROOT
 				has_great_project = {
 					type = palace_of_divine_call
 					tier = 2
 				}
-				NOT = { has_province_modifier = palace_is_building_Y98 } 
 			}
 		}
 
@@ -4128,7 +4175,8 @@ anbi_daxugo_4 = {
 					duration = -1
 				}
 			}
-			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }	
+			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }
+			anbi_daxugo_harem_grant_palace_privileges = yes
 			add_government_power = {
 				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
 				power_type = anbi_daxugo_pleasure
@@ -4150,7 +4198,11 @@ anbi_daxugo_5 = {
 		icon = mission_arabian_ports
 		position = 13
 		required_missions = { anbi_Y91_daxugo_reforms } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			culture = gangim
+			controlled_by = REB
+		}
 
 		trigger = { 
 			legitimacy_equivalent = 80
@@ -4217,9 +4269,6 @@ anbi_daxugo_5 = {
 			4884 = {
 				province_has_center_of_trade_of_level = 2
 			}
-			4907 = {
-				province_has_center_of_trade_of_level = 2
-			}
 			4925 = {
 				province_has_center_of_trade_of_level = 2
 			}
@@ -4240,7 +4289,9 @@ anbi_daxugo_5 = {
 		icon = the_viennese_waltz
 		position = 17
 		required_missions = { anbi_Y91_yan_unification } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			province_id = 4871
+		}
 
 		trigger = {
 			legitimacy = 100
@@ -4263,12 +4314,6 @@ anbi_daxugo_5 = {
 
 		effect = {
 			add_government_reform = anbi_daxugo_pleasure_reform
-			hidden_effect = {
-				if = {
-					limit = { NOT = { has_variable = anbi_daxugo_pleasure } }
-					set_variable = { which = anbi_daxugo_pleasure value = 0 }
-				}
-			}
 		} 
 	}
 
@@ -4278,7 +4323,9 @@ anbi_daxugo_5 = {
 		}
 		icon = mission_junk_boat
 		position = 18
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {  
+			is_capital_of = Y64
+		} 
 
 		trigger = {
 			OR = {
@@ -4328,39 +4375,44 @@ anbi_daxugo_5 = {
 
 		effect = {
 			lupulan_rainforest_region = { add_permanent_claim = ROOT }
-			custom_tooltip = anbi_Y91_destory_the_pirate_ct
-			if = {
-				limit = {
-					exists = Y64
-					alliance_with = Y64
-				}
-				vassalize = Y64
-				Y64 = { add_liberty_desire = -100 }
-				4805 = { add_core = Y64 }
-				4773 = { add_core = Y64 }
-				6141 = { add_core = Y64 }
-				6153 = { add_core = Y64 }
-				4701 = { add_core = Y64 }
-			}
-			else_if = {
-				limit = {
+			complex_dynamic_effect = {
+				first_custom_tooltip = anbi_Y91_destory_the_pirate_ally_ct
+				first_limit = "
+					exists = Y64 
+					alliance_with = Y64 
+					reverse_has_opinion = { who = Y64 value = 100 }
+				"
+				first_effect = "
+					vassalize = Y64
+					Y64 = { add_liberty_desire = -100 } 
+					4805 = { add_core = Y64 } 
+					4773 = { add_core = Y64 } 
+					6141 = { add_core = Y64 } 
+					6153 = { add_core = Y64 } 
+					4701 = { add_core = Y64 }
+				"
+				second_custom_tooltip = anbi_Y91_destory_the_pirate_angry_ct
+				second_limit = "
 					exists = Y64
 					NOT = { alliance_with = Y64 }
-				}
-				add_treasury = -1000
-				Y64 = {
-					every_owned_province = {
-						limit = { region = lupulan_rainforest_region }
-						add_core = ROOT
-					}
-				}
-			}
-			else = {
-				4805 = { add_core = ROOT }
-				4773 = { add_core = ROOT }
-				6141 = { add_core = ROOT }
-				6153 = { add_core = ROOT }
-				4701 = { add_core = ROOT }
+					NOT = { reverse_has_opinion = { who = Y64 value = -100 } }
+				"
+				second_effect = "
+					add_treasury = -1000
+					Y64 = { 
+						every_owned_province = {
+							limit = { region = lupulan_rainforest_region }
+							add_territorial_core = ROOT  
+						}
+					}"
+				third_custom_tooltip = anbi_Y91_destory_the_pirate_gunmu_ct
+				third_limit = "NOT = { exists = Y64 }"
+				third_effect = "
+					4805 = { add_territorial_core = ROOT } 
+					4773 = { add_territorial_core = ROOT } 
+					6141 = { add_territorial_core = ROOT } 
+					6153 = { add_territorial_core = ROOT } 
+					4701 = { add_territorial_core = ROOT }"
 			}
 		} 
 	}
@@ -4369,7 +4421,16 @@ anbi_daxugo_5 = {
 		icon = mission_clear_the_delta
 		position = 19
 		required_missions = { anbi_Y91_destory_the_pirate } 
-		provinces_to_highlight = {  } 
+		provinces_to_highlight = {
+			OR = {
+				province_id = 4805
+				province_id = 4773
+				province_id = 6141
+				province_id = 6153
+				province_id = 4701
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
 
 		trigger = {
 			OR = {
@@ -4391,10 +4452,21 @@ anbi_daxugo_5 = {
 		}
 
 		effect = {
-			add_government_power = {
-				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
-				power_type = anbi_daxugo_pleasure
-				value = 5000
+			set_estate_privilege = anbi_daxugo_adventurers_privilege
+			if = {
+				limit = { Y64 = { vassal_of = ROOT } }
+				inherit = Y64
+			}
+			else = {
+				add_government_power = {
+					mechanic_type = anbi_daxugo_harem_pleasure_mechanic
+					power_type = anbi_daxugo_pleasure
+					value = 1000
+				}
+			}
+			hidden_effect = {
+				clear_adventurers_organization_effect = yes
+				set_estate_privilege = estate_adventurers_organization_licensed_adventurers
 			}
 		}
 	}
@@ -4462,14 +4534,12 @@ anbi_daxugo_5 = {
 			}
 			treasury = 2000
 			adm_power = 100
-			manpower = 10
 			4871 = {
 				owned_by = ROOT
 				has_great_project = {
 					type = palace_of_divine_call
-					tier = 3
+					tier = 1
 				}
-				NOT = { has_province_modifier = palace_is_building_Y98 } 
 			}
 		}
 
@@ -4483,7 +4553,8 @@ anbi_daxugo_5 = {
 					duration = -1
 				}
 			}
-			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }		
+			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }
+			anbi_daxugo_harem_grant_palace_privileges = yes
 			add_government_power = {
 				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
 				power_type = anbi_daxugo_pleasure
@@ -4533,6 +4604,7 @@ anbi_daxugo_5 = {
 				tooltip = Y91_laker_semicolony_ct
 				always = yes
 			}
+			mission_completed = anbi_Y91_conquer_the_laker
 		}
 
 		effect = {

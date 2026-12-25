@@ -43,18 +43,19 @@ anbi_daxugo_pleasure_reform = {
 	lock_level_when_selected = yes
 
 	potential = {
+		has_reform = anbi_daxugo_pleasure_reform
 		OR = {
-			have_had_reform = anbi_daxugo_pleasure_reform
-			has_reform = anbi_daxugo_pleasure_reform
+			tag = Y91
+			tag = Y98
 		}
 	}
 
 	modifiers = {
 		monthly_anbi_daxugo_pleasure = 1
 		accept_vassalization_reasons = 10
-		power_projection_from_insults = 10
+		power_projection_from_insults = 1
 		legitimacy = -1
-		prestige_decay = -1
+		prestige_decay = -0.01
 	}
 
 	government_abilities = {
@@ -105,9 +106,10 @@ anbi_daxugo_yanshenize_reform = {
 	lock_level_when_selected = yes
 
 	potential = {
+		has_reform = anbi_daxugo_yanshenize_reform
 		OR = {
-			have_had_reform = anbi_daxugo_yanshenize_reform
-			has_reform = anbi_daxugo_yanshenize_reform
+			tag = Y91
+			tag = Y98
 		}
 	}
 
@@ -134,7 +136,7 @@ anbi_daxugo_yanshenize_reform = {
 	}
 }
 anbi_daxugo_yanshenize_2_reform = {
-	icon = "parliament"
+	icon = "king"
 	valid_for_nation_designer = no
 
 	lock_level_when_selected = yes
@@ -418,7 +420,7 @@ anbi_kuhai_salter_republic = {
 	}
 	
 	custom_attributes = {
-		anbi_disables_estate_eunuchs = yes
+		disables_estate_eunuchs_anb = yes
 		anb_special_elections = yes
 		cannot_become_dictatorship = yes
 		locked_government_type = yes
@@ -455,7 +457,7 @@ anbi_kuhai_new_republic = {
 	}
 	
 	custom_attributes = {
-		anbi_disables_estate_eunuchs = yes
+		disables_estate_eunuchs_anb = yes
 		anb_special_elections = yes
 		cannot_become_dictatorship = yes
 		locked_government_type = yes
@@ -486,7 +488,7 @@ anbi_kuhai_united_yanshen = {
 	duration = 5
 	
 	custom_attributes = {
-		anbi_disables_estate_eunuchs = yes
+		disables_estate_eunuchs_anb = yes
 		anb_special_elections = yes
 		cannot_become_dictatorship = yes
 		locked_government_type = yes
@@ -512,7 +514,7 @@ anbi_kuhai_twin_republic = {
 	}
 
 	custom_attributes = {
-		anbi_disables_estate_eunuchs = yes
+		disables_estate_eunuchs_anb = yes
 		cannot_become_dictatorship = yes
 		locked_government_type = yes
 		anb_special_elections = yes
@@ -831,7 +833,7 @@ anbi_kuhai_revolution_twin_republic = {
 	}
 
 	custom_attributes = {
-		anbi_disables_estate_eunuchs = yes
+		disables_estate_eunuchs_anb = yes
 		cannot_become_dictatorship = yes
 		locked_government_type = yes
 		anb_special_elections = yes

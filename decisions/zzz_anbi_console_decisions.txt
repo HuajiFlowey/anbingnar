@@ -311,19 +311,19 @@ country_decisions = {
 			add_dip_power = 500
 			add_mil_power = 500
 			if = {
-				limit = { NOT = { has_variable = anbi_merfolk_shipgirls_tech_investment } }
+				limit = { NOT = { check_variable = { which = anbi_merfolk_shipgirls_tech_investment value = 0 } } }
 				set_variable = { which = anbi_merfolk_shipgirls_tech_investment value = 0 }
 			}
 			if = {
-				limit = { NOT = { has_variable = anbi_merfolk_shipgirls_cash_investment } }
+				limit = { NOT = { check_variable = { which = anbi_merfolk_shipgirls_cash_investment value = 0 } } }
 				set_variable = { which = anbi_merfolk_shipgirls_cash_investment value = 0 }
 			}
 			if = {
-				limit = { NOT = { has_variable = anbi_merfolk_shipgirls_sailors_investment } }
+				limit = { NOT = { check_variable = { which = anbi_merfolk_shipgirls_sailors_investment value = 0 } } }
 				set_variable = { which = anbi_merfolk_shipgirls_sailors_investment value = 0 }
 			}
 			if = {
-				limit = { NOT = { has_variable = anbi_merfolk_shipgirls_power_investment } }
+				limit = { NOT = { check_variable = { which = anbi_merfolk_shipgirls_power_investment value = 0 } } }
 				set_variable = { which = anbi_merfolk_shipgirls_power_investment value = 0 }
 			}
 			anbi_AB3_shipgirl_menu_open = yes
@@ -407,8 +407,11 @@ country_decisions = {
 		}
 		ai_will_do = { factor = 0 }
 	}
-	# 后宫行动修正：授予新特权 + 一次性挂上全部计时旗（验证 37 条条件修正是否生效）
+	# ------------------------------------------------------------------------
+	# 11. 后宫行动修正：授予新特权 + 一次性挂上全部计时旗（验证 37 条条件修正是否生效）
+	# ------------------------------------------------------------------------
 	anbi_console_harem_actions_privilege = {
+		major = yes
 		potential = {
 			has_country_flag = anbi_console_enable
 		}
@@ -508,4 +511,23 @@ country_decisions = {
 		}
 		ai_will_do = { factor = 0 }
 	}
+
+	# ------------------------------------------------------------------------
+	# 12. 大徐：礼乐值 +10000（全国、可重复，验证分阶修正与菜单消耗）
+	#     礼乐值 = 自定义政府机制 power（anbi_daxugo_pleasure），上限 1,000,000
+	#     需先拥有礼乐值改革 anbi_daxugo_pleasure_reform，否则无此 power
+	# ------------------------------------------------------------------------
+	anbi_console_add_pleasure = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			has_reform = anbi_daxugo_pleasure_reform
+		}
+		allow = { always = yes }
+		effect = {
+			anbi_daxugo_pleasure_add = { VAL = 10000 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+
 }

@@ -3565,10 +3565,7 @@ feiten_missions_3_last = {
 					is_prosperous = yes
 				}
 				development = 35
-				custom_trigger_tooltip = {
-					tooltip = feiten_luminescent_coast_trigger_tt
-					num_of_buildings_in_province = 6
-				}
+				num_of_buildings_in_province = 6
 				has_manufactory_trigger = yes
 				owned_by = ROOT
 			}

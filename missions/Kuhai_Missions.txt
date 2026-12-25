@@ -867,7 +867,12 @@ kuhai_start_4 = {
 				limit = { is_subject = yes } 
 				NOT = { is_subject = yes } 
 			}
-			alliance_with = Y15
+			OR = {
+				alliance_with = Y15
+				Y15 = {
+					is_subject_of = ROOT
+				}
+			}			
 			Y15 = {
 				has_opinion = {
 					who = ROOT
@@ -1239,10 +1244,7 @@ kuhai_second_3 = {
 				tooltip = anbi_kuhai_shuimu_artfice_ctt
 				has_estate = estate_artificers
 			}
-			custom_trigger_tooltip = {
-				tooltip = anbi_kuhai_shuimu_artfice_ctt2
-				mission_completed = anbi_kuhai_the_mage_education
-			}
+			mission_completed = anbi_kuhai_the_mage_education
 			stability = 3
 			estate_loyalty = {
 				estate = estate_artificers

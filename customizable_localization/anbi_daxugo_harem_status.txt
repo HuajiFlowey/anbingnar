@@ -1,0 +1,79 @@
+# 后宫菜单飘带状态文本：感情线进行中显示线路，否则显示当前选中的宫殿
+defined_text = {
+	name = AnbiDaxugoHaremStatus
+	random = no
+
+	# 感情线：优先按变量判定线路
+	text = {
+		localisation_key = anbi_daxugo_harem_status_holi
+		trigger = {
+			has_country_flag = anbi_daxugo_romance_on
+			is_variable_equal = { which = anbi_daxugo_romance value = 1 }
+		}
+	}
+	text = {
+		localisation_key = anbi_daxugo_harem_status_wumou
+		trigger = {
+			has_country_flag = anbi_daxugo_romance_on
+			is_variable_equal = { which = anbi_daxugo_romance value = 2 }
+		}
+	}
+	# 变量异常时按线路旗兜底
+	text = {
+		localisation_key = anbi_daxugo_harem_status_holi
+		trigger = {
+			has_country_flag = anbi_daxugo_romance_on
+			has_country_flag = anbi_daxugo_romance_holi
+		}
+	}
+	text = {
+		localisation_key = anbi_daxugo_harem_status_wumou
+		trigger = {
+			has_country_flag = anbi_daxugo_romance_on
+			has_country_flag = anbi_daxugo_romance_wumou
+		}
+	}
+	# 感情线兜底
+	text = {
+		localisation_key = anbi_daxugo_harem_status_romance
+		trigger = { has_country_flag = anbi_daxugo_romance_on }
+	}
+	# 当前选中的宫殿
+	text = {
+		localisation_key = ANBI_DAXUGO_HAREM_yanshen
+		trigger = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } }
+	}
+	text = {
+		localisation_key = ANBI_DAXUGO_HAREM_kai
+		trigger = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } }
+	}
+	text = {
+		localisation_key = ANBI_DAXUGO_HAREM_tanxiang
+		trigger = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } }
+	}
+	text = {
+		localisation_key = ANBI_DAXUGO_HAREM_jinan
+		trigger = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } }
+	}
+	text = {
+		localisation_key = ANBI_DAXUGO_HAREM_rahen
+		trigger = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } }
+	}
+	text = {
+		localisation_key = ANBI_DAXUGO_HAREM_harimari
+		trigger = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } }
+	}
+	text = {
+		localisation_key = ANBI_DAXUGO_HAREM_khet
+		trigger = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } }
+	}
+	text = {
+		localisation_key = ANBI_DAXUGO_HAREM_burwar
+		trigger = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } }
+	}
+	# 兜底：选中变量未初始化 / 越界时按默认宫殿
+	text = {
+		localisation_key = ANBI_DAXUGO_HAREM_yanshen
+		trigger = { always = yes }
+	}
+}

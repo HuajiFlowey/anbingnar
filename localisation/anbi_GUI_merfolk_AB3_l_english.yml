@@ -1,15 +1,12 @@
 ﻿l_english:
- anbi_merfolk_shipgirls_1:0 "§ZòTŒRb§!"
- anbi_merfolk_shipgirls_2:0 "§RS*gŒRb§!"
- anbi_merfolk_shipgirls_3:0 "§YÛLˆ-N§!"
- anbi_merfolk_shipgirls_tt:0 "§TxÑS‡sSÇgT7R°eÿ§!"
+
+ #GUI
+ #žRE–>f:y‡e,g0tooltip0	c®”‡e,gÊS GUI Œ(u„v¨R`‡e,gÿT.•YÒ‰r‚öeOHQRVdk:S0
  anbi_merfolk_shipgirls_cash_investment_tt:0 "§RSVýV“^Ñ‘±”:Nbåb	g10r7>köeÿå‹	y˜àeHe0§!"
  anbi_merfolk_shipgirls_tech_investmen_tt:0 "§RSVòTåb	g0xÑS•beQ0bufföeÿå‹	y˜àeHe0§!"
  anbi_merfolk_shipgirls_sailors_investment_tt:0 "§RSVºN›Rb4lKbpeÏ‘SŽN10000öeÿå‹	y˜àeHe0§!"
  anbi_merfolk_shipgirls_power_investment_tt:0 "§RSVûNa¹ppe:Nöeÿå‹	y˜àeHe0§!"
  anbi_merfolk_shipgirls_tt2:0 "§OxÑS‡s:NNb	gxÑS•beQpe<PI`ŒT„v5%ÿNP–:N500\n\nÏkgÓu—röeÿxÑS‡spe<PSôv¥cžX R(W6–µkxÑSÛ¦^N0ÛV*N6–µkŒRbTÿSÎN0‚Z`l-N–:gËbÖSNT0‚ZúQ°s(WbìN„v–™ýÿÙMO0‚ZSùR[Root.GetRulerTitleAndNameOrRegencyCap]±R“ŠHeàV0§!"
- anbi_merfolk_shipgirls_tt3:0 "§O0‚9‚SsY¡‹RÛeQ0RNN6–µkÿ§!"
- anbi_merfolk_shipgirls_tt4:0 "§Y–Nw°e0‚Z„vÞ‹uÿbìN—‰:NNN!k0‚Z¡‹RyrYDn&&§!"
  anbi_merfolk_btn_tech:0 " R'YxÑS•beQ"
  anbi_merfolk_btn_cash:0 " R'YirD•beQ"
  anbi_merfolk_btn_sailors:0 " R'YºN›R•beQ"
@@ -42,3 +39,15 @@
  anbi_merfolk_stage_water_complete:0 "§GòTŒRb§!"
  anbi_merfolk_stage_water_doing:0 "§YÛLˆ-N§!"
  anbi_merfolk_stage_water_none:0 "§R*gVËY§!"
+
+ #custom_tooltip
+ #1u custom_tooltip WRµkžRE–ˆm9ÿ‹NöNîOckTIrT.•	cINˆm9b—OHQRV‰|0
+ anbi_merfolk_shipgirls_tt3:0 "§O0‚9‚SsY¡‹RÛeQ0RNN6–µkÿ§!"
+ anbi_merfolk_shipgirls_tt4:0 "§Y–Nw°e0‚Z„vÞ‹uÿbìN—‰:NNN!k0‚Z¡‹RyrYDn&&§!"
+
+ #*gV(ubàeÕlRV‰|
+ #*gŒb0RÀoIm„v,g0WSˆm9þ”ÿbÅNNTT flag/ØSÏ‘Í‘TÿÅNÝOYuŸS.•ÿNncdk.Rd–0
+ anbi_merfolk_shipgirls_1:0 "§ZòTŒRb§!"
+ anbi_merfolk_shipgirls_2:0 "§RS*gŒRb§!"
+ anbi_merfolk_shipgirls_3:0 "§YÛLˆ-N§!"
+ anbi_merfolk_shipgirls_tt:0 "§TxÑS‡sSÇgT7R°eÿ§!"

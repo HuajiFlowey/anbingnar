@@ -275,6 +275,7 @@ anbingnar_monarchy = {
 				anbi_castanor_panzer_reform2
 				anbi_castanor_panzer_reform
 				anbi_daxugo_yanshenize_reform
+				anbi_daxugo_yanshenize_2_reform
 
 				enforce_privileges_reform
 				quash_noble_power_reform
@@ -312,7 +313,7 @@ anbingnar_monarchy = {
 				dwarovar_old_clans_reform
 				dwarovar_new_clans_reform
 				harimari_upper_caste
-				ghankedhen_families
+				ghankedhen_families_reform
 				gerudia_unbound_commoners
 				hobgoblin_officer_authority
 				adenica_chivalric_oaths
@@ -479,7 +480,6 @@ anbingnar_monarchy = {
 			reforms = {
 				#anbi
 				anbi_castanor_the_true_cult_reform
-				anbi_daxugo_yanshenize_2_reform
 				anbi_daxugo_pleasure_reform
 
 				# papal_embassy_reform

@@ -912,7 +912,7 @@ country_event = {
 			break_alliance = AB2
 			add_aggressive_expansion = {
 				who = AB2
-				value = 300
+				value = 50
 				apply_calc = no
 			}
 			add_historical_rival = AB2
@@ -922,7 +922,7 @@ country_event = {
 		}
 		add_aggressive_expansion = {
 			who = AB2
-			value = 100
+			value = 50
 			apply_calc = no
 		}
 		form_coalition_against = AB2
@@ -1129,6 +1129,7 @@ country_event = {
 	id = bloody_castanor.42
 	title = bloody_castanor.42.t
 	desc = bloody_castanor.42.d
+	picture = anbingnar_eventPicture
 
 	hidden = yes
 
@@ -2449,7 +2450,7 @@ country_event = {
 		}
 	}
 }
-#杂交技术
+#育种杂交：实验室阶位与杂交国家修正同步，最高五阶
 country_event = {
 	id = bloody_castanor.1005
 	title = bloody_castanor.1005.t
@@ -2459,11 +2460,55 @@ country_event = {
 	hidden = yes
 	trigger = {
 		has_country_flag = anbi_ab1_the_labs_of_orcs_food_cf
-		any_owned_province = {
-			NOT = {
-				has_province_modifier = anbi_ab1_cross_food
+		OR = {
+			AND = {
+				has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_1
+				NOT = {
+					OR = {
+						has_country_modifier = anbi_ab1_cross_food_1
+						has_country_modifier = anbi_ab1_cross_food_2
+						has_country_modifier = anbi_ab1_cross_food_3
+						has_country_modifier = anbi_ab1_cross_food_4
+						has_country_modifier = anbi_ab1_cross_food_5
+					}
+				}
 			}
-			trade_goods = livestock
+			AND = {
+				has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_2
+				NOT = {
+					OR = {
+						has_country_modifier = anbi_ab1_cross_food_2
+						has_country_modifier = anbi_ab1_cross_food_3
+						has_country_modifier = anbi_ab1_cross_food_4
+						has_country_modifier = anbi_ab1_cross_food_5
+					}
+				}
+			}
+			AND = {
+				has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_3
+				NOT = {
+					OR = {
+						has_country_modifier = anbi_ab1_cross_food_3
+						has_country_modifier = anbi_ab1_cross_food_4
+						has_country_modifier = anbi_ab1_cross_food_5
+					}
+				}
+			}
+			AND = {
+				has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_4
+				NOT = {
+					OR = {
+						has_country_modifier = anbi_ab1_cross_food_4
+						has_country_modifier = anbi_ab1_cross_food_5
+					}
+				}
+			}
+			AND = {
+				has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_5
+				NOT = {
+					has_country_modifier = anbi_ab1_cross_food_5
+				}
+			}
 		}
 	}
 	mean_time_to_happen = {
@@ -2472,22 +2517,374 @@ country_event = {
 
 	option = {
 		name = bloody_castanor.1005.a
-		every_owned_province = {
-			limit = {
-				NOT = {
-					has_province_modifier = anbi_ab1_cross_food
+		hidden_effect = {
+			remove_country_modifier = anbi_ab1_cross_food_1
+			remove_country_modifier = anbi_ab1_cross_food_2
+			remove_country_modifier = anbi_ab1_cross_food_3
+			remove_country_modifier = anbi_ab1_cross_food_4
+			remove_country_modifier = anbi_ab1_cross_food_5
+			if = {
+				limit = {
+					has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_5
 				}
-				trade_goods = livestock
+				add_country_modifier = {
+					name = anbi_ab1_cross_food_5
+					duration = -1
+				}
 			}
-			add_province_modifier = {
-				name = anbi_ab1_cross_food
-				duration = -1
+			else_if = {
+				limit = {
+					has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_4
+				}
+				add_country_modifier = {
+					name = anbi_ab1_cross_food_4
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_3
+				}
+				add_country_modifier = {
+					name = anbi_ab1_cross_food_3
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_2
+				}
+				add_country_modifier = {
+					name = anbi_ab1_cross_food_2
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_modifier = anbi_ab1_the_labs_of_orcs_food_modifier_1
+				}
+				add_country_modifier = {
+					name = anbi_ab1_cross_food_1
+					duration = -1
+				}
 			}
 		}
 	}
 }
 
 
+#占位事件（待定）
+country_event = {
+	id = bloody_castanor.1010
+	title = bloody_castanor.1010.t
+	desc = bloody_castanor.1010.d
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = bloody_castanor.1010.a
+	}
+}
+
+#占位事件（待定）
+country_event = {
+	id = bloody_castanor.1011
+	title = bloody_castanor.1011.t
+	desc = bloody_castanor.1011.d
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = bloody_castanor.1011.a
+	}
+}
+
+#占位事件（待定）
+country_event = {
+	id = bloody_castanor.1012
+	title = bloody_castanor.1012.t
+	desc = bloody_castanor.1012.d
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = bloody_castanor.1012.a
+	}
+}
+
+#占位事件（待定）
+country_event = {
+	id = bloody_castanor.1013
+	title = bloody_castanor.1013.t
+	desc = bloody_castanor.1013.d
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = bloody_castanor.1013.a
+	}
+}
+
+#占位事件（待定）
+country_event = {
+	id = bloody_castanor.1014
+	title = bloody_castanor.1014.t
+	desc = bloody_castanor.1014.d
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = bloody_castanor.1014.a
+	}
+}
+
+#占位事件（待定）
+country_event = {
+	id = bloody_castanor.1015
+	title = bloody_castanor.1015.t
+	desc = bloody_castanor.1015.d
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = bloody_castanor.1015.a
+	}
+}
+
+#占位事件（待定）
+country_event = {
+	id = bloody_castanor.1016
+	title = bloody_castanor.1016.t
+	desc = bloody_castanor.1016.d
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = bloody_castanor.1016.a
+	}
+}
+
+#占位事件（待定）
+country_event = {
+	id = bloody_castanor.1017
+	title = bloody_castanor.1017.t
+	desc = bloody_castanor.1017.d
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = bloody_castanor.1017.a
+	}
+}
+
+#东坎诺发展计划：年度自动发展（由 on_yearly_pulse 触发）
+country_event = {
+	id = bloody_castanor.1018
+	title = bloody_castanor.1018.t
+	desc = bloody_castanor.1018.d
+	picture = LOOMING_DEATH_eventPicture
+
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { has_country_flag = anbi_ab1_the_castanor_development_menu }
+		if = {
+			limit = {
+				calc_true_if = {
+					amount = 10
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+				}
+			}
+			anbi_ab1_annual_dev_tier = { COUNT=10 POINTS=12 CAP=50 TOTAL=5000 }
+		}
+		else_if = {
+			limit = {
+				calc_true_if = {
+					amount = 9
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+				}
+			}
+			anbi_ab1_annual_dev_tier = { COUNT=9 POINTS=11 CAP=46 TOTAL=4800 }
+		}
+		else_if = {
+			limit = {
+				calc_true_if = {
+					amount = 8
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+				}
+			}
+			anbi_ab1_annual_dev_tier = { COUNT=8 POINTS=10 CAP=42 TOTAL=4500 }
+		}
+		else_if = {
+			limit = {
+				calc_true_if = {
+					amount = 7
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+				}
+			}
+			anbi_ab1_annual_dev_tier = { COUNT=7 POINTS=9 CAP=38 TOTAL=4100 }
+		}
+		else_if = {
+			limit = {
+				calc_true_if = {
+					amount = 6
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+				}
+			}
+			anbi_ab1_annual_dev_tier = { COUNT=6 POINTS=8 CAP=35 TOTAL=3700 }
+		}
+		else_if = {
+			limit = {
+				calc_true_if = {
+					amount = 5
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+				}
+			}
+			anbi_ab1_annual_dev_tier = { COUNT=5 POINTS=6 CAP=32 TOTAL=3400 }
+		}
+		else_if = {
+			limit = {
+				calc_true_if = {
+					amount = 4
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+				}
+			}
+			anbi_ab1_annual_dev_tier = { COUNT=4 POINTS=5 CAP=28 TOTAL=3100 }
+		}
+		else_if = {
+			limit = {
+				calc_true_if = {
+					amount = 3
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+				}
+			}
+			anbi_ab1_annual_dev_tier = { COUNT=3 POINTS=4 CAP=25 TOTAL=2800 }
+		}
+		else_if = {
+			limit = {
+				calc_true_if = {
+					amount = 2
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+				}
+			}
+			anbi_ab1_annual_dev_tier = { COUNT=2 POINTS=3 CAP=22 TOTAL=2500 }
+		}
+		else_if = {
+			limit = {
+				calc_true_if = {
+					amount = 1
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+				}
+			}
+			anbi_ab1_annual_dev_tier = { COUNT=1 POINTS=2 CAP=20 TOTAL=2200 }
+		}
+		}
+	}
+
+	option = {
+		name = bloody_castanor.1018.a
+	}
+}
 
 #打包来的军团大道
 country_event = { 

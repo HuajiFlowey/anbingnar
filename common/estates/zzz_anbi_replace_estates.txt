@@ -26,11 +26,6 @@ estate_castonath_patricians = {
 		estate_eat_all_monster
 	}
 }
-estate_eunuchs_anb = {
-	trigger = {
-		NOT = { has_government_attribute = anbi_disables_estate_eunuchs }
-	}
-}
 estate_nobles = {
 	privileges = {
 		anbi_kuhai_kill_the_eunuch1_p
@@ -61,6 +56,7 @@ estate_adventurers = {
 	}
 	privileges = {
 		anbi_kuhai_xia_bro_privilege
+		anbi_daxugo_adventurers_privilege
 	}
 }
 estate_church = {

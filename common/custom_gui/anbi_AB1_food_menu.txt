@@ -25,8 +25,7 @@ custom_button = {
 	}
 	trigger = { always = yes }
 	effect = {
-		# 走互斥开关：打开料理菜单的同时关掉工程菜单
-		hidden_effect = { anbi_AB1_menu_open_food = yes }
+		anbi_AB1_menu_switch_food_open_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_tab_tt
 }
@@ -35,7 +34,7 @@ custom_button = {
 	potential = { has_country_flag = anbi_AB1_food_panel_open }
 	trigger = { always = yes }
 	effect = {
-		hidden_effect = { clr_country_flag = anbi_AB1_food_panel_open }
+		anbi_AB1_menu_switch_food_close_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_close_tt
 }
@@ -51,6 +50,43 @@ custom_text_box = {
 }
 custom_text_box = {
 	name = anbi_AB1_food_menu_text
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = anbi_AB1_food_menu_note_title
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = anbi_AB1_food_menu_list_title
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = anbi_AB1_food_menu_legend_title
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = anbi_AB1_food_menu_legend_g
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = anbi_AB1_food_menu_legend_e
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = anbi_AB1_food_menu_legend_t
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = anbi_AB1_food_menu_progress_title
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = anbi_AB1_food_menu_upcount_text
+	potential = { always = yes }
+}
+custom_text_box = {
+	name = anbi_AB1_food_menu_footer
 	potential = { always = yes }
 }
 
@@ -76,15 +112,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_orcs_a_upup }
 	}
 	trigger = {
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_orcs_a_upup
-		}
+		anbi_AB1_food_action_orcs_a_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = orcs_a }
+		anbi_AB1_food_action_orcs_a_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -125,15 +156,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_orcs_b_upup }
 	}
 	trigger = {
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_orcs_b_upup
-		}
+		anbi_AB1_food_action_orcs_b_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = orcs_b }
+		anbi_AB1_food_action_orcs_b_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -174,15 +200,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_orcs_c_upup }
 	}
 	trigger = {
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_orcs_c_upup
-		}
+		anbi_AB1_food_action_orcs_c_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = orcs_c }
+		anbi_AB1_food_action_orcs_c_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -223,20 +244,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_goblin_a_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_goblin_a
-			has_global_flag = eat_goblin_a_up
-			has_global_flag = eat_goblin_a_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_goblin_a_upup
-		}
+		anbi_AB1_food_action_goblin_a_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = goblin_a }
+		anbi_AB1_food_action_goblin_a_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -277,20 +288,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_greenskin_liver_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_greenskin_liver
-			has_global_flag = eat_greenskin_liver_up
-			has_global_flag = eat_greenskin_liver_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_greenskin_liver_upup
-		}
+		anbi_AB1_food_action_greenskin_liver_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = greenskin_liver }
+		anbi_AB1_food_action_greenskin_liver_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -331,20 +332,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_troll_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_troll
-			has_global_flag = eat_troll_up
-			has_global_flag = eat_troll_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_troll_upup
-		}
+		anbi_AB1_food_action_troll_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = troll }
+		anbi_AB1_food_action_troll_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -385,20 +376,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_ogre_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_ogre
-			has_global_flag = eat_ogre_up
-			has_global_flag = eat_ogre_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_ogre_upup
-		}
+		anbi_AB1_food_action_ogre_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = ogre }
+		anbi_AB1_food_action_ogre_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -439,20 +420,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_centaur_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_centaur
-			has_global_flag = eat_centaur_up
-			has_global_flag = eat_centaur_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_centaur_upup
-		}
+		anbi_AB1_food_action_centaur_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = centaur }
+		anbi_AB1_food_action_centaur_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -493,20 +464,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_xianling_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_xianling
-			has_global_flag = eat_xianling_up
-			has_global_flag = eat_xianling_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_xianling_upup
-		}
+		anbi_AB1_food_action_xianling_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = xianling }
+		anbi_AB1_food_action_xianling_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -547,20 +508,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_khet_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_khet
-			has_global_flag = eat_khet_up
-			has_global_flag = eat_khet_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_khet_upup
-		}
+		anbi_AB1_food_action_khet_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = khet }
+		anbi_AB1_food_action_khet_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -601,20 +552,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_evil_elven_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_evil_elven
-			has_global_flag = eat_evil_elven_up
-			has_global_flag = eat_evil_elven_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_evil_elven_upup
-		}
+		anbi_AB1_food_action_evil_elven_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = evil_elven }
+		anbi_AB1_food_action_evil_elven_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -655,20 +596,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_kobold_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_kobold
-			has_global_flag = eat_kobold_up
-			has_global_flag = eat_kobold_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_kobold_upup
-		}
+		anbi_AB1_food_action_kobold_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = kobold }
+		anbi_AB1_food_action_kobold_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -709,20 +640,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_harpy_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_harpy
-			has_global_flag = eat_harpy_up
-			has_global_flag = eat_harpy_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_harpy_upup
-		}
+		anbi_AB1_food_action_harpy_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = harpy }
+		anbi_AB1_food_action_harpy_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }
@@ -763,20 +684,10 @@ custom_button = {
 		NOT = { has_global_flag = eat_gnollish_upup }
 	}
 	trigger = {
-		OR = {
-			has_global_flag = eat_gnollish
-			has_global_flag = eat_gnollish_up
-			has_global_flag = eat_gnollish_upup
-		}
-		check_variable = { FoodResearchV > 0.5 }
-		# 与原 anbi_ab1_the_food_cook 一致：NOT { A B } = 非（两者同时成立）
-		NOT = {
-			has_estate_privilege = estate_eat_all_monster
-			has_global_flag = eat_gnollish_upup
-		}
+		anbi_AB1_food_action_gnollish_cook_available = yes
 	}
 	effect = {
-		anbi_ab1_the_food_cook = { food = gnollish }
+		anbi_AB1_food_action_gnollish_cook_effect = yes
 	}
 	tooltip = anbi_AB1_food_menu_upgrade_tt
 }

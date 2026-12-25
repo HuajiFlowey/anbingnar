@@ -1,0 +1,510 @@
+# 血卡 AB1 菜单动态计数（只读现有旗；不改任何效果 / 触发器）
+# 怪物料理至臻数：全局旗 eat_<食材>_upup 共 14 个
+defined_text = {
+	name = AnbiAB1FoodUpcount
+	random = no
+	text = {
+		localisation_key = anbi_AB1_count_14
+		trigger = {
+			calc_true_if = {
+				amount = 14
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_13
+		trigger = {
+			calc_true_if = {
+				amount = 13
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_12
+		trigger = {
+			calc_true_if = {
+				amount = 12
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_11
+		trigger = {
+			calc_true_if = {
+				amount = 11
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_10
+		trigger = {
+			calc_true_if = {
+				amount = 10
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_9
+		trigger = {
+			calc_true_if = {
+				amount = 9
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_8
+		trigger = {
+			calc_true_if = {
+				amount = 8
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_7
+		trigger = {
+			calc_true_if = {
+				amount = 7
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_6
+		trigger = {
+			calc_true_if = {
+				amount = 6
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_5
+		trigger = {
+			calc_true_if = {
+				amount = 5
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_4
+		trigger = {
+			calc_true_if = {
+				amount = 4
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_3
+		trigger = {
+			calc_true_if = {
+				amount = 3
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_2
+		trigger = {
+			calc_true_if = {
+				amount = 2
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_1
+		trigger = {
+			calc_true_if = {
+				amount = 1
+				has_global_flag = eat_orcs_a_upup
+				has_global_flag = eat_orcs_b_upup
+				has_global_flag = eat_orcs_c_upup
+				has_global_flag = eat_goblin_a_upup
+				has_global_flag = eat_greenskin_liver_upup
+				has_global_flag = eat_harpy_upup
+				has_global_flag = eat_troll_upup
+				has_global_flag = eat_ogre_upup
+				has_global_flag = eat_centaur_upup
+				has_global_flag = eat_xianling_upup
+				has_global_flag = eat_khet_upup
+				has_global_flag = eat_evil_elven_upup
+				has_global_flag = eat_kobold_upup
+				has_global_flag = eat_gnollish_upup
+			}
+		}
+	}
+	# 兜底：总数不足 1 时显示 0
+	text = {
+		localisation_key = anbi_AB1_count_0
+		trigger = { always = yes }
+	}
+}
+
+# 埃斯坎已完成计划数：国家旗 anbi_escanni_<计划>_complete 共 10 个
+defined_text = {
+	name = AnbiAB1EscanDoneCount
+	random = no
+	text = {
+		localisation_key = anbi_AB1_count_10
+		trigger = {
+			calc_true_if = {
+				amount = 10
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_9
+		trigger = {
+			calc_true_if = {
+				amount = 9
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_8
+		trigger = {
+			calc_true_if = {
+				amount = 8
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_7
+		trigger = {
+			calc_true_if = {
+				amount = 7
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_6
+		trigger = {
+			calc_true_if = {
+				amount = 6
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_5
+		trigger = {
+			calc_true_if = {
+				amount = 5
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_4
+		trigger = {
+			calc_true_if = {
+				amount = 4
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_3
+		trigger = {
+			calc_true_if = {
+				amount = 3
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_2
+		trigger = {
+			calc_true_if = {
+				amount = 2
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+	}
+	text = {
+		localisation_key = anbi_AB1_count_1
+		trigger = {
+			calc_true_if = {
+				amount = 1
+				has_country_flag = anbi_escanni_one_culture_complete
+				has_country_flag = anbi_escanni_river_transport_complete
+				has_country_flag = anbi_escanni_great_city_complete
+				has_country_flag = anbi_escanni_great_city_2_complete
+				has_country_flag = anbi_escanni_great_city_3_complete
+				has_country_flag = anbi_escanni_field_complete
+				has_country_flag = anbi_escanni_research_complete
+				has_country_flag = anbi_escanni_launch_prepare_complete
+				has_country_flag = anbi_escanni_rocket_complete
+				has_country_flag = anbi_escanni_one_lang_complete
+			}
+		}
+	}
+	# 兜底：总数不足 1 时显示 0
+	text = {
+		localisation_key = anbi_AB1_count_0
+		trigger = { always = yes }
+	}
+}

@@ -21,7 +21,7 @@ custom_button = {
 	}
 	trigger = { always = yes }
 	effect = {
-		hidden_effect = { anbi_AB3_shipgirl_menu_open = yes }
+		anbi_AB3_menu_switch_open_effect = yes
 	}
 	tooltip = anbi_merfolk_menu_tab_tt
 }
@@ -31,7 +31,7 @@ custom_button = {
 	potential = { has_country_flag = anbi_AB3_shipgirl_panel_open }
 	trigger = { always = yes }
 	effect = {
-		hidden_effect = { anbi_AB3_shipgirl_menu_close = yes }
+		anbi_AB3_menu_switch_close_effect = yes
 	}
 	tooltip = anbi_merfolk_menu_close_tt
 }
@@ -169,10 +169,10 @@ custom_button = {
 		NOT = { has_country_modifier = anbi_merfolk_shipgirls_tech_investment_buff }
 	}
 	trigger = {
-		NOT = { has_country_modifier = anbi_merfolk_shipgirls_tech_investment_buff }
+		anbi_AB3_shipgirl_action_tech_available = yes
 	}
 	effect = {
-		anbi_AB3_shipgirl_invest_tech = yes
+		anbi_AB3_shipgirl_action_tech_effect = yes
 	}
 	tooltip = anbi_merfolk_btn_tech_tt
 }
@@ -203,11 +203,10 @@ custom_button = {
 		NOT = { num_of_loans = 10 }
 	}
 	trigger = {
-		treasury = 0
-		NOT = { num_of_loans = 10 }
+		anbi_AB3_shipgirl_action_cash_available = yes
 	}
 	effect = {
-		anbi_AB3_shipgirl_invest_cash = yes
+		anbi_AB3_shipgirl_action_cash_effect = yes
 	}
 	tooltip = anbi_merfolk_btn_cash_tt
 }
@@ -243,11 +242,10 @@ custom_button = {
 		sailors = 10000
 	}
 	trigger = {
-		manpower = 10
-		sailors = 10000
+		anbi_AB3_shipgirl_action_sailors_available = yes
 	}
 	effect = {
-		anbi_AB3_shipgirl_invest_sailors = yes
+		anbi_AB3_shipgirl_action_sailors_effect = yes
 	}
 	tooltip = anbi_merfolk_btn_sailors_tt
 }
@@ -284,12 +282,10 @@ custom_button = {
 		mil_power = 0
 	}
 	trigger = {
-		adm_power = 0
-		dip_power = 0
-		mil_power = 0
+		anbi_AB3_shipgirl_action_power_available = yes
 	}
 	effect = {
-		anbi_AB3_shipgirl_invest_power = yes
+		anbi_AB3_shipgirl_action_power_effect = yes
 	}
 	tooltip = anbi_merfolk_btn_power_tt
 }

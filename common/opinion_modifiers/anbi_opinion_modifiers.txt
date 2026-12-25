@@ -15,3 +15,9 @@ is_anbi_kuhai_republican_subject_state_overlord = {
 is_anbi_kuhai_republican_subject_state_subject = {
 	opinion = 25
 }
+anbi_daxugo_fanwang_overlord = {
+	opinion = 50
+}
+anbi_daxugo_fanwang_subject = {
+	opinion = 50
+}

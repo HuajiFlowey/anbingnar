@@ -1,0 +1,765 @@
+anbi_Vault_15_1 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		always = no
+	}
+
+	anbi_refuge_understand_the_situation = {
+		icon = mission_junnagadh_fort
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_how_is_this_possible = {
+		required_missions = { anbi_refuge_surface_conquest anbi_refuge_deep_exploration anbi_refuge_submit_or_raid anbi_refuge_subsidize_or_conquer }
+		icon = mission_destroyed_city
+		position = 4
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_crisis_over = {
+		required_missions = { anbi_refuge_how_is_this_possible }
+		icon = mission_book_of_royal_degrees
+		position = 6
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_internal_stability = {
+		required_missions = { anbi_refuge_crisis_over }
+		icon = mission_central_asian_steppes
+		position = 7
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_loneliness = {
+		required_missions = { anbi_refuge_internal_stability anbi_refuge_into_moduk anbi_refuge_blue_megalomaniac anbi_refuge_nation_of_madmen }
+		icon = mission_moon_moon
+		position = 8
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_royal_turmoil = {
+		required_missions = {
+			anbi_refuge_loneliness
+			anbi_refuge_support_new_empire
+		}
+		icon = mission_apostolic_kingdom
+		position = 10
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_escalating_situation = {
+		required_missions = {
+			anbi_refuge_royal_turmoil
+			anbi_refuge_dukan_supporters
+		}
+		icon = mission_burning_man
+		position = 11
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_calm_again = {
+		required_missions = {
+			anbi_refuge_show_true_colors
+			anbi_refuge_rift_in_foundation
+			anbi_refuge_escalating_situation
+		}
+		icon = mission_al_andalus
+		position = 12
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_within_our_means = {
+		required_missions = {
+			anbi_refuge_calm_again
+		}
+		icon = mission_colonize_panama
+		position = 13
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_justify_military_power = {
+		required_missions = {
+			anbi_refuge_territorial_negotiation
+			anbi_refuge_within_our_means
+			anbi_refuge_win_hearts
+		}
+		icon = mission_cossack_cavalry
+		position = 14
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_reclaim_territory = {
+		required_missions = {
+			anbi_refuge_justify_military_power
+			anbi_refuge_enter_amadia
+			anbi_refuge_secure_borders
+			anbi_refuge_recruit_exiles
+		}
+		icon = mission_fortify_rajputana
+		position = 17
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_public_enemy = {
+		icon = mission_dismantle_hre
+		position = 20
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+}
+anbi_Vault_15_2 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		always = no
+	}
+
+	anbi_refuge_surface_conquest = {
+		required_missions = { anbi_refuge_foundation_first }
+		icon = mission_central_asian_steppes
+		position = 3
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_rangers_founded = {
+		required_missions = { anbi_refuge_crisis_over }
+		icon = mission_desert_rider
+		position = 7
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_fresh_blood = {
+		required_missions = { anbi_refuge_rangers_founded anbi_refuge_into_moduk }
+		icon = mission_aztec_city_alliance
+		position = 8
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_white_flower = {
+		required_missions = {
+			anbi_refuge_royal_turmoil
+		}
+		icon = mission_knight
+		position = 11
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_opportunity_to_rebuild = {
+		required_missions = {
+			anbi_refuge_fresh_blood
+		}
+		icon = mission_comet_star_animated
+		position = 13
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_unexpected_aid = {
+		required_missions = {
+			anbi_refuge_opportunity_to_rebuild
+			anbi_refuge_within_our_means
+		}
+		icon = mission_bridge_the_heresy
+		position = 14
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_good_news = {
+		required_missions = {
+			anbi_refuge_unexpected_aid
+			anbi_refuge_enter_amadia
+		}
+		icon = mission_city_of_the_world's_desire
+		position = 17
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_infiltrate_and_corrupt = {
+		required_missions = {
+			anbi_refuge_good_news
+		}
+		icon = mission_anbi_merfolk_ship_girls
+		position = 21
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+}
+anbi_Vault_15_3 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		always = no
+	}
+
+	anbi_refuge_foundation_first = {
+		required_missions = { anbi_refuge_understand_the_situation }
+		icon = mission_ne_longhouses
+		position = 2
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_deep_exploration = {
+		required_missions = { anbi_refuge_foundation_first }
+		icon = mission_anbi_merfolk_city
+		position = 3
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_foundation_first_v15_3 = {
+		icon = mission_junnagadh_fort
+		position = 4
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_into_moduk = {
+		required_missions = { anbi_refuge_crisis_over }
+		icon = mission_junnagadh_fort
+		position = 7
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_tech_recovery = {
+		required_missions = {
+			anbi_refuge_internal_stability
+		}
+		icon = mission_court_education
+		position = 8
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_support_new_empire = {
+		required_missions = {
+			anbi_refuge_loneliness
+		}
+		icon = mission_establish_mint_towns
+		position = 9
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_rift_in_foundation = {
+		required_missions = {
+			anbi_refuge_royal_turmoil
+		}
+		icon = mission_conquer_tver
+		position = 11
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_territorial_negotiation = {
+		required_missions = {
+			anbi_refuge_calm_again
+		}
+		icon = mission_colonize_louisiana
+		position = 13
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_lost_kin_visit = {
+		required_missions = {
+			anbi_refuge_territorial_negotiation
+		}
+		icon = mission_conquer_benin
+		position = 14
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_punish_outlaws = {
+		required_missions = {
+			anbi_refuge_lost_kin_visit
+			anbi_refuge_justify_military_power
+		}
+		icon = mission_aelnar
+		position = 15
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_enter_amadia = {
+		required_missions = {
+			anbi_refuge_punish_outlaws
+		}
+		icon = mission_flamemarked_gnoll_auxilaries
+		position = 16
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+}
+anbi_Vault_15_4 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		always = no
+	}
+
+	anbi_refuge_subsidize_or_conquer = {
+		required_missions = { anbi_refuge_reach_out }
+		icon = mission_african_gold
+		position = 3
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+	anbi_refuge_deep_exploration_v15_4 = {
+		icon = mission_african_gold
+		position = 4
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_nation_of_madmen = {
+		required_missions = { anbi_refuge_crisis_over }
+		icon = mission_burning_man
+		position = 7
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_imperial_legitimacy = {
+		required_missions = { anbi_refuge_blue_megalomaniac anbi_refuge_nation_of_madmen }
+		icon = mission_fall_of_third_rome
+		position = 8
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_dukan_supporters = {
+		required_missions = {
+			anbi_refuge_imperial_legitimacy
+		}
+		icon = mission_burning_castle
+		position = 10
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_deal_with_colonists = {
+		required_missions = {
+			anbi_refuge_calm_again
+		}
+		icon = mission_dapper_goblin
+		position = 13
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_trade_negotiation = {
+		required_missions = {
+			anbi_refuge_deal_with_colonists
+		}
+		icon = mission_dominate_persian_gulf
+		position = 15
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_recruit_exiles = {
+		required_missions = {
+			anbi_refuge_trade_negotiation
+		}
+		icon = mission_guns_of_urban
+		position = 16
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_wartime_aid = {
+		required_missions = {
+			anbi_refuge_recruit_exiles
+			anbi_refuge_secure_borders
+		}
+		icon = mission_bozi_bojovnici
+		position = 17
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_lost_underground = {
+		required_missions = {
+			anbi_refuge_public_enemy
+		}
+		icon = mission_alone_in_the_forest
+		position = 21
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+
+	anbi_refuge_autobiography = {
+		required_missions = {
+			anbi_refuge_lost_underground
+		}
+		icon = mission_forest_pilgrim
+		position = 22
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+}
+anbi_Vault_15_5 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		always = no
+	}
+
+	anbi_refuge_reach_out = {
+		required_missions = { anbi_refuge_understand_the_situation }
+		icon = mission_the_grand_trunk_road_dlh
+		position = 2
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+	anbi_refuge_submit_or_raid = {
+		required_missions = { anbi_refuge_reach_out }
+		icon = mission_diplomatic_relation
+		position = 3
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+	anbi_refuge_subsidize_or_conquer_v15_5 = {
+		icon = mission_the_grand_trunk_road_dlh
+		position = 4
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+	anbi_refuge_surface_conquest_v15_5 = {
+		icon = mission_the_grand_trunk_road_dlh
+		position = 5
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+	anbi_refuge_blue_megalomaniac = {
+		required_missions = { anbi_refuge_crisis_over }
+		icon = mission_caribbean_cn
+		position = 7
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+	anbi_refuge_show_true_colors = {
+		required_missions = {
+			anbi_refuge_dukan_supporters
+		}
+		icon = mission_blademarches_2
+		position = 11
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+	anbi_refuge_win_hearts = {
+		required_missions = {
+			anbi_refuge_calm_again
+		}
+		icon = mission_conquer_assam
+		position = 13
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+	anbi_refuge_reinforce_foundation = {
+		required_missions = {
+			anbi_refuge_win_hearts
+			anbi_refuge_justify_military_power
+		}
+		icon = mission_develop_the_scandes
+		position = 15
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+	anbi_refuge_secure_borders = {
+		required_missions = {
+			anbi_refuge_reinforce_foundation
+		}
+		icon = mission_conquer_50_development
+		position = 16
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			always = no
+		}
+
+		effect = {  }
+	}
+}
