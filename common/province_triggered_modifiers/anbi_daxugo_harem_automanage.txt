@@ -9,19 +9,18 @@ anbi_daxugo_harem_automanage_global = {
 	trigger = {
 		owner = {
 			tag = Y98
-			has_reform = anbi_daxugo_harem_reform
 			has_reform = anbi_daxugo_pleasure_reform
 			NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock }
-			NOT = { anbi_daxugo_romance_active = yes } #感情线期间冻结托管
+			NOT = { anbi_harem_romance_active = yes } #感情线期间冻结托管
 			OR = {
-				anbi_daxugo_harem_auto_yanshen_any = yes
-				anbi_daxugo_harem_auto_kai_any = yes
-				anbi_daxugo_harem_auto_tanxiang_any = yes
-				anbi_daxugo_harem_auto_jinan_any = yes
-				anbi_daxugo_harem_auto_rahen_any = yes
-				anbi_daxugo_harem_auto_harimari_any = yes
-				anbi_daxugo_harem_auto_khet_any = yes
-				anbi_daxugo_harem_auto_burwar_any = yes
+				anbi_harem_auto_yanshen_any = yes
+				anbi_harem_auto_kai_any = yes
+				anbi_harem_auto_tanxiang_any = yes
+				anbi_harem_auto_jinan_any = yes
+				anbi_harem_auto_rahen_any = yes
+				anbi_harem_auto_harimari_any = yes
+				anbi_harem_auto_khet_any = yes
+				anbi_harem_auto_burwar_any = yes
 			}
 		}
 	}

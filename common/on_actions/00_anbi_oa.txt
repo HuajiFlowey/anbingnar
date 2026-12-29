@@ -152,7 +152,7 @@ on_yearly_pulse = {
 				check_variable = { which = anbi_daxugo_yanshen_pulse_counter value = 3 }
 			}
 			change_variable = { which = anbi_daxugo_yanshen_pulse_counter value = -3 }
-			anbi_daxugo_yanshen_pulse_effect = yes
+			anbi_harem_yanify_pulse = yes
 		}
 	}
 }

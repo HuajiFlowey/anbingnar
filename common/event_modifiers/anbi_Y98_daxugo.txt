@@ -13,7 +13,7 @@ anbi_faceless_queen_modifier = {
 	reinforce_cost_modifier = -0.2
 	province_warscore_cost = -0.2
 	core_creation = -0.1
-	monarch_lifespan = 2
+	monarch_lifespan = 1
 	ae_impact = 0.25
 }
 

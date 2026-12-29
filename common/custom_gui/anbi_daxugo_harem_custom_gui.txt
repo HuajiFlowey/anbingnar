@@ -38,7 +38,7 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 	}
 	effect = {
 		hidden_effect = {
@@ -55,7 +55,7 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 	}
 	effect = {
 		hidden_effect = {
@@ -72,7 +72,7 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 	}
 	effect = {
 		hidden_effect = {
@@ -89,7 +89,7 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
-		hidden_trigger = { NOT = { anbi_daxugo_romance_active = yes } }
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 	}
 	effect = {
 		hidden_effect = {
@@ -106,13 +106,14 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	} 
 	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 	}
 	effect = {
 		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 1 } }
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_yanshen_ct
-		anbi_daxugo_harem_menu_palace_focus = yes
-		anbi_daxugo_harem_menu_palace_select = yes
+		anbi_harem_palace_focus = yes
+		anbi_harem_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_yanshen_tooltip
 }
@@ -123,16 +124,17 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_huagai_palace
 		}
 	}
 	effect = {
 		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 2 } }
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_kai_ct
-		anbi_daxugo_harem_menu_palace_focus = yes
-		anbi_daxugo_harem_menu_palace_select = yes
+		anbi_harem_palace_focus = yes
+		anbi_harem_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_kai_tooltip
 }
@@ -143,16 +145,17 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_tanxiang_palace
 		}
 	}
 	effect = {
 		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 3 } }
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_tanxiang_ct
-		anbi_daxugo_harem_menu_palace_focus = yes
-		anbi_daxugo_harem_menu_palace_select = yes
+		anbi_harem_palace_focus = yes
+		anbi_harem_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_tanxiang_tooltip
 }
@@ -163,16 +166,17 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_southest_palace
 		}
 	}
 	effect = {
 		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 4 } }
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_jinan_ct
-		anbi_daxugo_harem_menu_palace_focus = yes
-		anbi_daxugo_harem_menu_palace_select = yes
+		anbi_harem_palace_focus = yes
+		anbi_harem_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_jinan_tooltip
 }
@@ -183,16 +187,17 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_rahen_palace
 		}
 	}
 	effect = {
 		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 5 } }
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_rahen_ct
-		anbi_daxugo_harem_menu_palace_focus = yes
-		anbi_daxugo_harem_menu_palace_select = yes
+		anbi_harem_palace_focus = yes
+		anbi_harem_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_rahen_tooltip
 }
@@ -203,16 +208,17 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_harimari_palace
 		}
 	}
 	effect = {
 		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 6 } }
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_harimari_ct
-		anbi_daxugo_harem_menu_palace_focus = yes
-		anbi_daxugo_harem_menu_palace_select = yes
+		anbi_harem_palace_focus = yes
+		anbi_harem_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_harimari_tooltip
 }
@@ -223,16 +229,17 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_great_mage_palace
 		}
 	}
 	effect = {
 		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 7 } }
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_khet_ct
-		anbi_daxugo_harem_menu_palace_focus = yes
-		anbi_daxugo_harem_menu_palace_select = yes
+		anbi_harem_palace_focus = yes
+		anbi_harem_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_khet_tooltip
 }
@@ -243,16 +250,17 @@ custom_button = {
 		has_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
 	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
 		4871 = {
 			has_province_modifier = Y98_bulwar_palace
 		}
 	}
 	effect = {
 		hidden_effect = { set_variable = { which = anbi_daxugo_harem_menu_selected value = 8 } }
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		custom_tooltip = anbi_daxugo_harem_menu_palace_switch_burwar_ct
-		anbi_daxugo_harem_menu_palace_focus = yes
-		anbi_daxugo_harem_menu_palace_select = yes
+		anbi_harem_palace_focus = yes
+		anbi_harem_palace_select = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_burwar_tooltip
 }
@@ -267,10 +275,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		NOT = { has_country_flag = anbi_daxugo_harem_yanshen_marriage_1_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_1_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -284,7 +294,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		has_country_flag = anbi_daxugo_harem_yanshen_marriage_1_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_yanshen_marriage_1_automanaged
 	}
@@ -300,10 +312,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		NOT = { has_country_flag = anbi_daxugo_harem_yanshen_marriage_2_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_2_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -317,7 +331,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		has_country_flag = anbi_daxugo_harem_yanshen_marriage_2_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_yanshen_marriage_2_automanaged
 	}
@@ -333,10 +349,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		NOT = { has_country_flag = anbi_daxugo_harem_yanshen_marriage_3_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_3_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -350,7 +368,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		has_country_flag = anbi_daxugo_harem_yanshen_marriage_3_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_yanshen_marriage_3_automanaged
 	}
@@ -366,10 +386,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		NOT = { has_country_flag = anbi_daxugo_harem_yanshen_marriage_4_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_4_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -383,7 +405,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		has_country_flag = anbi_daxugo_harem_yanshen_marriage_4_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_yanshen_marriage_4_automanaged
 	}
@@ -399,10 +423,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		NOT = { has_country_flag = anbi_daxugo_harem_yanshen_marriage_5_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_5_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -416,7 +442,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		has_country_flag = anbi_daxugo_harem_yanshen_marriage_5_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_yanshen_marriage_5_automanaged
 	}
@@ -432,10 +460,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		NOT = { has_country_flag = anbi_daxugo_harem_yanshen_marriage_6_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_6_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -449,7 +479,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		has_country_flag = anbi_daxugo_harem_yanshen_marriage_6_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_yanshen_marriage_6_automanaged
 	}
@@ -465,10 +497,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		NOT = { has_country_flag = anbi_daxugo_harem_yanshen_marriage_7_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_7_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -482,7 +516,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		has_country_flag = anbi_daxugo_harem_yanshen_marriage_7_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_yanshen_marriage_7_automanaged
 	}
@@ -498,10 +534,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		NOT = { has_country_flag = anbi_daxugo_harem_yanshen_marriage_8_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_yanshen_marriage_8_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -515,7 +553,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 }
 		has_country_flag = anbi_daxugo_harem_yanshen_marriage_8_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_yanshen_marriage_8_automanaged
 	}
@@ -531,10 +571,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		NOT = { has_country_flag = anbi_daxugo_harem_kai_marriage_1_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_1_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -548,7 +590,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		has_country_flag = anbi_daxugo_harem_kai_marriage_1_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_kai_marriage_1_automanaged
 	}
@@ -564,10 +608,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		NOT = { has_country_flag = anbi_daxugo_harem_kai_marriage_2_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_2_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -581,7 +627,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		has_country_flag = anbi_daxugo_harem_kai_marriage_2_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_kai_marriage_2_automanaged
 	}
@@ -597,10 +645,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		NOT = { has_country_flag = anbi_daxugo_harem_kai_marriage_3_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_3_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -614,7 +664,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		has_country_flag = anbi_daxugo_harem_kai_marriage_3_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_kai_marriage_3_automanaged
 	}
@@ -630,10 +682,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		NOT = { has_country_flag = anbi_daxugo_harem_kai_marriage_4_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_4_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -647,7 +701,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		has_country_flag = anbi_daxugo_harem_kai_marriage_4_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_kai_marriage_4_automanaged
 	}
@@ -663,10 +719,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		NOT = { has_country_flag = anbi_daxugo_harem_kai_marriage_5_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_5_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -680,7 +738,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		has_country_flag = anbi_daxugo_harem_kai_marriage_5_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_kai_marriage_5_automanaged
 	}
@@ -696,10 +756,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		NOT = { has_country_flag = anbi_daxugo_harem_kai_marriage_6_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_6_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -713,7 +775,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		has_country_flag = anbi_daxugo_harem_kai_marriage_6_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_kai_marriage_6_automanaged
 	}
@@ -729,10 +793,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		NOT = { has_country_flag = anbi_daxugo_harem_kai_marriage_7_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_7_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -746,7 +812,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		has_country_flag = anbi_daxugo_harem_kai_marriage_7_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_kai_marriage_7_automanaged
 	}
@@ -762,10 +830,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		NOT = { has_country_flag = anbi_daxugo_harem_kai_marriage_8_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_kai_marriage_8_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -779,7 +849,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 }
 		has_country_flag = anbi_daxugo_harem_kai_marriage_8_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_kai_marriage_8_automanaged
 	}
@@ -795,10 +867,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		NOT = { has_country_flag = anbi_daxugo_harem_tanxiang_marriage_1_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_1_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -812,7 +886,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_1_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_tanxiang_marriage_1_automanaged
 	}
@@ -828,10 +904,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		NOT = { has_country_flag = anbi_daxugo_harem_tanxiang_marriage_2_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_2_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -845,7 +923,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_2_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_tanxiang_marriage_2_automanaged
 	}
@@ -861,10 +941,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		NOT = { has_country_flag = anbi_daxugo_harem_tanxiang_marriage_3_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_3_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -878,7 +960,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_3_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_tanxiang_marriage_3_automanaged
 	}
@@ -894,10 +978,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		NOT = { has_country_flag = anbi_daxugo_harem_tanxiang_marriage_4_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_4_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -911,7 +997,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_4_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_tanxiang_marriage_4_automanaged
 	}
@@ -927,10 +1015,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		NOT = { has_country_flag = anbi_daxugo_harem_tanxiang_marriage_5_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_5_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -944,7 +1034,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_5_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_tanxiang_marriage_5_automanaged
 	}
@@ -960,10 +1052,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		NOT = { has_country_flag = anbi_daxugo_harem_tanxiang_marriage_6_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_6_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -977,7 +1071,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_6_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_tanxiang_marriage_6_automanaged
 	}
@@ -993,10 +1089,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		NOT = { has_country_flag = anbi_daxugo_harem_tanxiang_marriage_7_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_7_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1010,7 +1108,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_7_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_tanxiang_marriage_7_automanaged
 	}
@@ -1026,10 +1126,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		NOT = { has_country_flag = anbi_daxugo_harem_tanxiang_marriage_8_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_tanxiang_marriage_8_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1043,7 +1145,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 }
 		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_8_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_tanxiang_marriage_8_automanaged
 	}
@@ -1059,10 +1163,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		NOT = { has_country_flag = anbi_daxugo_harem_jinan_marriage_1_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_1_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1076,7 +1182,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		has_country_flag = anbi_daxugo_harem_jinan_marriage_1_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_jinan_marriage_1_automanaged
 	}
@@ -1092,10 +1200,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		NOT = { has_country_flag = anbi_daxugo_harem_jinan_marriage_2_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_2_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1109,7 +1219,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		has_country_flag = anbi_daxugo_harem_jinan_marriage_2_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_jinan_marriage_2_automanaged
 	}
@@ -1125,10 +1237,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		NOT = { has_country_flag = anbi_daxugo_harem_jinan_marriage_3_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_3_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1142,7 +1256,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		has_country_flag = anbi_daxugo_harem_jinan_marriage_3_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_jinan_marriage_3_automanaged
 	}
@@ -1158,10 +1274,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		NOT = { has_country_flag = anbi_daxugo_harem_jinan_marriage_4_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_4_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1175,7 +1293,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		has_country_flag = anbi_daxugo_harem_jinan_marriage_4_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_jinan_marriage_4_automanaged
 	}
@@ -1191,10 +1311,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		NOT = { has_country_flag = anbi_daxugo_harem_jinan_marriage_5_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_5_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1208,7 +1330,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		has_country_flag = anbi_daxugo_harem_jinan_marriage_5_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_jinan_marriage_5_automanaged
 	}
@@ -1224,10 +1348,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		NOT = { has_country_flag = anbi_daxugo_harem_jinan_marriage_6_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_6_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1241,7 +1367,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		has_country_flag = anbi_daxugo_harem_jinan_marriage_6_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_jinan_marriage_6_automanaged
 	}
@@ -1257,10 +1385,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		NOT = { has_country_flag = anbi_daxugo_harem_jinan_marriage_7_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_7_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1274,7 +1404,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		has_country_flag = anbi_daxugo_harem_jinan_marriage_7_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_jinan_marriage_7_automanaged
 	}
@@ -1290,10 +1422,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		NOT = { has_country_flag = anbi_daxugo_harem_jinan_marriage_8_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_jinan_marriage_8_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1307,7 +1441,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 }
 		has_country_flag = anbi_daxugo_harem_jinan_marriage_8_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_jinan_marriage_8_automanaged
 	}
@@ -1323,10 +1459,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		NOT = { has_country_flag = anbi_daxugo_harem_rahen_marriage_1_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_1_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1340,7 +1478,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		has_country_flag = anbi_daxugo_harem_rahen_marriage_1_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_rahen_marriage_1_automanaged
 	}
@@ -1356,10 +1496,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		NOT = { has_country_flag = anbi_daxugo_harem_rahen_marriage_2_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_2_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1373,7 +1515,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		has_country_flag = anbi_daxugo_harem_rahen_marriage_2_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_rahen_marriage_2_automanaged
 	}
@@ -1389,10 +1533,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		NOT = { has_country_flag = anbi_daxugo_harem_rahen_marriage_3_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_3_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1406,7 +1552,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		has_country_flag = anbi_daxugo_harem_rahen_marriage_3_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_rahen_marriage_3_automanaged
 	}
@@ -1422,10 +1570,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		NOT = { has_country_flag = anbi_daxugo_harem_rahen_marriage_4_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_4_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1439,7 +1589,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		has_country_flag = anbi_daxugo_harem_rahen_marriage_4_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_rahen_marriage_4_automanaged
 	}
@@ -1455,10 +1607,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		NOT = { has_country_flag = anbi_daxugo_harem_rahen_marriage_5_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_5_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1472,7 +1626,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		has_country_flag = anbi_daxugo_harem_rahen_marriage_5_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_rahen_marriage_5_automanaged
 	}
@@ -1488,10 +1644,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		NOT = { has_country_flag = anbi_daxugo_harem_rahen_marriage_6_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_6_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1505,7 +1663,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		has_country_flag = anbi_daxugo_harem_rahen_marriage_6_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_rahen_marriage_6_automanaged
 	}
@@ -1521,10 +1681,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		NOT = { has_country_flag = anbi_daxugo_harem_rahen_marriage_7_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_7_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1538,7 +1700,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		has_country_flag = anbi_daxugo_harem_rahen_marriage_7_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_rahen_marriage_7_automanaged
 	}
@@ -1554,10 +1718,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		NOT = { has_country_flag = anbi_daxugo_harem_rahen_marriage_8_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_rahen_marriage_8_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1571,7 +1737,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 }
 		has_country_flag = anbi_daxugo_harem_rahen_marriage_8_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_rahen_marriage_8_automanaged
 	}
@@ -1587,10 +1755,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		NOT = { has_country_flag = anbi_daxugo_harem_harimari_marriage_1_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_1_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1604,7 +1774,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		has_country_flag = anbi_daxugo_harem_harimari_marriage_1_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_harimari_marriage_1_automanaged
 	}
@@ -1620,10 +1792,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		NOT = { has_country_flag = anbi_daxugo_harem_harimari_marriage_2_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_2_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1637,7 +1811,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		has_country_flag = anbi_daxugo_harem_harimari_marriage_2_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_harimari_marriage_2_automanaged
 	}
@@ -1653,10 +1829,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		NOT = { has_country_flag = anbi_daxugo_harem_harimari_marriage_3_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_3_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1670,7 +1848,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		has_country_flag = anbi_daxugo_harem_harimari_marriage_3_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_harimari_marriage_3_automanaged
 	}
@@ -1686,10 +1866,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		NOT = { has_country_flag = anbi_daxugo_harem_harimari_marriage_4_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_4_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1703,7 +1885,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		has_country_flag = anbi_daxugo_harem_harimari_marriage_4_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_harimari_marriage_4_automanaged
 	}
@@ -1719,10 +1903,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		NOT = { has_country_flag = anbi_daxugo_harem_harimari_marriage_5_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_5_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1736,7 +1922,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		has_country_flag = anbi_daxugo_harem_harimari_marriage_5_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_harimari_marriage_5_automanaged
 	}
@@ -1752,10 +1940,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		NOT = { has_country_flag = anbi_daxugo_harem_harimari_marriage_6_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_6_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1769,7 +1959,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		has_country_flag = anbi_daxugo_harem_harimari_marriage_6_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_harimari_marriage_6_automanaged
 	}
@@ -1785,10 +1977,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		NOT = { has_country_flag = anbi_daxugo_harem_harimari_marriage_7_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_7_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1802,7 +1996,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		has_country_flag = anbi_daxugo_harem_harimari_marriage_7_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_harimari_marriage_7_automanaged
 	}
@@ -1818,10 +2014,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		NOT = { has_country_flag = anbi_daxugo_harem_harimari_marriage_8_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_harimari_marriage_8_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1835,7 +2033,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 }
 		has_country_flag = anbi_daxugo_harem_harimari_marriage_8_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_harimari_marriage_8_automanaged
 	}
@@ -1851,10 +2051,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		NOT = { has_country_flag = anbi_daxugo_harem_khet_marriage_1_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_1_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1868,7 +2070,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		has_country_flag = anbi_daxugo_harem_khet_marriage_1_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_khet_marriage_1_automanaged
 	}
@@ -1884,10 +2088,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		NOT = { has_country_flag = anbi_daxugo_harem_khet_marriage_2_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_2_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1901,7 +2107,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		has_country_flag = anbi_daxugo_harem_khet_marriage_2_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_khet_marriage_2_automanaged
 	}
@@ -1917,10 +2125,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		NOT = { has_country_flag = anbi_daxugo_harem_khet_marriage_3_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_3_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1934,7 +2144,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		has_country_flag = anbi_daxugo_harem_khet_marriage_3_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_khet_marriage_3_automanaged
 	}
@@ -1950,10 +2162,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		NOT = { has_country_flag = anbi_daxugo_harem_khet_marriage_4_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_4_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -1967,7 +2181,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		has_country_flag = anbi_daxugo_harem_khet_marriage_4_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_khet_marriage_4_automanaged
 	}
@@ -1983,10 +2199,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		NOT = { has_country_flag = anbi_daxugo_harem_khet_marriage_5_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_5_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2000,7 +2218,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		has_country_flag = anbi_daxugo_harem_khet_marriage_5_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_khet_marriage_5_automanaged
 	}
@@ -2016,10 +2236,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		NOT = { has_country_flag = anbi_daxugo_harem_khet_marriage_6_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_6_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2033,7 +2255,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		has_country_flag = anbi_daxugo_harem_khet_marriage_6_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_khet_marriage_6_automanaged
 	}
@@ -2049,10 +2273,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		NOT = { has_country_flag = anbi_daxugo_harem_khet_marriage_7_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_7_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2066,7 +2292,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		has_country_flag = anbi_daxugo_harem_khet_marriage_7_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_khet_marriage_7_automanaged
 	}
@@ -2082,10 +2310,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		NOT = { has_country_flag = anbi_daxugo_harem_khet_marriage_8_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_khet_marriage_8_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2099,7 +2329,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 }
 		has_country_flag = anbi_daxugo_harem_khet_marriage_8_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_khet_marriage_8_automanaged
 	}
@@ -2115,10 +2347,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		NOT = { has_country_flag = anbi_daxugo_harem_burwar_marriage_1_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_1_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2132,7 +2366,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		has_country_flag = anbi_daxugo_harem_burwar_marriage_1_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_burwar_marriage_1_automanaged
 	}
@@ -2148,10 +2384,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		NOT = { has_country_flag = anbi_daxugo_harem_burwar_marriage_2_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_2_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2165,7 +2403,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		has_country_flag = anbi_daxugo_harem_burwar_marriage_2_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_burwar_marriage_2_automanaged
 	}
@@ -2181,10 +2421,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		NOT = { has_country_flag = anbi_daxugo_harem_burwar_marriage_3_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_3_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2198,7 +2440,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		has_country_flag = anbi_daxugo_harem_burwar_marriage_3_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_burwar_marriage_3_automanaged
 	}
@@ -2214,10 +2458,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		NOT = { has_country_flag = anbi_daxugo_harem_burwar_marriage_4_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_4_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2231,7 +2477,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		has_country_flag = anbi_daxugo_harem_burwar_marriage_4_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_burwar_marriage_4_automanaged
 	}
@@ -2247,10 +2495,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		NOT = { has_country_flag = anbi_daxugo_harem_burwar_marriage_5_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_5_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2264,7 +2514,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		has_country_flag = anbi_daxugo_harem_burwar_marriage_5_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_burwar_marriage_5_automanaged
 	}
@@ -2280,10 +2532,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		NOT = { has_country_flag = anbi_daxugo_harem_burwar_marriage_6_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_6_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2297,7 +2551,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		has_country_flag = anbi_daxugo_harem_burwar_marriage_6_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_burwar_marriage_6_automanaged
 	}
@@ -2313,10 +2569,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		NOT = { has_country_flag = anbi_daxugo_harem_burwar_marriage_7_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_7_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2330,7 +2588,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		has_country_flag = anbi_daxugo_harem_burwar_marriage_7_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_burwar_marriage_7_automanaged
 	}
@@ -2346,10 +2606,12 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		NOT = { has_country_flag = anbi_daxugo_harem_burwar_marriage_8_automanaged }
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		set_country_flag = anbi_daxugo_harem_burwar_marriage_8_automanaged
-		anbi_daxugo_harem_menu_gear_start = yes
+		anbi_harem_gear_start = yes
 	}
 	tooltip = ANBI_DAXUGO_HAREM_gear_start_tooltip
 }
@@ -2363,7 +2625,9 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 }
 		has_country_flag = anbi_daxugo_harem_burwar_marriage_8_automanaged
 	}
-	trigger = {}
+	trigger = {
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+	}
 	effect = {
 		clr_country_flag = anbi_daxugo_harem_burwar_marriage_8_automanaged
 	}
@@ -2410,7 +2674,7 @@ custom_button = {
 		always = yes
 	}
 	effect = { 
-		hidden_effect = { anbi_harem_gal_setup = yes }
+		hidden_effect = { anbi_harem_setup = yes }
 		
 		set_country_flag = anbi_daxugo_harem_open_menu_cf
 	}
@@ -2427,10 +2691,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_1_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_1_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action_marriage_1 = { palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_1_yanshen_tooltip
 }
@@ -2444,10 +2709,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_2_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_2_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = marriage n = 2 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_2_yanshen_tooltip
 }
@@ -2461,10 +2727,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_3_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_3_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = marriage n = 3 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_3_yanshen_tooltip
 }
@@ -2478,10 +2745,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_4_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_4_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = marriage n = 4 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_4_yanshen_tooltip
 }
@@ -2495,10 +2763,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_5_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_5_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = marriage n = 5 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_5_yanshen_tooltip
 }
@@ -2512,10 +2781,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_6_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_6_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = marriage n = 6 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_6_yanshen_tooltip
 }
@@ -2529,10 +2799,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_7_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_7_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = marriage n = 7 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_7_yanshen_tooltip
 }
@@ -2546,10 +2817,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_8_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_8_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = marriage n = 8 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_8_yanshen_tooltip
 }
@@ -2562,10 +2834,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 2 } #stability=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_stability_1_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_stability_1_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_stability_action = { n = 1 }
+		anbi_harem_stability_action = { n = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_stability_1_tooltip
 }
@@ -2578,10 +2851,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 2 } #stability=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_stability_2_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_stability_2_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_stability_action = { n = 2 }
+		anbi_harem_stability_action = { n = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_stability_2_tooltip
 }
@@ -2594,10 +2868,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 2 } #stability=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_stability_3_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_stability_3_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_stability_action = { n = 3 }
+		anbi_harem_stability_action = { n = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_stability_3_tooltip
 }
@@ -2610,10 +2885,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 2 } #stability=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_stability_4_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_stability_4_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_stability_action = { n = 4 }
+		anbi_harem_stability_action = { n = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_stability_4_tooltip
 }
@@ -2626,10 +2902,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 2 } #stability=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_stability_5_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_stability_5_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_stability_action = { n = 5 }
+		anbi_harem_stability_action = { n = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_stability_5_tooltip
 }
@@ -2642,10 +2919,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 2 } #stability=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_stability_6_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_stability_6_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_stability_action = { n = 6 }
+		anbi_harem_stability_action = { n = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_stability_6_tooltip
 }
@@ -2658,10 +2936,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 2 } #stability=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_stability_7_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_stability_7_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_stability_action = { n = 7 }
+		anbi_harem_stability_action = { n = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_stability_7_tooltip
 }
@@ -2674,10 +2953,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 2 } #stability=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_stability_8_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_stability_8_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_stability_action = { n = 8 }
+		anbi_harem_stability_action = { n = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_stability_8_tooltip
 }
@@ -2691,10 +2971,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_1_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_1_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = building n = 1 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_1_yanshen_tooltip
 }
@@ -2708,10 +2989,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_2_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_2_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = building n = 2 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_2_yanshen_tooltip
 }
@@ -2725,10 +3007,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_3_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_3_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = building n = 3 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_3_yanshen_tooltip
 }
@@ -2742,10 +3025,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_4_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_4_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = building n = 4 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_4_yanshen_tooltip
 }
@@ -2759,10 +3043,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_5_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_5_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = building n = 5 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_5_yanshen_tooltip
 }
@@ -2776,10 +3061,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_6_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_6_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 6 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = building n = 6 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_6_yanshen_tooltip
 }
@@ -2793,10 +3079,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_7_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_7_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 7 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = building n = 7 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_7_yanshen_tooltip
 }
@@ -2810,10 +3097,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } #yanshen=1
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_8_yanshen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_8_yanshen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 8 palace = yanshen palace_value = 1 }
+		anbi_harem_palace_action = { kind = building n = 8 palace = yanshen palace_value = 1 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_8_yanshen_tooltip
 }
@@ -2827,10 +3115,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_1_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_1_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = kai palace_value = 2 }
+		anbi_harem_palace_action_marriage_1 = { palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_1_kai_tooltip
 }
@@ -2844,10 +3133,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_2_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_2_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = marriage n = 2 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_2_kai_tooltip
 }
@@ -2861,10 +3151,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_3_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_3_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = marriage n = 3 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_3_kai_tooltip
 }
@@ -2878,10 +3169,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_4_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_4_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = marriage n = 4 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_4_kai_tooltip
 }
@@ -2895,10 +3187,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_5_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_5_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = marriage n = 5 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_5_kai_tooltip
 }
@@ -2912,10 +3205,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_6_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_6_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = marriage n = 6 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_6_kai_tooltip
 }
@@ -2929,10 +3223,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_7_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_7_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = marriage n = 7 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_7_kai_tooltip
 }
@@ -2946,10 +3241,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_8_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_8_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = marriage n = 8 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_8_kai_tooltip
 }
@@ -2963,10 +3259,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_1_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_1_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = building n = 1 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_1_kai_tooltip
 }
@@ -2980,10 +3277,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_2_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_2_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = building n = 2 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_2_kai_tooltip
 }
@@ -2997,10 +3295,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_3_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_3_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = building n = 3 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_3_kai_tooltip
 }
@@ -3014,10 +3313,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_4_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_4_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = building n = 4 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_4_kai_tooltip
 }
@@ -3031,10 +3331,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 2 } #kai=2
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_5_kai_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_5_kai_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = kai palace_value = 2 }
+		anbi_harem_palace_action = { kind = building n = 5 palace = kai palace_value = 2 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_5_kai_tooltip
 }
@@ -3051,10 +3352,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_1_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_1_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action_marriage_1 = { palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_1_tanxiang_tooltip
 }
@@ -3068,10 +3370,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_2_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_2_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = marriage n = 2 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_2_tanxiang_tooltip
 }
@@ -3085,10 +3388,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_3_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_3_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = marriage n = 3 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_3_tanxiang_tooltip
 }
@@ -3102,10 +3406,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_4_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_4_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = marriage n = 4 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_4_tanxiang_tooltip
 }
@@ -3119,10 +3424,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_5_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_5_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = marriage n = 5 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_5_tanxiang_tooltip
 }
@@ -3136,10 +3442,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_6_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_6_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = marriage n = 6 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_6_tanxiang_tooltip
 }
@@ -3153,10 +3460,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_7_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_7_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = marriage n = 7 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_7_tanxiang_tooltip
 }
@@ -3170,10 +3478,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_8_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_8_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = marriage n = 8 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_8_tanxiang_tooltip
 }
@@ -3187,10 +3496,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_1_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_1_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = building n = 1 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_1_tanxiang_tooltip
 }
@@ -3204,10 +3514,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_2_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_2_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = building n = 2 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_2_tanxiang_tooltip
 }
@@ -3221,10 +3532,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_3_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_3_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = building n = 3 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_3_tanxiang_tooltip
 }
@@ -3238,10 +3550,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_4_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_4_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = building n = 4 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_4_tanxiang_tooltip
 }
@@ -3255,10 +3568,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_5_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_5_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = building n = 5 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_5_tanxiang_tooltip
 }
@@ -3272,10 +3586,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 3 } #tanxiang=3
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_6_tanxiang_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_6_tanxiang_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 6 palace = tanxiang palace_value = 3 }
+		anbi_harem_palace_action = { kind = building n = 6 palace = tanxiang palace_value = 3 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_6_tanxiang_tooltip
 }
@@ -3291,10 +3606,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_1_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_1_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = jinan palace_value = 4 }
+		anbi_harem_palace_action_marriage_1 = { palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_1_jinan_tooltip
 }
@@ -3308,10 +3624,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_2_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_2_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = marriage n = 2 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_2_jinan_tooltip
 }
@@ -3325,10 +3642,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_3_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_3_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = marriage n = 3 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_3_jinan_tooltip
 }
@@ -3342,10 +3660,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_4_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_4_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = marriage n = 4 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_4_jinan_tooltip
 }
@@ -3359,10 +3678,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_5_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_5_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = marriage n = 5 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_5_jinan_tooltip
 }
@@ -3376,10 +3696,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_6_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_6_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = marriage n = 6 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_6_jinan_tooltip
 }
@@ -3393,10 +3714,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_7_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_7_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = marriage n = 7 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_7_jinan_tooltip
 }
@@ -3410,10 +3732,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_8_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_8_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = marriage n = 8 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_8_jinan_tooltip
 }
@@ -3427,10 +3750,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_1_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_1_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = building n = 1 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_1_jinan_tooltip
 }
@@ -3444,10 +3768,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_2_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_2_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = building n = 2 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_2_jinan_tooltip
 }
@@ -3461,10 +3786,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_3_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_3_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = building n = 3 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_3_jinan_tooltip
 }
@@ -3478,10 +3804,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_4_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_4_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = building n = 4 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_4_jinan_tooltip
 }
@@ -3495,10 +3822,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 4 } #jinan=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_5_jinan_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_5_jinan_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = jinan palace_value = 4 }
+		anbi_harem_palace_action = { kind = building n = 5 palace = jinan palace_value = 4 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_5_jinan_tooltip
 }
@@ -3515,10 +3843,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_1_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_1_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = rahen palace_value = 5 }
+		anbi_harem_palace_action_marriage_1 = { palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_1_rahen_tooltip
 }
@@ -3532,10 +3861,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_2_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_2_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = marriage n = 2 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_2_rahen_tooltip
 }
@@ -3549,10 +3879,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_3_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_3_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = marriage n = 3 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_3_rahen_tooltip
 }
@@ -3566,10 +3897,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_4_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_4_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = marriage n = 4 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_4_rahen_tooltip
 }
@@ -3583,10 +3915,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_5_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_5_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = marriage n = 5 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_5_rahen_tooltip
 }
@@ -3600,10 +3933,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_6_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_6_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = marriage n = 6 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_6_rahen_tooltip
 }
@@ -3617,10 +3951,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_7_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_7_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = marriage n = 7 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_7_rahen_tooltip
 }
@@ -3634,10 +3969,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_8_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_8_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = marriage n = 8 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_8_rahen_tooltip
 }
@@ -3651,10 +3987,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_1_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_1_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = building n = 1 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_1_rahen_tooltip
 }
@@ -3668,10 +4005,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_2_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_2_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = building n = 2 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_2_rahen_tooltip
 }
@@ -3685,10 +4023,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_3_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_3_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = building n = 3 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_3_rahen_tooltip
 }
@@ -3702,10 +4041,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_4_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_4_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = building n = 4 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_4_rahen_tooltip
 }
@@ -3719,10 +4059,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_5_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_5_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = building n = 5 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_5_rahen_tooltip
 }
@@ -3736,10 +4077,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 5 } #rahen=5
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_6_rahen_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_6_rahen_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 6 palace = rahen palace_value = 5 }
+		anbi_harem_palace_action = { kind = building n = 6 palace = rahen palace_value = 5 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_6_rahen_tooltip
 }
@@ -3755,10 +4097,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_1_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_1_harimari_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = harimari palace_value = 6 }
+		anbi_harem_palace_action_marriage_1 = { palace = harimari palace_value = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_1_harimari_tooltip
 }
@@ -3772,10 +4115,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_2_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_2_harimari_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = harimari palace_value = 6 }
+		anbi_harem_palace_action = { kind = marriage n = 2 palace = harimari palace_value = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_2_harimari_tooltip
 }
@@ -3789,10 +4133,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_3_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_3_harimari_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = harimari palace_value = 6 }
+		anbi_harem_palace_action = { kind = marriage n = 3 palace = harimari palace_value = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_3_harimari_tooltip
 }
@@ -3806,10 +4151,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_4_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_4_harimari_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = harimari palace_value = 6 }
+		anbi_harem_palace_action = { kind = marriage n = 4 palace = harimari palace_value = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_4_harimari_tooltip
 }
@@ -3823,10 +4169,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_5_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_5_harimari_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = harimari palace_value = 6 }
+		anbi_harem_palace_action = { kind = marriage n = 5 palace = harimari palace_value = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_5_harimari_tooltip
 }
@@ -3840,7 +4187,8 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_6_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_6_harimari_ok = yes
 	}
 	effect = {
 		country_event = { id = anbi_daxugo.1000 }
@@ -3858,7 +4206,8 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_7_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_7_harimari_ok = yes
 	}
 	effect = {
 		country_event = { id = anbi_daxugo.1001 }
@@ -3876,7 +4225,8 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_8_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_8_harimari_ok = yes
 	}
 	effect = {
 		country_event = { id = anbi_daxugo.1002 }
@@ -3894,10 +4244,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_1_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_1_harimari_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = harimari palace_value = 6 }
+		anbi_harem_palace_action = { kind = building n = 1 palace = harimari palace_value = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_1_harimari_tooltip
 }
@@ -3911,10 +4262,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_2_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_2_harimari_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = harimari palace_value = 6 }
+		anbi_harem_palace_action = { kind = building n = 2 palace = harimari palace_value = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_2_harimari_tooltip
 }
@@ -3928,10 +4280,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_3_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_3_harimari_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = harimari palace_value = 6 }
+		anbi_harem_palace_action = { kind = building n = 3 palace = harimari palace_value = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_3_harimari_tooltip
 }
@@ -3945,10 +4298,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_4_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_4_harimari_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = harimari palace_value = 6 }
+		anbi_harem_palace_action = { kind = building n = 4 palace = harimari palace_value = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_4_harimari_tooltip
 }
@@ -3962,10 +4316,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 6 } #harimari=6
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_5_harimari_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_5_harimari_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = harimari palace_value = 6 }
+		anbi_harem_palace_action = { kind = building n = 5 palace = harimari palace_value = 6 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_5_harimari_tooltip
 }
@@ -3982,10 +4337,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_1_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_1_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = khet palace_value = 7 }
+		anbi_harem_palace_action_marriage_1 = { palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_1_khet_tooltip
 }
@@ -3999,10 +4355,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_2_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_2_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = marriage n = 2 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_2_khet_tooltip
 }
@@ -4016,10 +4373,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_3_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_3_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = marriage n = 3 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_3_khet_tooltip
 }
@@ -4033,10 +4391,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_4_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_4_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = marriage n = 4 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_4_khet_tooltip
 }
@@ -4050,10 +4409,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_5_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_5_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = marriage n = 5 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_5_khet_tooltip
 }
@@ -4067,10 +4427,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_6_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_6_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = marriage n = 6 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_6_khet_tooltip
 }
@@ -4084,10 +4445,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_7_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_7_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = marriage n = 7 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_7_khet_tooltip
 }
@@ -4101,10 +4463,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_8_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_8_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = marriage n = 8 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_8_khet_tooltip
 }
@@ -4118,10 +4481,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_1_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_1_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = building n = 1 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_1_khet_tooltip
 }
@@ -4135,10 +4499,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_2_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_2_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = building n = 2 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_2_khet_tooltip
 }
@@ -4152,10 +4517,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_3_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_3_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = building n = 3 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_3_khet_tooltip
 }
@@ -4169,10 +4535,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_4_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_4_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = building n = 4 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_4_khet_tooltip
 }
@@ -4186,10 +4553,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_5_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_5_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = building n = 5 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_5_khet_tooltip
 }
@@ -4203,10 +4571,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 7 } #khet=7
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_6_khet_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_6_khet_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 6 palace = khet palace_value = 7 }
+		anbi_harem_palace_action = { kind = building n = 6 palace = khet palace_value = 7 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_6_khet_tooltip
 }
@@ -4222,10 +4591,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_1_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_1_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action_marriage_1 = { palace = burwar palace_value = 8 }
+		anbi_harem_palace_action_marriage_1 = { palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_1_burwar_tooltip
 }
@@ -4239,10 +4609,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_2_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_2_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 2 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = marriage n = 2 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_2_burwar_tooltip
 }
@@ -4256,10 +4627,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_3_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_3_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 3 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = marriage n = 3 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_3_burwar_tooltip
 }
@@ -4273,10 +4645,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_4_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_4_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 4 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = marriage n = 4 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_4_burwar_tooltip
 }
@@ -4290,10 +4663,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_5_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_5_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 5 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = marriage n = 5 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_5_burwar_tooltip
 }
@@ -4307,10 +4681,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_6_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_6_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 6 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = marriage n = 6 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_6_burwar_tooltip
 }
@@ -4324,10 +4699,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_7_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_7_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 7 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = marriage n = 7 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_7_burwar_tooltip
 }
@@ -4341,10 +4717,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_marriage_8_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_marriage_8_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = marriage n = 8 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = marriage n = 8 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_marriage_8_burwar_tooltip
 }
@@ -4358,10 +4735,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_1_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_1_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 1 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = building n = 1 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_1_burwar_tooltip
 }
@@ -4375,10 +4753,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_2_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_2_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 2 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = building n = 2 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_2_burwar_tooltip
 }
@@ -4392,10 +4771,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_3_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_3_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 3 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = building n = 3 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_3_burwar_tooltip
 }
@@ -4409,10 +4789,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_4_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_4_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 4 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = building n = 4 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_4_burwar_tooltip
 }
@@ -4426,10 +4807,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_5_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_5_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 5 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = building n = 5 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_5_burwar_tooltip
 }
@@ -4443,10 +4825,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_6_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_6_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 6 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = building n = 6 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_6_burwar_tooltip
 }
@@ -4460,10 +4843,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 8 } #burwar=8
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_building_7_burwar_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_building_7_burwar_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_palace_action = { kind = building n = 7 palace = burwar palace_value = 8 }
+		anbi_harem_palace_action = { kind = building n = 7 palace = burwar palace_value = 8 }
 	}
 	tooltip = anbi_daxugo_harem_menu_action_building_7_burwar_tooltip
 }
@@ -4477,10 +4861,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_special_1_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_special_1_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_action_special_1 = yes
+		anbi_harem_act_special_1 = yes
 	}
 	tooltip = anbi_daxugo_harem_menu_action_special_1_tooltip
 }
@@ -4493,10 +4878,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_special_2_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_special_2_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_action_special_2 = yes
+		anbi_harem_act_special_2 = yes
 	}
 	tooltip = anbi_daxugo_harem_menu_action_special_2_tooltip
 }
@@ -4509,10 +4895,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_special_3_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_special_3_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_action_special_3 = yes
+		anbi_harem_act_special_3 = yes
 	}
 	tooltip = anbi_daxugo_harem_menu_action_special_3_tooltip
 }
@@ -4525,10 +4912,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_special_4_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_special_4_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_action_special_4 = yes
+		anbi_harem_act_special_4 = yes
 	}
 	tooltip = anbi_daxugo_harem_menu_action_special_4_tooltip
 }
@@ -4541,10 +4929,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_special_5_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_special_5_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_action_special_5 = yes
+		anbi_harem_act_special_5 = yes
 	}
 	tooltip = anbi_daxugo_harem_menu_action_special_5_tooltip
 }
@@ -4557,10 +4946,11 @@ custom_button = {
 		is_variable_equal = { which = anbi_daxugo_harem_menu_action_type value = 4 } #special=4
 	}
 	trigger = {
-		anbi_daxugo_harem_menu_action_special_6_available = yes
+		hidden_trigger = { NOT = { anbi_harem_romance_active = yes } }
+		anbi_harem_act_special_6_ok = yes
 	}
 	effect = {
-		anbi_daxugo_harem_menu_action_special_6 = yes
+		anbi_harem_act_special_6 = yes
 	}
 	tooltip = anbi_daxugo_harem_menu_action_special_6_tooltip
 }

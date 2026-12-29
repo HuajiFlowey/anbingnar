@@ -525,7 +525,70 @@ country_decisions = {
 		}
 		allow = { always = yes }
 		effect = {
-			anbi_daxugo_pleasure_add = { VAL = 10000 }
+			anbi_harem_pleasure_add = { VAL = 10000 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ------------------------------------------------------------------------
+	# 13. 大徐：乌眸婚礼后宫锁回归（先复位感情线，再按试炼→婚礼调用顺序搭状态）
+	#     仅测试副本使用；可重复点击，会覆盖当前感情线状态并补改革与七座宫殿。
+	# ------------------------------------------------------------------------
+	anbi_console_harem_romance_lock_test = {
+		major = yes
+		potential = {
+			has_country_flag = anbi_console_enable
+			OR = { tag = Y91 tag = Y98 }
+		}
+		allow = { owns_core_province = 4871 }
+		effect = {
+			hidden_effect = {
+				anbi_harem_romance_end = yes
+				set_variable = { which = anbi_daxugo_harem_menu_selected value = 1 }
+				set_variable = { which = anbi_daxugo_harem_menu_action_type value = 1 }
+				if = {
+					limit = { NOT = { has_reform = anbi_daxugo_harem_reform } }
+					add_government_reform = anbi_daxugo_harem_reform
+				}
+				if = {
+					limit = { NOT = { has_reform = anbi_daxugo_pleasure_reform } }
+					add_government_reform = anbi_daxugo_pleasure_reform
+				}
+				set_country_flag = anbi_daxugo_harem_open_menu_cf
+				4871 = {
+					if = {
+						limit = { NOT = { has_province_modifier = Y98_huagai_palace } }
+						add_province_modifier = { name = Y98_huagai_palace duration = -1 }
+					}
+					if = {
+						limit = { NOT = { has_province_modifier = Y98_harimari_palace } }
+						add_province_modifier = { name = Y98_harimari_palace duration = -1 }
+					}
+					if = {
+						limit = { NOT = { has_province_modifier = Y98_rahen_palace } }
+						add_province_modifier = { name = Y98_rahen_palace duration = -1 }
+					}
+					if = {
+						limit = { NOT = { has_province_modifier = Y98_tanxiang_palace } }
+						add_province_modifier = { name = Y98_tanxiang_palace duration = -1 }
+					}
+					if = {
+						limit = { NOT = { has_province_modifier = Y98_southest_palace } }
+						add_province_modifier = { name = Y98_southest_palace duration = -1 }
+					}
+					if = {
+						limit = { NOT = { has_province_modifier = Y98_bulwar_palace } }
+						add_province_modifier = { name = Y98_bulwar_palace duration = -1 }
+					}
+					if = {
+						limit = { NOT = { has_province_modifier = Y98_great_mage_palace } }
+						add_province_modifier = { name = Y98_great_mage_palace duration = -1 }
+					}
+				}
+				set_country_flag = anbi_daxugo_romance_trial
+				anbi_harem_romance_start = { WHICH = 2 }
+				set_country_flag = anbi_daxugo_romance_wumou
+			}
 		}
 		ai_will_do = { factor = 0 }
 	}

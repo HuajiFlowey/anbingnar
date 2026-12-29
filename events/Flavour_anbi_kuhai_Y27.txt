@@ -491,7 +491,7 @@ country_event = {
 	}
 
 	option = {
-		name = anbi_hukai.12.a
+		name = anbi_kuhai.12.a
 		Y05 = {
 			hidden_effect = {
 				change_government = anbi_republic

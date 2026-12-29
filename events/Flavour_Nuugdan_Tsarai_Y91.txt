@@ -3037,7 +3037,7 @@ country_event = {
 	option = {
 		highlight = yes
 		trigger = {
-			has_ruler_modifier = anbi_faceless_queen_modifier
+			has_ruler_flag = daxugo_former
 		}
 		name = anbi_flavor_nuugdan_tsarai.62.b
 		custom_tooltip = faceless_queen_power

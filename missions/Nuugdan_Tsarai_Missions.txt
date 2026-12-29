@@ -1054,7 +1054,7 @@ anbi_nuugdan_tsarai_1 = {
 
 		effect = {
 			country_event_with_insight = {
-				id = anbi_daxugo.2103
+				id = anbi_daxugo.2106
 				insight_tooltip = anbi_Y91_liberation_for_shamakhad_ct
 			}
 			shamakhad_region = {
@@ -1832,12 +1832,21 @@ anbi_daxugo_gaoxiaguo_4 = {
 		}
 		provinces_to_highlight = {
 			OR = {
-				province_id = 6844
-				province_id = 6845
-				province_id = 6821
-			}
-			NOT = { has_fort_building_trigger = yes }
-			NOT = { base_manpower = 3 }
+				AND = {
+					OR = {
+						province_id = 6844
+						province_id = 6845
+						province_id = 6821
+					}
+					NOT = { has_fort_building_trigger = yes }
+					NOT = { base_manpower = 3 }
+				}
+				AND = {
+					region = nomsyulhan_region
+					NOT = { country_or_non_sovereign_subject_holds = ROOT }
+					is_city = yes
+				}
+			}			
 		}
 		trigger = {
 			6844 = {
@@ -1857,7 +1866,10 @@ anbi_daxugo_gaoxiaguo_4 = {
 			} 
 			nomsyulhan_region = {
 				type = all
-				country_or_non_sovereign_subject_holds = ROOT
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					is_city = no
+				}
 				NOT = { unrest = 1 }				
 			}
 		}
@@ -1899,31 +1911,31 @@ anbi_daxugo_gaoxiaguo_4 = {
 		trigger = {
 			6801 = {
 				base_production = 5
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 			}
 			6802 = {
 				base_production = 5
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 			}
 			6804 = {
 				base_production = 5
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 			}
 			6805 = {
 				base_production = 5
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 			}
 			5382 = {
 				base_production = 5
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 			}
 			5378 = {
 				base_production = 5
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 			}
 			6810 = {
 				base_production = 5
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 			}
 			has_government_power = {
 				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
@@ -2074,7 +2086,7 @@ anbi_daxugo_gaoxiaguo_5 = {
 			set_country_flag = anbi_daxugo_yanshen_pulse_on
 			hidden_effect = { change_variable = { which = anbi_daxugo_yanshen_pulse_counter value = 0 } }
 			
-			anbi_daxugo_yanshen_pulse_effect = yes
+			anbi_harem_yanify_pulse = yes
 		}
 	}
 	anbi_Y91_integrate_moduk = {
@@ -2378,7 +2390,7 @@ anbi_daxugo_1 = {
 								trade_goods = gold
 								AND = {
 									has_production_manufactory_or_gold_trigger = yes
-									has_production_building_trigger = yes
+									has_production_or_gold_building_trigger = yes
 								}
 							}
 						}
@@ -2389,7 +2401,7 @@ anbi_daxugo_1 = {
 					trade_goods = tea
 					OR = {
 						NOT = { base_production = 5 } 
-						NOT = { has_production_building_trigger = yes } 
+						NOT = { has_production_or_gold_building_trigger = yes } 
 						NOT = { has_building = plantations } 
 					}
 				}
@@ -2447,27 +2459,27 @@ anbi_daxugo_1 = {
 
 		trigger = {
 			4824 = {
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 				base_production = 5
 				has_fort_building_trigger = yes
 			}
 			4982 = {
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 				base_production = 5
 				has_fort_building_trigger = yes
 			}
 			4835 = {
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 				base_production = 5
 				has_fort_building_trigger = yes
 			}
 			4836 = {
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 				base_production = 5
 				has_fort_building_trigger = yes
 			}
 			4837 = {
-				has_production_building_trigger = yes
+				has_production_or_gold_building_trigger = yes
 				base_production = 5
 				has_fort_building_trigger = yes
 			}
@@ -2617,7 +2629,7 @@ anbi_daxugo_1 = {
 				}
 			}
 			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }
-			anbi_daxugo_harem_grant_palace_privileges = yes
+			anbi_harem_grant_privs = yes
 			add_government_power = {
 				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
 				power_type = anbi_daxugo_pleasure
@@ -3097,7 +3109,7 @@ anbi_daxugo_2 = {
 				}
 			}
 			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }
-			anbi_daxugo_harem_grant_palace_privileges = yes
+			anbi_harem_grant_privs = yes
 		}
 	}
 
@@ -3489,7 +3501,7 @@ anbi_daxugo_3 = {
 				}
 			}
 			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }
-			anbi_daxugo_harem_grant_palace_privileges = yes
+			anbi_harem_grant_privs = yes
 			add_government_power = {
 				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
 				power_type = anbi_daxugo_pleasure
@@ -3687,7 +3699,7 @@ anbi_daxugo_3 = {
 				name = "Y91_yanshen_articles_flourishing_age"
 				duration = -1
 			}
-			anbi_daxugo_pleasure_add = { VAL = 50000 }
+			anbi_harem_pleasure_add = { VAL = 50000 }
 			custom_tooltip = anbi_Y91_yanshen_articles_flourishing_age_unlock_ct
 			4884 = {
 				add_base_manpower = 1
@@ -3822,7 +3834,7 @@ anbi_daxugo_4 = {
 		effect = {  
 			add_stability = -1
 			add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
-			anb_add_accepted_culture_or_dip_power = { culture = jiangszun }
+			anb_add_accepted_culture_or_dip_power = { culture = beikling }
 			add_country_modifier = { name = anbi_Y91_hill_yan_pacified duration = -1}
 			custom_tooltip = anbi_daxugo_rebellions_slower_ct
 		} 
@@ -3861,6 +3873,7 @@ anbi_daxugo_4 = {
 			custom_tooltip = anbi_daxugo_harem_unlock_stability_4_ct #解锁后宫行动「噬道奴仆」
 		
 			clear_mages_organization_effect = yes
+			set_country_flag = chaingrasper_can_get_constabularies
 			set_estate_privilege = estate_mages_organization_constabularies
 			4842 = { add_building = university }} 
 	}
@@ -4176,7 +4189,7 @@ anbi_daxugo_4 = {
 				}
 			}
 			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }
-			anbi_daxugo_harem_grant_palace_privileges = yes
+			anbi_harem_grant_privs = yes
 			add_government_power = {
 				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
 				power_type = anbi_daxugo_pleasure
@@ -4554,7 +4567,7 @@ anbi_daxugo_5 = {
 				}
 			}
 			hidden_effect = { change_variable = { anbi_daxugo_complete_palace = 1 } }
-			anbi_daxugo_harem_grant_palace_privileges = yes
+			anbi_harem_grant_privs = yes
 			add_government_power = {
 				mechanic_type = anbi_daxugo_harem_pleasure_mechanic
 				power_type = anbi_daxugo_pleasure

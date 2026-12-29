@@ -16,9 +16,9 @@
 # anbi_harem_gal_public_on
 # anbi_harem_gal_gnoll_on
 
-anbi_harem_gal_setup = {
+anbi_harem_setup = {
 	if = {
-		limit = { anbi_daxugo_romance_active = yes }
+		limit = { anbi_harem_romance_active = yes }
 		set_variable = { which = anbi_daxugo_harem_menu_action_type value = 4 } #感情线锁定：固定 special
 	}
 	else_if = {
@@ -33,17 +33,10 @@ anbi_harem_gal_setup = {
 		}
 		set_variable = { which = anbi_daxugo_harem_menu_selected value = 1 }
 	}
-	if = {
-		limit = {
-			NOT = { has_country_flag = anbi_daxugo_harem_engineering_new_game }
-			NOT = { has_country_flag = anbi_daxugo_harem_engineering_old_save_warned }
-		}
-		set_country_flag = anbi_daxugo_harem_engineering_old_save_warned
-		country_event = { id = anbi_daxugo.2183 }
-	}
+
 }
 #清空flag，切换后宫
-anbi_harem_gal_clear = {
+anbi_harem_clear = {
 	clr_country_flag = anbi_harem_gal_romance_on
 	clr_country_flag = anbi_harem_gal_centaur_on
 	clr_country_flag = anbi_harem_gal_dwarven_on
@@ -58,117 +51,117 @@ anbi_harem_gal_clear = {
 	clr_country_flag = anbi_harem_gal_common3_on
 }
 
-anbi_harem_gal_centaur_roll = {
+anbi_harem_centaur_roll = {
 	randnum_effect = { max = 11 }
 	set_variable = { which = anbi_harem_gal_centaur_count which = randnum }
 }
-anbi_harem_gal_dwarven_roll = {
+anbi_harem_dwarven_roll = {
 	randnum_effect = { max = 12 }
 	set_variable = { which = anbi_harem_gal_dwarven_count which = randnum }
 }
-anbi_harem_gal_elven_roll = {
+anbi_harem_elven_roll = {
 	randnum_effect = { max = 51 }
 	set_variable = { which = anbi_harem_gal_elven_count which = randnum }
 }
-anbi_harem_gal_gnoll_roll = {
+anbi_harem_gnoll_roll = {
 	randnum_effect = { max = 7 }
 	set_variable = { which = anbi_harem_gal_gnoll_count which = randnum }
 }
-anbi_harem_gal_harpy_roll = {
+anbi_harem_harpy_roll = {
 	randnum_effect = { max = 22 }
 	set_variable = { which = anbi_harem_gal_harpy_count which = randnum }
 }
-anbi_harem_gal_khet_roll = {
+anbi_harem_khet_roll = {
 	randnum_effect = { max = 10 }
 	set_variable = { which = anbi_harem_gal_khet_count which = randnum }
 }
-anbi_harem_gal_merfolk_roll = {
+anbi_harem_merfolk_roll = {
 	randnum_effect = { max = 4 }
 	set_variable = { which = anbi_harem_gal_merfolk_count which = randnum }
 }
 
 #通用三池：30 张立绘随机（大地精 / 食人魔 / 巨魔共用）
-anbi_harem_gal_common3_roll = {
+anbi_harem_common3_roll = {
 	randnum_effect = { max = 30 }
 	set_variable = { which = anbi_harem_gal_common3_count which = randnum }
 }
-anbi_harem_gal_yanshen_roll = {
+anbi_harem_yanshen_roll = {
 	randnum_effect = { max = 62 }
 	set_variable = { which = anbi_harem_gal_yanshen_count which = randnum }
-	anbi_harem_gal_clear = yes
+	anbi_harem_clear = yes
 	set_country_flag = anbi_harem_gal_public_on
 	set_variable = {
 		which = anbi_harem_gal_public_count  
 		which = anbi_harem_gal_yanshen_count
 	}
 }
-anbi_harem_gal_kai_roll = {
+anbi_harem_kai_roll = {
 	randnum_effect = { max = 62 }
 	set_variable = { which = anbi_harem_gal_kai_count which = randnum }
-	anbi_harem_gal_clear = yes
+	anbi_harem_clear = yes
 	set_country_flag = anbi_harem_gal_public_on
 	set_variable = {
 		which = anbi_harem_gal_public_count  
 		which = anbi_harem_gal_kai_count
 	}
 }
-anbi_harem_gal_tanxiang_roll = {
+anbi_harem_tanxiang_roll = {
 	randnum_effect = { max = 62 }
 	set_variable = { which = anbi_harem_gal_tanxiang_count which = randnum }
-	anbi_harem_gal_clear = yes
+	anbi_harem_clear = yes
 	set_country_flag = anbi_harem_gal_public_on
 	set_variable = {
 		which = anbi_harem_gal_public_count  
 		which = anbi_harem_gal_tanxiang_count
 	}
 }
-anbi_harem_gal_jinan_roll = {
+anbi_harem_jinan_roll = {
 	randnum_effect = { max = 62 }
 	set_variable = { which = anbi_harem_gal_jinan_count which = randnum }
-	anbi_harem_gal_clear = yes
+	anbi_harem_clear = yes
 	set_country_flag = anbi_harem_gal_public_on
 	set_variable = {
 		which = anbi_harem_gal_public_count  
 		which = anbi_harem_gal_jinan_count
 	}
 }
-anbi_harem_gal_rahen_roll = {
+anbi_harem_rahen_roll = {
 	randnum_effect = { max = 62 }
 	set_variable = { which = anbi_harem_gal_rahen_count which = randnum }
-	anbi_harem_gal_clear = yes
+	anbi_harem_clear = yes
 	set_country_flag = anbi_harem_gal_public_on
 	set_variable = {
 		which = anbi_harem_gal_public_count  
 		which = anbi_harem_gal_rahen_count
 	}
 }
-anbi_harem_gal_harimari_roll = {
+anbi_harem_harimari_roll = {
 	randnum_effect = { max = 7 }
 	set_variable = { which = anbi_harem_gal_harimari_count which = randnum }
 }
-anbi_harem_gal_mechanim_roll = {
+anbi_harem_mechanim_roll = {
 	randnum_effect = { max = 8 }
 	set_variable = { which = anbi_harem_gal_mechanim_count which = randnum }
 }
 
 # 布勒瓦尔：精灵 / 鹰身女妖 / 豺狼人 三池随机取一池，再从该池抽一张立绘
-anbi_harem_gal_burwar_pick = {
-	anbi_harem_gal_clear = yes
+anbi_harem_burwar_pick = {
+	anbi_harem_clear = yes
 	randnum_effect = { max = 3 }
 	set_variable = { which = anbi_harem_gal_burwar_pool which = randnum }
 	if = {
 		limit = { is_variable_equal = { which = anbi_harem_gal_burwar_pool value = 1 } }
 		set_country_flag = anbi_harem_gal_elven_on
-		anbi_harem_gal_elven_roll = yes
+		anbi_harem_elven_roll = yes
 	}
 	else_if = {
 		limit = { is_variable_equal = { which = anbi_harem_gal_burwar_pool value = 2 } }
 		set_country_flag = anbi_harem_gal_harpy_on
-		anbi_harem_gal_harpy_roll = yes
+		anbi_harem_harpy_roll = yes
 	}
 	else = {
 		set_country_flag = anbi_harem_gal_gnoll_on
-		anbi_harem_gal_gnoll_roll = yes
+		anbi_harem_gnoll_roll = yes
 	}
 }
 
@@ -177,19 +170,19 @@ anbi_harem_gal_burwar_pick = {
 
  # → 说明见 skill: eu4-mod-dev/references/comment-archive.md §1.7
 
-anbi_daxugo_harem_menu_palace_action = {
+anbi_harem_palace_action = {
 	if = {
 		limit = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = $palace_value$ } }
-		anbi_daxugo_harem_menu_action_$kind$_$n$_$palace$_effect = yes
+		anbi_harem_act_$kind$_$n$_$palace$_fx = yes
  # → 说明见 skill: eu4-mod-dev/references/comment-archive.md §1.9
 		set_country_flag = anbi_daxugo_harem_$palace$_$kind$_$n$_used
 	}
 }
 
-anbi_daxugo_harem_menu_palace_action_marriage_1 = {
+anbi_harem_palace_action_marriage_1 = {
 	if = {
 		limit = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = $palace_value$ } }
-		anbi_daxugo_harem_menu_action_marriage_1_$palace$_effect = yes
+		anbi_harem_act_marriage_1_$palace$_fx = yes
 		clr_country_flag = anbi_daxugo_harem_$palace$_marriage_2_used
 		clr_country_flag = anbi_daxugo_harem_$palace$_marriage_3_used
 		clr_country_flag = anbi_daxugo_harem_$palace$_marriage_4_used
@@ -205,15 +198,15 @@ anbi_daxugo_harem_menu_palace_action_marriage_1 = {
 }
 
 #维稳 8 项全局分发（无宫殿参数）
-anbi_daxugo_harem_menu_stability_action = {
-	anbi_daxugo_harem_menu_action_stability_$n$_effect = yes
+anbi_harem_stability_action = {
+	anbi_harem_act_stability_$n$_fx = yes
 }
 
 #---- 特殊行动脚本 ×8 ----
 
-anbi_daxugo_harem_menu_action_marriage_1_yanshen_effect = {
+anbi_harem_act_marriage_1_yanshen_fx = {
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -221,11 +214,11 @@ anbi_daxugo_harem_menu_action_marriage_1_yanshen_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}	
 	custom_tooltip = anbi_daxugo_harem_menu_action_marriage_1_yanshen_tooltip
-	hidden_effect = { anbi_harem_gal_yanshen_roll = yes  play_sound = royal_marriage }
+	hidden_effect = { anbi_harem_yanshen_roll = yes  play_sound = royal_marriage }
 }
-anbi_daxugo_harem_menu_action_marriage_1_kai_effect = {
+anbi_harem_act_marriage_1_kai_fx = {
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -233,11 +226,12 @@ anbi_daxugo_harem_menu_action_marriage_1_kai_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 	custom_tooltip = anbi_daxugo_harem_menu_action_marriage_1_kai_tooltip
-	hidden_effect = { anbi_harem_gal_kai_roll = yes  play_sound = royal_marriage }
+	hidden_effect = { anbi_harem_kai_roll = yes  play_sound = royal_marriage }
+	anbi_harem_yanify_marry = { palace = kai conversion = standard }
 }
-anbi_daxugo_harem_menu_action_marriage_1_tanxiang_effect = {
+anbi_harem_act_marriage_1_tanxiang_fx = {
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -245,11 +239,12 @@ anbi_daxugo_harem_menu_action_marriage_1_tanxiang_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 	custom_tooltip = anbi_daxugo_harem_menu_action_marriage_1_tanxiang_tooltip
-	hidden_effect = { anbi_harem_gal_tanxiang_roll = yes  play_sound = royal_marriage }
+	hidden_effect = { anbi_harem_tanxiang_roll = yes  play_sound = royal_marriage }
+	anbi_harem_yanify_marry = { palace = tanxiang conversion = standard }
 }
-anbi_daxugo_harem_menu_action_marriage_1_jinan_effect = {
+anbi_harem_act_marriage_1_jinan_fx = {
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -257,11 +252,12 @@ anbi_daxugo_harem_menu_action_marriage_1_jinan_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 	custom_tooltip = anbi_daxugo_harem_menu_action_marriage_1_jinan_tooltip
-	hidden_effect = { anbi_harem_gal_jinan_roll = yes  play_sound = royal_marriage }
+	hidden_effect = { anbi_harem_jinan_roll = yes  play_sound = royal_marriage }
+	anbi_harem_yanify_marry = { palace = jinan conversion = standard }
 }
-anbi_daxugo_harem_menu_action_marriage_1_rahen_effect = {
+anbi_harem_act_marriage_1_rahen_fx = {
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -269,11 +265,12 @@ anbi_daxugo_harem_menu_action_marriage_1_rahen_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 	custom_tooltip = anbi_daxugo_harem_menu_action_marriage_1_rahen_tooltip
-	hidden_effect = { anbi_harem_gal_rahen_roll = yes  play_sound = royal_marriage }
+	hidden_effect = { anbi_harem_rahen_roll = yes  play_sound = royal_marriage }
+	anbi_harem_yanify_marry = { palace = rahen conversion = standard }
 }
-anbi_daxugo_harem_menu_action_marriage_1_harimari_effect = {
+anbi_harem_act_marriage_1_harimari_fx = {
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -282,15 +279,16 @@ anbi_daxugo_harem_menu_action_marriage_1_harimari_effect = {
 	}
 	custom_tooltip = anbi_daxugo_harem_menu_action_marriage_1_harimari_tooltip
 	hidden_effect = {
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		set_country_flag = anbi_harem_gal_harimari_on
 		set_country_flag = anbi_daxugo_harem_harimari_portrait_open
 		play_sound = royal_marriage
 	}
+	anbi_harem_yanify_marry = { palace = harimari conversion = harimari }
 }
-anbi_daxugo_harem_menu_action_marriage_1_khet_effect = {
+anbi_harem_act_marriage_1_khet_fx = {
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -298,11 +296,11 @@ anbi_daxugo_harem_menu_action_marriage_1_khet_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 	custom_tooltip = anbi_daxugo_harem_menu_action_marriage_1_khet_tooltip
-	hidden_effect = { anbi_harem_gal_khet_roll = yes play_sound = royal_marriage } #填表 2026-12-01：从赫特池抽取立绘
+	hidden_effect = { anbi_harem_khet_roll = yes play_sound = royal_marriage } #填表 2026-12-01：从赫特池抽取立绘
 }
-anbi_daxugo_harem_menu_action_marriage_1_burwar_effect = {
+anbi_harem_act_marriage_1_burwar_fx = {
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -310,9 +308,9 @@ anbi_daxugo_harem_menu_action_marriage_1_burwar_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 	custom_tooltip = anbi_daxugo_harem_menu_action_marriage_1_burwar_tooltip
-	hidden_effect = { anbi_harem_gal_burwar_pick = yes  play_sound = royal_marriage }
+	hidden_effect = { anbi_harem_burwar_pick = yes  play_sound = royal_marriage }
 }
-anbi_daxugo_harem_menu_action_marriage_2_yanshen_effect = {
+anbi_harem_act_marriage_2_yanshen_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = 10
@@ -324,7 +322,7 @@ anbi_daxugo_harem_menu_action_marriage_2_yanshen_effect = {
 		desc = anbi_daxugo_harem_menu_action_marriage_2_nobles
 	}
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -332,7 +330,7 @@ anbi_daxugo_harem_menu_action_marriage_2_yanshen_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 }
-anbi_daxugo_harem_menu_action_marriage_2_kai_effect = {
+anbi_harem_act_marriage_2_kai_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = 10
@@ -344,7 +342,7 @@ anbi_daxugo_harem_menu_action_marriage_2_kai_effect = {
 		desc = anbi_daxugo_harem_menu_action_marriage_2_nobles
 	}
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -352,7 +350,7 @@ anbi_daxugo_harem_menu_action_marriage_2_kai_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 }
-anbi_daxugo_harem_menu_action_marriage_2_tanxiang_effect = {
+anbi_harem_act_marriage_2_tanxiang_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = 10
@@ -364,7 +362,7 @@ anbi_daxugo_harem_menu_action_marriage_2_tanxiang_effect = {
 		desc = anbi_daxugo_harem_menu_action_marriage_2_nobles
 	}
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -372,7 +370,7 @@ anbi_daxugo_harem_menu_action_marriage_2_tanxiang_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 }
-anbi_daxugo_harem_menu_action_marriage_2_jinan_effect = {
+anbi_harem_act_marriage_2_jinan_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = 10
@@ -384,7 +382,7 @@ anbi_daxugo_harem_menu_action_marriage_2_jinan_effect = {
 		desc = anbi_daxugo_harem_menu_action_marriage_2_nobles
 	}
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -392,7 +390,7 @@ anbi_daxugo_harem_menu_action_marriage_2_jinan_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 }
-anbi_daxugo_harem_menu_action_marriage_2_rahen_effect = {
+anbi_harem_act_marriage_2_rahen_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = 10
@@ -404,7 +402,7 @@ anbi_daxugo_harem_menu_action_marriage_2_rahen_effect = {
 		desc = anbi_daxugo_harem_menu_action_marriage_2_nobles
 	}
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -412,7 +410,7 @@ anbi_daxugo_harem_menu_action_marriage_2_rahen_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 }
-anbi_daxugo_harem_menu_action_marriage_2_harimari_effect = {
+anbi_harem_act_marriage_2_harimari_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = 10
@@ -424,7 +422,7 @@ anbi_daxugo_harem_menu_action_marriage_2_harimari_effect = {
 		desc = anbi_daxugo_harem_menu_action_marriage_2_nobles
 	}
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -432,7 +430,7 @@ anbi_daxugo_harem_menu_action_marriage_2_harimari_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 }
-anbi_daxugo_harem_menu_action_marriage_2_khet_effect = {
+anbi_harem_act_marriage_2_khet_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = 10
@@ -444,7 +442,7 @@ anbi_daxugo_harem_menu_action_marriage_2_khet_effect = {
 		desc = anbi_daxugo_harem_menu_action_marriage_2_nobles
 	}
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -452,7 +450,7 @@ anbi_daxugo_harem_menu_action_marriage_2_khet_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 }
-anbi_daxugo_harem_menu_action_marriage_2_burwar_effect = {
+anbi_harem_act_marriage_2_burwar_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = 10
@@ -464,7 +462,7 @@ anbi_daxugo_harem_menu_action_marriage_2_burwar_effect = {
 		desc = anbi_daxugo_harem_menu_action_marriage_2_nobles
 	}
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -472,7 +470,7 @@ anbi_daxugo_harem_menu_action_marriage_2_burwar_effect = {
 		custom_tooltip = anbi_daxugo_harem_pleasure_overflow_tt
 	}
 }
-anbi_daxugo_harem_menu_action_marriage_3_yanshen_effect = {
+anbi_harem_act_marriage_3_yanshen_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = -5
@@ -480,7 +478,7 @@ anbi_daxugo_harem_menu_action_marriage_3_yanshen_effect = {
 	add_legitimacy_equivalent = { amount = -10  republican_tradition = -5}
 	define_random_advisor_effect = { skill = 3 discount = yes location = 4871 }
 }
-anbi_daxugo_harem_menu_action_marriage_3_kai_effect = {
+anbi_harem_act_marriage_3_kai_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -492,7 +490,7 @@ anbi_daxugo_harem_menu_action_marriage_3_kai_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_kai_m3_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_3_tanxiang_effect = {
+anbi_harem_act_marriage_3_tanxiang_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -504,7 +502,7 @@ anbi_daxugo_harem_menu_action_marriage_3_tanxiang_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_tanxiang_m3_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_3_jinan_effect = {
+anbi_harem_act_marriage_3_jinan_fx = {
 	add_legitimacy_equivalent = { amount = -15 republican_tradition = -7.5 }
 	create_conquistador = { tradition = 100 }
 	tooltip = {
@@ -517,7 +515,7 @@ anbi_daxugo_harem_menu_action_marriage_3_jinan_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_jinan_m3_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_3_rahen_effect = {
+anbi_harem_act_marriage_3_rahen_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	add_adm_power = 100
 	tooltip = {
@@ -529,7 +527,7 @@ anbi_daxugo_harem_menu_action_marriage_3_rahen_effect = {
 	clr_country_flag = anbi_daxugo_harem_menu_rahen_m3_cf
 	set_country_flag = anbi_daxugo_harem_menu_rahen_m3_cf
 }
-anbi_daxugo_harem_menu_action_marriage_3_harimari_effect = {
+anbi_harem_act_marriage_3_harimari_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	custom_tooltip = anbi_daxugo_harem_menu_action_marriage_3_harimari_ct
 	hidden_effect = {
@@ -649,7 +647,7 @@ anbi_daxugo_harem_menu_action_marriage_3_harimari_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_harimari_m3_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_3_khet_effect = {
+anbi_harem_act_marriage_3_khet_fx = {
 	add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m4
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m5
@@ -666,10 +664,10 @@ anbi_daxugo_harem_menu_action_marriage_3_khet_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_khet_m3_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_3_burwar_effect = {
+anbi_harem_act_marriage_3_burwar_fx = {
 	add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
 	custom_tooltip = anbi_daxugo_harem_pleasure_cost_50_ct
-	anbi_daxugo_pleasure_add = { VAL = -50 }
+	anbi_harem_pleasure_add = { VAL = -50 }
 	create_general = { tradition = 100 }
 	tooltip = {
 		add_country_modifier = {
@@ -681,7 +679,7 @@ anbi_daxugo_harem_menu_action_marriage_3_burwar_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_burwar_m3_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_4_yanshen_effect = {
+anbi_harem_act_marriage_4_yanshen_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = -5
@@ -689,7 +687,7 @@ anbi_daxugo_harem_menu_action_marriage_4_yanshen_effect = {
 	add_legitimacy_equivalent = { amount = -10  republican_tradition = -5}
 	add_sailors = 0.3
 }
-anbi_daxugo_harem_menu_action_marriage_4_kai_effect = {
+anbi_harem_act_marriage_4_kai_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -701,7 +699,7 @@ anbi_daxugo_harem_menu_action_marriage_4_kai_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_kai_m4_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_4_tanxiang_effect = {
+anbi_harem_act_marriage_4_tanxiang_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -713,7 +711,7 @@ anbi_daxugo_harem_menu_action_marriage_4_tanxiang_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_tanxiang_m4_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_4_jinan_effect = {
+anbi_harem_act_marriage_4_jinan_fx = {
 	add_legitimacy_equivalent = { amount = -15 republican_tradition = -7.5 }
 	tooltip = {
 		add_country_modifier = {
@@ -725,7 +723,7 @@ anbi_daxugo_harem_menu_action_marriage_4_jinan_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_jinan_m4_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_4_rahen_effect = {
+anbi_harem_act_marriage_4_rahen_fx = {
 	add_legitimacy_equivalent = { amount = -15 republican_tradition = -7.5 }
 	tooltip = {
 		add_country_modifier = {
@@ -736,12 +734,12 @@ anbi_daxugo_harem_menu_action_marriage_4_rahen_effect = {
 	clr_country_flag = anbi_daxugo_harem_menu_rahen_m4_cf
 	set_country_flag = anbi_daxugo_harem_menu_rahen_m4_cf
 }
-anbi_daxugo_harem_menu_action_marriage_4_harimari_effect = {
+anbi_harem_act_marriage_4_harimari_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	hidden_effect = {
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		set_country_flag = anbi_harem_gal_harimari_on
-		anbi_harem_gal_harimari_roll = yes
+		anbi_harem_harimari_roll = yes
 		set_variable = { which = anbi_harem_gal_harimari_active value = 2 }
 		play_sound = royal_marriage
 	}
@@ -758,7 +756,7 @@ anbi_daxugo_harem_menu_action_marriage_4_harimari_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_harimari_m4_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_4_khet_effect = {
+anbi_harem_act_marriage_4_khet_fx = {
 	add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m3
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m5
@@ -775,7 +773,7 @@ anbi_daxugo_harem_menu_action_marriage_4_khet_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_khet_m4_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_4_burwar_effect = {
+anbi_harem_act_marriage_4_burwar_fx = {
 	add_legitimacy_equivalent = { amount = -15 republican_tradition = -7.5 }
 	tooltip = {
 		add_country_modifier = {
@@ -787,7 +785,7 @@ anbi_daxugo_harem_menu_action_marriage_4_burwar_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_burwar_m4_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_5_yanshen_effect = {
+anbi_harem_act_marriage_5_yanshen_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = -5
@@ -795,7 +793,7 @@ anbi_daxugo_harem_menu_action_marriage_5_yanshen_effect = {
 	add_legitimacy_equivalent = { amount = -10  republican_tradition = -5}
 	add_yearly_manpower = 0.25
 }
-anbi_daxugo_harem_menu_action_marriage_5_kai_effect = {
+anbi_harem_act_marriage_5_kai_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -807,7 +805,7 @@ anbi_daxugo_harem_menu_action_marriage_5_kai_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_kai_m5_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_5_tanxiang_effect = {
+anbi_harem_act_marriage_5_tanxiang_fx = {
 	add_legitimacy_equivalent = { amount = -15 republican_tradition = -7.5 }
 	tooltip = {
 		add_country_modifier = {
@@ -819,7 +817,7 @@ anbi_daxugo_harem_menu_action_marriage_5_tanxiang_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_tanxiang_m5_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_5_jinan_effect = {
+anbi_harem_act_marriage_5_jinan_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -831,7 +829,7 @@ anbi_daxugo_harem_menu_action_marriage_5_jinan_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_jinan_m5_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_5_rahen_effect = {
+anbi_harem_act_marriage_5_rahen_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -842,11 +840,11 @@ anbi_daxugo_harem_menu_action_marriage_5_rahen_effect = {
 	clr_country_flag = anbi_daxugo_harem_menu_rahen_m5_cf
 	set_country_flag = anbi_daxugo_harem_menu_rahen_m5_cf
 }
-anbi_daxugo_harem_menu_action_marriage_5_harimari_effect = {
+anbi_harem_act_marriage_5_harimari_fx = {
 	hidden_effect = {
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		set_country_flag = anbi_harem_gal_centaur_on
-		anbi_harem_gal_centaur_roll = yes
+		anbi_harem_centaur_roll = yes
 		set_variable = { which = anbi_harem_gal_harimari_active value = 4 }
 		play_sound = royal_marriage
 	}
@@ -855,7 +853,7 @@ anbi_daxugo_harem_menu_action_marriage_5_harimari_effect = {
 	clr_country_flag = anbi_daxugo_harem_harimari_marriage_3_used
 }
 
-anbi_daxugo_harem_menu_action_marriage_5_khet_effect = {
+anbi_harem_act_marriage_5_khet_fx = {
 	add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m3
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m4
@@ -872,7 +870,7 @@ anbi_daxugo_harem_menu_action_marriage_5_khet_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_khet_m5_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_5_burwar_effect = {
+anbi_harem_act_marriage_5_burwar_fx = {
 	add_legitimacy_equivalent = { amount = -15 republican_tradition = -7.5 }
 	tooltip = {
 		add_country_modifier = {
@@ -884,7 +882,7 @@ anbi_daxugo_harem_menu_action_marriage_5_burwar_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_burwar_m5_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_6_yanshen_effect = {
+anbi_harem_act_marriage_6_yanshen_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = -5
@@ -899,7 +897,7 @@ anbi_daxugo_harem_menu_action_marriage_6_yanshen_effect = {
 	clr_country_flag = anbi_daxugo_harem_menu_jiangyin_trade_cf
 	set_country_flag = anbi_daxugo_harem_menu_jiangyin_trade_cf
 }
-anbi_daxugo_harem_menu_action_marriage_6_kai_effect = {
+anbi_harem_act_marriage_6_kai_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -911,7 +909,7 @@ anbi_daxugo_harem_menu_action_marriage_6_kai_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_kai_m6_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_6_tanxiang_effect = {
+anbi_harem_act_marriage_6_tanxiang_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -923,7 +921,7 @@ anbi_daxugo_harem_menu_action_marriage_6_tanxiang_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_tanxiang_m6_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_6_jinan_effect = {
+anbi_harem_act_marriage_6_jinan_fx = {
 	add_legitimacy_equivalent = { amount = -15 republican_tradition = -7.5 }
 	tooltip = {
 		add_country_modifier = {
@@ -935,7 +933,7 @@ anbi_daxugo_harem_menu_action_marriage_6_jinan_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_jinan_m6_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_6_rahen_effect = {
+anbi_harem_act_marriage_6_rahen_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -946,10 +944,10 @@ anbi_daxugo_harem_menu_action_marriage_6_rahen_effect = {
 	clr_country_flag = anbi_daxugo_harem_menu_rahen_m6_cf
 	set_country_flag = anbi_daxugo_harem_menu_rahen_m6_cf
 }
-anbi_daxugo_harem_menu_action_marriage_6_harimari_effect = {
+anbi_harem_act_marriage_6_harimari_fx = {
 }
 
-anbi_daxugo_harem_menu_action_marriage_6_khet_effect = {
+anbi_harem_act_marriage_6_khet_fx = {
 	add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m3
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m4
@@ -966,7 +964,7 @@ anbi_daxugo_harem_menu_action_marriage_6_khet_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_khet_m6_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_6_burwar_effect = {
+anbi_harem_act_marriage_6_burwar_fx = {
 	add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
 	tooltip = {
 		add_country_modifier = {
@@ -978,7 +976,7 @@ anbi_daxugo_harem_menu_action_marriage_6_burwar_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_burwar_m6_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_7_yanshen_effect = {
+anbi_harem_act_marriage_7_yanshen_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = -5
@@ -993,7 +991,7 @@ anbi_daxugo_harem_menu_action_marriage_7_yanshen_effect = {
 	clr_country_flag = anbi_daxugo_harem_menu_nanyue_goods_cf
 	set_country_flag = anbi_daxugo_harem_menu_nanyue_goods_cf
 }
-anbi_daxugo_harem_menu_action_marriage_7_kai_effect = {
+anbi_harem_act_marriage_7_kai_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -1005,7 +1003,7 @@ anbi_daxugo_harem_menu_action_marriage_7_kai_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_kai_m7_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_7_tanxiang_effect = {
+anbi_harem_act_marriage_7_tanxiang_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -1017,7 +1015,7 @@ anbi_daxugo_harem_menu_action_marriage_7_tanxiang_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_tanxiang_m7_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_7_jinan_effect = {
+anbi_harem_act_marriage_7_jinan_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -1029,7 +1027,7 @@ anbi_daxugo_harem_menu_action_marriage_7_jinan_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_jinan_m7_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_7_rahen_effect = {
+anbi_harem_act_marriage_7_rahen_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -1040,11 +1038,11 @@ anbi_daxugo_harem_menu_action_marriage_7_rahen_effect = {
 	clr_country_flag = anbi_daxugo_harem_menu_rahen_m7_cf
 	set_country_flag = anbi_daxugo_harem_menu_rahen_m7_cf
 }
-anbi_daxugo_harem_menu_action_marriage_7_harimari_effect = {
+anbi_harem_act_marriage_7_harimari_fx = {
 	hidden_effect = {
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		set_country_flag = anbi_harem_gal_centaur_on
-		anbi_harem_gal_centaur_roll = yes
+		anbi_harem_centaur_roll = yes
 		set_variable = { which = anbi_harem_gal_harimari_active value = 4 }
 		play_sound = royal_marriage
 	}
@@ -1053,7 +1051,7 @@ anbi_daxugo_harem_menu_action_marriage_7_harimari_effect = {
 	clr_country_flag = anbi_daxugo_harem_harimari_marriage_3_used
 }
 
-anbi_daxugo_harem_menu_action_marriage_7_khet_effect = {
+anbi_harem_act_marriage_7_khet_fx = {
 	add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m3
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m4
@@ -1070,7 +1068,7 @@ anbi_daxugo_harem_menu_action_marriage_7_khet_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_khet_m7_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_7_burwar_effect = {
+anbi_harem_act_marriage_7_burwar_fx = {
 	add_legitimacy_equivalent = { amount = -15 republican_tradition = -7.5 }
 	tooltip = {
 		add_country_modifier = {
@@ -1082,7 +1080,7 @@ anbi_daxugo_harem_menu_action_marriage_7_burwar_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_burwar_m7_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_8_yanshen_effect = {
+anbi_harem_act_marriage_8_yanshen_fx = {
 	add_estate_loyalty = {
 		estate = estate_nobles
 		loyalty = -5
@@ -1097,7 +1095,7 @@ anbi_daxugo_harem_menu_action_marriage_8_yanshen_effect = {
 	clr_country_flag = anbi_daxugo_harem_menu_beiling_mage_cf
 	set_country_flag = anbi_daxugo_harem_menu_beiling_mage_cf
 }
-anbi_daxugo_harem_menu_action_marriage_8_kai_effect = {
+anbi_harem_act_marriage_8_kai_fx = {
 	add_legitimacy_equivalent = { amount = -15 republican_tradition = -7.5 }
 	tooltip = {
 		add_country_modifier = {
@@ -1109,10 +1107,10 @@ anbi_daxugo_harem_menu_action_marriage_8_kai_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_kai_m8_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_8_tanxiang_effect = {
+anbi_harem_act_marriage_8_tanxiang_fx = {
 	add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
 	custom_tooltip = anbi_daxugo_harem_pleasure_cost_50_ct
-	anbi_daxugo_pleasure_add = { VAL = -50 }
+	anbi_harem_pleasure_add = { VAL = -50 }
 	tooltip = {
 		add_country_modifier = {
 			name = anbi_daxugo_harem_menu_tanxiang_m8
@@ -1123,7 +1121,7 @@ anbi_daxugo_harem_menu_action_marriage_8_tanxiang_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_tanxiang_m8_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_8_jinan_effect = {
+anbi_harem_act_marriage_8_jinan_fx = {
 	add_legitimacy_equivalent = { amount = -10 republican_tradition = -5 }
 	tooltip = {
 		add_country_modifier = {
@@ -1135,9 +1133,9 @@ anbi_daxugo_harem_menu_action_marriage_8_jinan_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_jinan_m8_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_8_rahen_effect = {
+anbi_harem_act_marriage_8_rahen_fx = {
 	custom_tooltip = anbi_daxugo_harem_pleasure_cost_200_ct
-	anbi_daxugo_pleasure_add = { VAL = -200 }
+	anbi_harem_pleasure_add = { VAL = -200 }
 	tooltip = {
 		add_country_modifier = {
 			name = anbi_daxugo_harem_menu_rahen_m8
@@ -1147,11 +1145,11 @@ anbi_daxugo_harem_menu_action_marriage_8_rahen_effect = {
 	clr_country_flag = anbi_daxugo_harem_menu_rahen_m8_cf
 	set_country_flag = anbi_daxugo_harem_menu_rahen_m8_cf
 }
-anbi_daxugo_harem_menu_action_marriage_8_harimari_effect = {
+anbi_harem_act_marriage_8_harimari_fx = {
 	hidden_effect = {
-		anbi_harem_gal_clear = yes
+		anbi_harem_clear = yes
 		set_country_flag = anbi_harem_gal_mechanim_on
-		anbi_harem_gal_mechanim_roll = yes
+		anbi_harem_mechanim_roll = yes
 		set_variable = { which = anbi_harem_gal_harimari_active value = 5 }
 		play_sound = royal_marriage
 	}
@@ -1160,7 +1158,7 @@ anbi_daxugo_harem_menu_action_marriage_8_harimari_effect = {
 	clr_country_flag = anbi_daxugo_harem_harimari_marriage_3_used
 }
 
-anbi_daxugo_harem_menu_action_marriage_8_khet_effect = {
+anbi_harem_act_marriage_8_khet_fx = {
 	add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m3
 	remove_country_modifier = anbi_daxugo_harem_menu_khet_m4
@@ -1177,10 +1175,10 @@ anbi_daxugo_harem_menu_action_marriage_8_khet_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_khet_m8_cf
 }
 
-anbi_daxugo_harem_menu_action_marriage_8_burwar_effect = {
+anbi_harem_act_marriage_8_burwar_fx = {
 	add_legitimacy_equivalent = { amount = -20 republican_tradition = -10 }
 	custom_tooltip = anbi_daxugo_harem_pleasure_cost_50_ct
-	anbi_daxugo_pleasure_add = { VAL = -50 }
+	anbi_harem_pleasure_add = { VAL = -50 }
 	tooltip = {
 		add_country_modifier = {
 			name = anbi_daxugo_harem_menu_burwar_m8
@@ -1191,9 +1189,9 @@ anbi_daxugo_harem_menu_action_marriage_8_burwar_effect = {
 	set_country_flag = anbi_daxugo_harem_menu_burwar_m8_cf
 }
 
-anbi_daxugo_harem_menu_action_stability_1_effect = {
+anbi_harem_act_stability_1_fx = {
 	add_legitimacy_or_monarch_power = { VAL = 10 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 10 }
+	anbi_harem_legit_overflow = { VAL = 10 }
 	if = {
 		limit = { 
 			has_reform = anbi_daxugo_pleasure_reform
@@ -1222,7 +1220,7 @@ anbi_daxugo_harem_menu_action_stability_1_effect = {
 	set_country_flag = anbi_daxugo_harem_stability_autonomy_grant_cf
 }
 
-anbi_daxugo_harem_menu_action_stability_2_effect = {
+anbi_harem_act_stability_2_fx = {
 	add_legitimacy_or_monarch_power = { VAL = -10 }
 	add_estate_loyalty = { estate = estate_nobles loyalty = -10 }
 	add_country_modifier = {
@@ -1233,7 +1231,7 @@ anbi_daxugo_harem_menu_action_stability_2_effect = {
 	set_country_flag = anbi_daxugo_harem_stability_riot_suppression_cf
 }
 
-anbi_daxugo_harem_menu_action_stability_3_effect = {
+anbi_harem_act_stability_3_fx = {
 	add_legitimacy_or_monarch_power = { VAL = -10 }
 	add_estate_loyalty = { estate = estate_nobles loyalty = -15 }
 	add_country_modifier = {
@@ -1254,7 +1252,7 @@ anbi_daxugo_harem_menu_action_stability_3_effect = {
 	set_country_flag = anbi_daxugo_harem_stability_northern_exile_cf
 }
 
-anbi_daxugo_harem_menu_action_stability_4_effect = {
+anbi_harem_act_stability_4_fx = {
 	add_legitimacy_or_monarch_power = { VAL = -15 }
 	add_estate_loyalty = { estate = estate_mages loyalty = 10 }
 	add_country_modifier = {
@@ -1265,7 +1263,7 @@ anbi_daxugo_harem_menu_action_stability_4_effect = {
 	set_country_flag = anbi_daxugo_harem_stability_eunuch_oversight_cf
 }
 
-anbi_daxugo_harem_menu_action_stability_5_effect = {
+anbi_harem_act_stability_5_fx = {
 	add_legitimacy_or_monarch_power = { VAL = -15 }
 	add_estate_loyalty = { estate = estate_burghers loyalty = 25 }
 	if = {
@@ -1296,7 +1294,7 @@ anbi_daxugo_harem_menu_action_stability_5_effect = {
 	set_country_flag = anbi_daxugo_harem_stability_trade_charter_cf
 }
 
-anbi_daxugo_harem_menu_action_stability_6_effect = {
+anbi_harem_act_stability_6_fx = {
 	add_legitimacy_or_monarch_power = { VAL = -15 }
 	add_estate_loyalty = { estate = estate_nobles loyalty = -30 }
 	add_yearly_manpower = 3
@@ -1308,7 +1306,7 @@ anbi_daxugo_harem_menu_action_stability_6_effect = {
 	set_country_flag = anbi_daxugo_harem_stability_guard_promotion_cf
 }
 
-anbi_daxugo_harem_menu_action_stability_7_effect = {
+anbi_harem_act_stability_7_fx = {
 	add_legitimacy_or_monarch_power = { VAL = -20 }
 	add_corruption = -1
 	add_estate_loyalty = { estate = all loyalty = -10 }
@@ -1321,11 +1319,11 @@ anbi_daxugo_harem_menu_action_stability_7_effect = {
 	set_country_flag = anbi_daxugo_harem_stability_corruption_probe_cf
 }
 
-anbi_daxugo_harem_menu_action_stability_8_effect = {
+anbi_harem_act_stability_8_fx = {
 	add_stability = -1
 	add_estate_loyalty = { estate = all loyalty = -20 }
 	add_legitimacy_or_monarch_power = { VAL = 250 }
-	anbi_daxugo_legitimacy_overflow = { VAL = 250 }
+	anbi_harem_legit_overflow = { VAL = 250 }
 	add_yearly_manpower = -0.5
 	add_country_modifier = {
 		name = anbi_daxugo_harem_stability_terror_bird_purge
@@ -1335,11 +1333,11 @@ anbi_daxugo_harem_menu_action_stability_8_effect = {
 	set_country_flag = anbi_daxugo_harem_stability_terror_bird_purge_cf
 }
 
-anbi_daxugo_harem_menu_action_building_1_yanshen_effect = {
+anbi_harem_act_building_1_yanshen_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4843 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_menu_yanshen_fort
@@ -1401,11 +1399,11 @@ anbi_daxugo_harem_menu_action_building_1_yanshen_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_1_kai_effect = {
+anbi_harem_act_building_1_kai_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4703 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_kai_1_prov
@@ -1417,11 +1415,11 @@ anbi_daxugo_harem_menu_action_building_1_kai_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_1_tanxiang_effect = {
+anbi_harem_act_building_1_tanxiang_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4565 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_tanxiang_1_prov
@@ -1429,11 +1427,11 @@ anbi_daxugo_harem_menu_action_building_1_tanxiang_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_1_jinan_effect = {
+anbi_harem_act_building_1_jinan_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	4963 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_jinan_1_prov
@@ -1441,11 +1439,11 @@ anbi_daxugo_harem_menu_action_building_1_jinan_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_1_rahen_effect = {
+anbi_harem_act_building_1_rahen_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4420 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_rahen_1_prov
@@ -1457,11 +1455,11 @@ anbi_daxugo_harem_menu_action_building_1_rahen_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_1_harimari_effect = {
+anbi_harem_act_building_1_harimari_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4411 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_harimari_1_prov
@@ -1473,11 +1471,11 @@ anbi_daxugo_harem_menu_action_building_1_harimari_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_1_khet_effect = {
+anbi_harem_act_building_1_khet_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	475 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_khet_1_prov
@@ -1489,11 +1487,11 @@ anbi_daxugo_harem_menu_action_building_1_khet_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_1_burwar_effect = {
+anbi_harem_act_building_1_burwar_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	601 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_burwar_1_prov
@@ -1505,11 +1503,11 @@ anbi_daxugo_harem_menu_action_building_1_burwar_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_2_yanshen_effect = {
+anbi_harem_act_building_2_yanshen_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	4868 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_yanshen_2_prov
@@ -1527,11 +1525,11 @@ anbi_daxugo_harem_menu_action_building_2_yanshen_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_2_kai_effect = {
+anbi_harem_act_building_2_kai_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	4751 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_kai_2_prov
@@ -1539,11 +1537,11 @@ anbi_daxugo_harem_menu_action_building_2_kai_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_2_tanxiang_effect = {
+anbi_harem_act_building_2_tanxiang_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4565 = {
 		set_province_flag = anbi_daxugo_bim_lau_necropolis_can_build
 		if = {
@@ -1556,11 +1554,11 @@ anbi_daxugo_harem_menu_action_building_2_tanxiang_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_2_jinan_effect = {
+anbi_harem_act_building_2_jinan_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	4701 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_jinan_2_prov
@@ -1568,11 +1566,11 @@ anbi_daxugo_harem_menu_action_building_2_jinan_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_2_rahen_effect = {
+anbi_harem_act_building_2_rahen_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	4460 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_rahen_2_prov
@@ -1580,21 +1578,21 @@ anbi_daxugo_harem_menu_action_building_2_rahen_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_2_harimari_effect = {
+anbi_harem_act_building_2_harimari_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	add_country_modifier = {
 		name = anbi_daxugo_harem_building_harimari_2_ctry
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_2_khet_effect = {
+anbi_harem_act_building_2_khet_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	464 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_khet_2_prov
@@ -1608,11 +1606,11 @@ anbi_daxugo_harem_menu_action_building_2_khet_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_2_burwar_effect = {
+anbi_harem_act_building_2_burwar_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	601 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_burwar_2_prov
@@ -1636,11 +1634,11 @@ anbi_daxugo_harem_menu_action_building_2_burwar_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_3_yanshen_effect = {
+anbi_harem_act_building_3_yanshen_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4871 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_yanshen_3_prov
@@ -1652,11 +1650,11 @@ anbi_daxugo_harem_menu_action_building_3_yanshen_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_3_kai_effect = {
+anbi_harem_act_building_3_kai_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	4955 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_kai_3_prov
@@ -1664,11 +1662,11 @@ anbi_daxugo_harem_menu_action_building_3_kai_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_3_tanxiang_effect = {
+anbi_harem_act_building_3_tanxiang_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	4592 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_tanxiang_3_prov
@@ -1694,11 +1692,11 @@ anbi_daxugo_harem_menu_action_building_3_tanxiang_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_3_jinan_effect = {
+anbi_harem_act_building_3_jinan_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4710 = {
 		set_province_flag = anbi_daxugo_takta_lupulan_can_build
 		if = {
@@ -1711,11 +1709,11 @@ anbi_daxugo_harem_menu_action_building_3_jinan_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_3_rahen_effect = {
+anbi_harem_act_building_3_rahen_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4367 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_rahen_3_prov
@@ -1723,21 +1721,21 @@ anbi_daxugo_harem_menu_action_building_3_rahen_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_3_harimari_effect = {
+anbi_harem_act_building_3_harimari_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	add_country_modifier = {
 		name = anbi_daxugo_harem_building_harimari_3_ctry
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_3_khet_effect = {
+anbi_harem_act_building_3_khet_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	466 = {
 		set_province_flag = anbi_daxugo_bronze_dragon_academy_can_build
 		if = {
@@ -1754,11 +1752,11 @@ anbi_daxugo_harem_menu_action_building_3_khet_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_3_burwar_effect = {
+anbi_harem_act_building_3_burwar_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	565 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_burwar_3_prov
@@ -1766,11 +1764,11 @@ anbi_daxugo_harem_menu_action_building_3_burwar_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_4_yanshen_effect = {
+anbi_harem_act_building_4_yanshen_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4844 = {
 		set_province_flag = anbi_daxugo_the_red_citadel_can_build
 		if = {
@@ -1787,11 +1785,11 @@ anbi_daxugo_harem_menu_action_building_4_yanshen_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_4_kai_effect = {
+anbi_harem_act_building_4_kai_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	4789 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_kai_4_prov
@@ -1799,11 +1797,11 @@ anbi_daxugo_harem_menu_action_building_4_kai_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_4_tanxiang_effect = {
+anbi_harem_act_building_4_tanxiang_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	4941 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_tanxiang_4_prov
@@ -1811,11 +1809,11 @@ anbi_daxugo_harem_menu_action_building_4_tanxiang_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_4_jinan_effect = {
+anbi_harem_act_building_4_jinan_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	4774 = {
 		if = {
 			limit = { has_great_project = { type = port_of_two_spirits  tier = 0 } }
@@ -1835,11 +1833,11 @@ anbi_daxugo_harem_menu_action_building_4_jinan_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_4_rahen_effect = {
+anbi_harem_act_building_4_rahen_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	4500 = {
 		set_province_flag = anbi_daxugo_sarisung_city_can_build
 		if = {
@@ -1856,21 +1854,21 @@ anbi_daxugo_harem_menu_action_building_4_rahen_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_4_harimari_effect = {
+anbi_harem_act_building_4_harimari_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	add_country_modifier = {
 		name = anbi_daxugo_harem_building_harimari_4_ctry
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_4_khet_effect = {
+anbi_harem_act_building_4_khet_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	463 = {
 		set_province_flag = anbi_daxugo_koroshesh_library_can_build
 		if = {
@@ -1887,11 +1885,11 @@ anbi_daxugo_harem_menu_action_building_4_khet_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_4_burwar_effect = {
+anbi_harem_act_building_4_burwar_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	655 = {
 		set_province_flag = anbi_daxugo_mount_lazzaward_can_build
 		if = {
@@ -1908,11 +1906,11 @@ anbi_daxugo_harem_menu_action_building_4_burwar_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_5_yanshen_effect = {
+anbi_harem_act_building_5_yanshen_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4859 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_yanshen_5_prov
@@ -1932,11 +1930,11 @@ anbi_daxugo_harem_menu_action_building_5_yanshen_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_5_kai_effect = {
+anbi_harem_act_building_5_kai_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	5424 = {
 		set_province_flag = anbi_daxugo_xindikai_sanctum_can_build
 		if = {
@@ -1949,11 +1947,11 @@ anbi_daxugo_harem_menu_action_building_5_kai_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_5_tanxiang_effect = {
+anbi_harem_act_building_5_tanxiang_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	4576 = {
 		add_permanent_province_modifier = {
 			name = anbi_daxugo_harem_building_tanxiang_5_prov
@@ -1965,21 +1963,21 @@ anbi_daxugo_harem_menu_action_building_5_tanxiang_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_5_jinan_effect = {
+anbi_harem_act_building_5_jinan_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	add_country_modifier = {
 		name = anbi_daxugo_harem_building_jinan_5_ctry
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_5_rahen_effect = {
+anbi_harem_act_building_5_rahen_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4435 = {
 		set_province_flag = anbi_daxugo_hall_of_endless_debate_can_build
 		if = {
@@ -1996,11 +1994,11 @@ anbi_daxugo_harem_menu_action_building_5_rahen_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_5_harimari_effect = {
+anbi_harem_act_building_5_harimari_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4384 = {
 		set_province_flag = anbi_daxugo_holarohana_can_build
 		if = {
@@ -2017,21 +2015,21 @@ anbi_daxugo_harem_menu_action_building_5_harimari_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_5_khet_effect = {
+anbi_harem_act_building_5_khet_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	add_country_modifier = {
 		name = anbi_daxugo_harem_building_khet_5_ctry
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_5_burwar_effect = {
+anbi_harem_act_building_5_burwar_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_trade_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_trade_add = yes
 	2925 = {
 		set_province_flag = anbi_daxugo_quartz_cothon_can_build
 		if = {
@@ -2048,21 +2046,21 @@ anbi_daxugo_harem_menu_action_building_5_burwar_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_6_yanshen_effect = {
+anbi_harem_act_building_6_yanshen_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_production_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_prod_add = yes
 	add_country_modifier = {
 		name = anbi_daxugo_harem_building_yanshen_6_ctry
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_6_tanxiang_effect = {
+anbi_harem_act_building_6_tanxiang_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4801 = {
 		set_province_flag = anbi_daxugo_tabai_spirit_palace_can_build
 		if = {
@@ -2075,11 +2073,11 @@ anbi_daxugo_harem_menu_action_building_6_tanxiang_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_6_rahen_effect = {
+anbi_harem_act_building_6_rahen_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	4527 = {
 		if = {
 			limit = { has_great_project = { type = oracle_mountain  tier = 0 } }
@@ -2099,11 +2097,11 @@ anbi_daxugo_harem_menu_action_building_6_rahen_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_6_khet_effect = {
+anbi_harem_act_building_6_khet_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	475 = {
 		set_province_flag = anbi_daxugo_elikhet_pyramid_can_build
 		if = {
@@ -2116,11 +2114,11 @@ anbi_daxugo_harem_menu_action_building_6_khet_effect = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_building_6_burwar_effect = {
+anbi_harem_act_building_6_burwar_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	660 = {
 		set_province_flag = anbi_daxugo_queens_throne_can_build
 		if = {
@@ -2137,21 +2135,21 @@ anbi_daxugo_harem_menu_action_building_6_burwar_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_7_yanshen_effect = {
+anbi_harem_act_building_7_yanshen_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	add_country_modifier = {
 		name = anbi_daxugo_harem_building_yanshen_7_ctry
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_7_burwar_effect = {
+anbi_harem_act_building_7_burwar_fx = {
 	add_treasury = -2000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_2000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	609 = {
 		set_province_flag = anbi_daxugo_eka_idulnazzar_can_build
 		if = {
@@ -2168,22 +2166,22 @@ anbi_daxugo_harem_menu_action_building_7_burwar_effect = {
 		duration = -1
 	}
 }
-anbi_daxugo_harem_menu_action_building_8_yanshen_effect = {
+anbi_harem_act_building_8_yanshen_fx = {
 	add_treasury = -1000
 	custom_tooltip = anbi_daxugo_harem_engineering_cost_1000_tt
-	anbi_daxugo_pleasure_add = { VAL = 1000 }
-	anbi_daxugo_harem_engineering_tax_add = yes
+	anbi_harem_pleasure_add = { VAL = 1000 }
+	anbi_harem_eng_tax_add = yes
 	add_country_modifier = {
 		name = anbi_daxugo_harem_menu_beiling_mage
 		duration = -1
 	}
 }
 # → 说明见 skill: eu4-mod-dev/references/comment-archive.md §1.15
-anbi_daxugo_harem_menu_action_special_1 = {
+anbi_harem_act_special_1 = {
 	hidden_effect = { set_country_flag = anbi_daxugo_harem_special_1_done }
 	country_event = { id = anbi_daxugo.2020 }
 }
-anbi_daxugo_harem_menu_action_special_2 = {
+anbi_harem_act_special_2 = {
 	hidden_effect = {
 		set_country_flag = anbi_daxugo_harem_special_2_done
 		country_event = { id = anbi_daxugo.2080 days = 10 }
@@ -2203,10 +2201,12 @@ anbi_daxugo_harem_menu_action_special_2 = {
 		change_culture = daxug
 	}
 }
-anbi_daxugo_harem_menu_action_special_3 = {
+anbi_harem_act_special_3 = {
 	country_event = { id = anbi_daxugo.103 }
+	set_global_flag = blossoming_ended
+	custom_tooltip = anbi_harem_act_special_3_ct
 }
-anbi_daxugo_harem_menu_action_special_4 = {
+anbi_harem_act_special_4 = {
 	if = {
 		limit = { exists = Y64 }
 		Y64 = { override_country_name = anbi_daxugo_pinghoi_province }
@@ -2223,17 +2223,17 @@ anbi_daxugo_harem_menu_action_special_4 = {
 		}
 	}
 }
-anbi_daxugo_harem_menu_action_special_5 = {
+anbi_harem_act_special_5 = {
 	custom_tooltip = anbi_daxugo_placehold
 	country_event = { id = anbi_daxugo.2120 }
 }
-anbi_daxugo_harem_menu_action_special_6 = {
+anbi_harem_act_special_6 = {
 	custom_tooltip = anbi_daxugo_placehold
 	country_event = { id = anbi_daxugo.2140 }
 }
 
 # → 说明见 skill: eu4-mod-dev/references/comment-archive.md §1.16
-anbi_daxugo_harem_menu_automanage_cycle = {
+anbi_harem_auto_cycle = {
 	clr_country_flag = anbi_daxugo_harem_$palace$_marriage_1_auto_report
 	clr_country_flag = anbi_daxugo_harem_$palace$_marriage_2_auto_report
 	clr_country_flag = anbi_daxugo_harem_$palace$_marriage_3_auto_report
@@ -2255,7 +2255,7 @@ anbi_daxugo_harem_menu_automanage_cycle = {
 		clr_country_flag = anbi_daxugo_harem_$palace$_marriage_6_used
 		clr_country_flag = anbi_daxugo_harem_$palace$_marriage_7_used
 		clr_country_flag = anbi_daxugo_harem_$palace$_marriage_8_used
-		anbi_daxugo_harem_menu_action_marriage_1_$palace$_effect = yes
+		anbi_harem_act_marriage_1_$palace$_fx = yes
 		add_country_modifier = {
 			name = anbi_daxugo_harem_$palace$_marriage_1_cooldown
 			duration = 3650
@@ -2268,7 +2268,7 @@ anbi_daxugo_harem_menu_automanage_cycle = {
 			has_country_flag = anbi_daxugo_harem_$palace$_marriage_2_automanaged
 			NOT = { has_country_flag = anbi_daxugo_harem_$palace$_marriage_2_used }
 		}
-		anbi_daxugo_harem_menu_action_marriage_2_$palace$_effect = yes
+		anbi_harem_act_marriage_2_$palace$_fx = yes
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_2_used
 		set_country_flag = anbi_daxugo_harem_$palace$_auto_report
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_2_auto_report
@@ -2277,9 +2277,9 @@ anbi_daxugo_harem_menu_automanage_cycle = {
 		limit = {
 			has_country_flag = anbi_daxugo_harem_$palace$_marriage_3_automanaged
 			NOT = { has_country_flag = anbi_daxugo_harem_$palace$_marriage_3_used }
-			anbi_daxugo_harem_auto_pay_ok_marriage_3_$palace$ = yes
+			anbi_harem_auto_pay_m3_$palace$ = yes
 		}
-		anbi_daxugo_harem_menu_action_marriage_3_$palace$_effect = yes
+		anbi_harem_act_marriage_3_$palace$_fx = yes
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_3_used
 		set_country_flag = anbi_daxugo_harem_$palace$_auto_report
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_3_auto_report
@@ -2289,7 +2289,7 @@ anbi_daxugo_harem_menu_automanage_cycle = {
 			has_country_flag = anbi_daxugo_harem_$palace$_marriage_4_automanaged
 			NOT = { has_country_flag = anbi_daxugo_harem_$palace$_marriage_4_used }
 		}
-		anbi_daxugo_harem_menu_action_marriage_4_$palace$_effect = yes
+		anbi_harem_act_marriage_4_$palace$_fx = yes
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_4_used
 		set_country_flag = anbi_daxugo_harem_$palace$_auto_report
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_4_auto_report
@@ -2299,7 +2299,7 @@ anbi_daxugo_harem_menu_automanage_cycle = {
 			has_country_flag = anbi_daxugo_harem_$palace$_marriage_5_automanaged
 			NOT = { has_country_flag = anbi_daxugo_harem_$palace$_marriage_5_used }
 		}
-		anbi_daxugo_harem_menu_action_marriage_5_$palace$_effect = yes
+		anbi_harem_act_marriage_5_$palace$_fx = yes
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_5_used
 		set_country_flag = anbi_daxugo_harem_$palace$_auto_report
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_5_auto_report
@@ -2309,7 +2309,7 @@ anbi_daxugo_harem_menu_automanage_cycle = {
 			has_country_flag = anbi_daxugo_harem_$palace$_marriage_6_automanaged
 			NOT = { has_country_flag = anbi_daxugo_harem_$palace$_marriage_6_used }
 		}
-		anbi_daxugo_harem_menu_action_marriage_6_$palace$_effect = yes
+		anbi_harem_act_marriage_6_$palace$_fx = yes
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_6_used
 		set_country_flag = anbi_daxugo_harem_$palace$_auto_report
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_6_auto_report
@@ -2319,7 +2319,7 @@ anbi_daxugo_harem_menu_automanage_cycle = {
 			has_country_flag = anbi_daxugo_harem_$palace$_marriage_7_automanaged
 			NOT = { has_country_flag = anbi_daxugo_harem_$palace$_marriage_7_used }
 		}
-		anbi_daxugo_harem_menu_action_marriage_7_$palace$_effect = yes
+		anbi_harem_act_marriage_7_$palace$_fx = yes
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_7_used
 		set_country_flag = anbi_daxugo_harem_$palace$_auto_report
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_7_auto_report
@@ -2328,124 +2328,18 @@ anbi_daxugo_harem_menu_automanage_cycle = {
 		limit = {
 			has_country_flag = anbi_daxugo_harem_$palace$_marriage_8_automanaged
 			NOT = { has_country_flag = anbi_daxugo_harem_$palace$_marriage_8_used }
-			anbi_daxugo_harem_auto_pay_ok_marriage_8_$palace$ = yes
+			anbi_harem_auto_pay_m8_$palace$ = yes
 		}
-		anbi_daxugo_harem_menu_action_marriage_8_$palace$_effect = yes
+		anbi_harem_act_marriage_8_$palace$_fx = yes
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_8_used
 		set_country_flag = anbi_daxugo_harem_$palace$_auto_report
 		set_country_flag = anbi_daxugo_harem_$palace$_marriage_8_auto_report
 	}
 }
 
-
-# → 说明见 skill: eu4-mod-dev/references/comment-archive.md §16
-anbi_daxugo_harem_auto_yanshen_any = {
-	OR = {
-		has_country_flag = anbi_daxugo_harem_yanshen_marriage_1_automanaged
-		has_country_flag = anbi_daxugo_harem_yanshen_marriage_2_automanaged
-		has_country_flag = anbi_daxugo_harem_yanshen_marriage_3_automanaged
-		has_country_flag = anbi_daxugo_harem_yanshen_marriage_4_automanaged
-		has_country_flag = anbi_daxugo_harem_yanshen_marriage_5_automanaged
-		has_country_flag = anbi_daxugo_harem_yanshen_marriage_6_automanaged
-		has_country_flag = anbi_daxugo_harem_yanshen_marriage_7_automanaged
-		has_country_flag = anbi_daxugo_harem_yanshen_marriage_8_automanaged
-	}
-}
-
-anbi_daxugo_harem_auto_kai_any = {
-	OR = {
-		has_country_flag = anbi_daxugo_harem_kai_marriage_1_automanaged
-		has_country_flag = anbi_daxugo_harem_kai_marriage_2_automanaged
-		has_country_flag = anbi_daxugo_harem_kai_marriage_3_automanaged
-		has_country_flag = anbi_daxugo_harem_kai_marriage_4_automanaged
-		has_country_flag = anbi_daxugo_harem_kai_marriage_5_automanaged
-		has_country_flag = anbi_daxugo_harem_kai_marriage_6_automanaged
-		has_country_flag = anbi_daxugo_harem_kai_marriage_7_automanaged
-		has_country_flag = anbi_daxugo_harem_kai_marriage_8_automanaged
-	}
-}
-
-anbi_daxugo_harem_auto_tanxiang_any = {
-	OR = {
-		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_1_automanaged
-		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_2_automanaged
-		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_3_automanaged
-		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_4_automanaged
-		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_5_automanaged
-		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_6_automanaged
-		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_7_automanaged
-		has_country_flag = anbi_daxugo_harem_tanxiang_marriage_8_automanaged
-	}
-}
-
-anbi_daxugo_harem_auto_jinan_any = {
-	OR = {
-		has_country_flag = anbi_daxugo_harem_jinan_marriage_1_automanaged
-		has_country_flag = anbi_daxugo_harem_jinan_marriage_2_automanaged
-		has_country_flag = anbi_daxugo_harem_jinan_marriage_3_automanaged
-		has_country_flag = anbi_daxugo_harem_jinan_marriage_4_automanaged
-		has_country_flag = anbi_daxugo_harem_jinan_marriage_5_automanaged
-		has_country_flag = anbi_daxugo_harem_jinan_marriage_6_automanaged
-		has_country_flag = anbi_daxugo_harem_jinan_marriage_7_automanaged
-		has_country_flag = anbi_daxugo_harem_jinan_marriage_8_automanaged
-	}
-}
-
-anbi_daxugo_harem_auto_rahen_any = {
-	OR = {
-		has_country_flag = anbi_daxugo_harem_rahen_marriage_1_automanaged
-		has_country_flag = anbi_daxugo_harem_rahen_marriage_2_automanaged
-		has_country_flag = anbi_daxugo_harem_rahen_marriage_3_automanaged
-		has_country_flag = anbi_daxugo_harem_rahen_marriage_4_automanaged
-		has_country_flag = anbi_daxugo_harem_rahen_marriage_5_automanaged
-		has_country_flag = anbi_daxugo_harem_rahen_marriage_6_automanaged
-		has_country_flag = anbi_daxugo_harem_rahen_marriage_7_automanaged
-		has_country_flag = anbi_daxugo_harem_rahen_marriage_8_automanaged
-	}
-}
-
-anbi_daxugo_harem_auto_harimari_any = {
-	OR = {
-		has_country_flag = anbi_daxugo_harem_harimari_marriage_1_automanaged
-		has_country_flag = anbi_daxugo_harem_harimari_marriage_2_automanaged
-		has_country_flag = anbi_daxugo_harem_harimari_marriage_3_automanaged
-		has_country_flag = anbi_daxugo_harem_harimari_marriage_4_automanaged
-		has_country_flag = anbi_daxugo_harem_harimari_marriage_5_automanaged
-		has_country_flag = anbi_daxugo_harem_harimari_marriage_6_automanaged
-		has_country_flag = anbi_daxugo_harem_harimari_marriage_7_automanaged
-		has_country_flag = anbi_daxugo_harem_harimari_marriage_8_automanaged
-	}
-}
-
-anbi_daxugo_harem_auto_khet_any = {
-	OR = {
-		has_country_flag = anbi_daxugo_harem_khet_marriage_1_automanaged
-		has_country_flag = anbi_daxugo_harem_khet_marriage_2_automanaged
-		has_country_flag = anbi_daxugo_harem_khet_marriage_3_automanaged
-		has_country_flag = anbi_daxugo_harem_khet_marriage_4_automanaged
-		has_country_flag = anbi_daxugo_harem_khet_marriage_5_automanaged
-		has_country_flag = anbi_daxugo_harem_khet_marriage_6_automanaged
-		has_country_flag = anbi_daxugo_harem_khet_marriage_7_automanaged
-		has_country_flag = anbi_daxugo_harem_khet_marriage_8_automanaged
-	}
-}
-
-anbi_daxugo_harem_auto_burwar_any = {
-	OR = {
-		has_country_flag = anbi_daxugo_harem_burwar_marriage_1_automanaged
-		has_country_flag = anbi_daxugo_harem_burwar_marriage_2_automanaged
-		has_country_flag = anbi_daxugo_harem_burwar_marriage_3_automanaged
-		has_country_flag = anbi_daxugo_harem_burwar_marriage_4_automanaged
-		has_country_flag = anbi_daxugo_harem_burwar_marriage_5_automanaged
-		has_country_flag = anbi_daxugo_harem_burwar_marriage_6_automanaged
-		has_country_flag = anbi_daxugo_harem_burwar_marriage_7_automanaged
-		has_country_flag = anbi_daxugo_harem_burwar_marriage_8_automanaged
-	}
-}
-
 # 统计本轮委托行动的正统度代数净变化（anbi_auto_leg_cost：正=消耗，负=增加）
 # 口径：婚姻 1/2 各 +10（产出），婚姻 3~8 各 -10（消耗）；与钩子内容保持同步
-anbi_daxugo_harem_auto_report_details_yanshen = {
+anbi_harem_auto_rpt_yanshen = {
 	custom_tooltip = anbi_daxugo_harem_auto_report_yanshen_ct
 	if = {
 		limit = { has_country_flag = anbi_daxugo_harem_yanshen_marriage_1_auto_report }
@@ -2523,7 +2417,7 @@ anbi_daxugo_harem_auto_report_details_yanshen = {
 	}
 }
 
-anbi_daxugo_harem_auto_report_details_kai = {
+anbi_harem_auto_rpt_kai = {
 	custom_tooltip = anbi_daxugo_harem_auto_report_kai_ct
 	if = {
 		limit = { has_country_flag = anbi_daxugo_harem_kai_marriage_1_auto_report }
@@ -2619,7 +2513,7 @@ anbi_daxugo_harem_auto_report_details_kai = {
 	}
 }
 
-anbi_daxugo_harem_auto_report_details_tanxiang = {
+anbi_harem_auto_rpt_tanxiang = {
 	custom_tooltip = anbi_daxugo_harem_auto_report_tanxiang_ct
 	if = {
 		limit = { has_country_flag = anbi_daxugo_harem_tanxiang_marriage_1_auto_report }
@@ -2716,7 +2610,7 @@ anbi_daxugo_harem_auto_report_details_tanxiang = {
 	}
 }
 
-anbi_daxugo_harem_auto_report_details_jinan = {
+anbi_harem_auto_rpt_jinan = {
 	custom_tooltip = anbi_daxugo_harem_auto_report_jinan_ct
 	if = {
 		limit = { has_country_flag = anbi_daxugo_harem_jinan_marriage_1_auto_report }
@@ -2812,7 +2706,7 @@ anbi_daxugo_harem_auto_report_details_jinan = {
 	}
 }
 
-anbi_daxugo_harem_auto_report_details_rahen = {
+anbi_harem_auto_rpt_rahen = {
 	custom_tooltip = anbi_daxugo_harem_auto_report_rahen_ct
 	if = {
 		limit = { has_country_flag = anbi_daxugo_harem_rahen_marriage_1_auto_report }
@@ -2908,7 +2802,7 @@ anbi_daxugo_harem_auto_report_details_rahen = {
 	}
 }
 
-anbi_daxugo_harem_auto_report_details_harimari = {
+anbi_harem_auto_rpt_harimari = {
 	custom_tooltip = anbi_daxugo_harem_auto_report_harimari_ct
 	if = {
 		limit = { has_country_flag = anbi_daxugo_harem_harimari_marriage_1_auto_report }
@@ -2980,7 +2874,7 @@ anbi_daxugo_harem_auto_report_details_harimari = {
 	}
 }
 
-anbi_daxugo_harem_auto_report_details_khet = {
+anbi_harem_auto_rpt_khet = {
 	custom_tooltip = anbi_daxugo_harem_auto_report_khet_ct
 	if = {
 		limit = { has_country_flag = anbi_daxugo_harem_khet_marriage_1_auto_report }
@@ -3076,7 +2970,7 @@ anbi_daxugo_harem_auto_report_details_khet = {
 	}
 }
 
-anbi_daxugo_harem_auto_report_details_burwar = {
+anbi_harem_auto_rpt_burwar = {
 	custom_tooltip = anbi_daxugo_harem_auto_report_burwar_ct
 	if = {
 		limit = { has_country_flag = anbi_daxugo_harem_burwar_marriage_1_auto_report }
@@ -3174,7 +3068,7 @@ anbi_daxugo_harem_auto_report_details_burwar = {
 	}
 }
 
-anbi_daxugo_harem_auto_count_cost = {
+anbi_harem_auto_cost = {
 	set_variable = { which = anbi_auto_leg_cost value = 0 }
 	set_variable = { which = anbi_auto_leg_spend value = 0 }
 	set_variable = { which = anbi_auto_leg_gain value = 0 }
@@ -3486,33 +3380,68 @@ anbi_daxugo_harem_auto_count_cost = {
 
 
 
-# 由礼乐值支付缺口（anbi_auto_gap，正数）；逐点扣，与镜像变量同步
-anbi_daxugo_harem_pleasure_pay_gap = {
-	while = {
-		limit = { NOT = { check_variable = { which = anbi_auto_gap value = 1 } } }
-		anbi_daxugo_pleasure_add = { VAL = -1 }
-		subtract_variable = { which = anbi_auto_gap value = 1 }
+# 由礼乐值全额支付正缺口；余额不足则整笔跳过
+anbi_harem_pleasure_pay_gap = {
+	set_variable = { which = anbi_auto_gap_ok value = 0 }
+	set_variable = { which = anbi_auto_gap_rem value = 0 }
+	set_variable = { which = anbi_auto_gap_paid value = 0 }
+	if = {
+		limit = { check_variable = { which = anbi_auto_gap value = 1 } }
+		set_variable = { which = anbi_auto_gap_rem which = anbi_auto_gap }
+		while = {
+			limit = {
+				check_variable = { which = anbi_auto_gap_rem value = 1 }
+				has_government_power = {
+					mechanic_type = anbi_daxugo_harem_pleasure_mechanic
+					power_type = anbi_daxugo_pleasure
+					value = 1
+				}
+			}
+			anbi_harem_pleasure_add = { VAL = -1 }
+			subtract_variable = { which = anbi_auto_gap_rem value = 1 }
+			change_variable = { which = anbi_auto_gap_paid value = 1 }
+		}
+		if = {
+			limit = { check_variable = { which = anbi_auto_gap_rem value = 1 } }
+			while = {
+				limit = { check_variable = { which = anbi_auto_gap_paid value = 1 } }
+				anbi_harem_pleasure_add = { VAL = 1 }
+				subtract_variable = { which = anbi_auto_gap_paid value = 1 }
+			}
+		}
+		else = {
+			set_variable = { which = anbi_auto_gap value = 0 }
+			set_variable = { which = anbi_auto_gap_ok value = 1 }
+		}
 	}
+	set_variable = { which = anbi_auto_gap_rem value = 0 }
+	set_variable = { which = anbi_auto_gap_paid value = 0 }
 }
 
-# 托管周期正统度结算（口径=只补 50 线以下缺口，2026-12-01 定）
+# 托管周期正统度结算：仅净成本为正且投影低于 50 时，由礼乐值全额支付缺口并补到 50
 # 前置：anbi_auto_proj = 结算前正统度 - 净消耗；恒等式：正统度收支 + 礼乐值缺口 = 净消耗
-anbi_daxugo_harem_auto_settle = {
+anbi_harem_auto_settle = {
 	if = {
 		limit = {
-			NOT = { check_variable = { which = anbi_auto_leg_cost value = 1 } }
-			check_variable = { which = anbi_auto_proj value = 50 }
+			check_variable = { which = anbi_auto_leg_cost value = 1 }
+			NOT = { check_variable = { which = anbi_auto_proj value = 50 } }
 		}
 		set_variable = { which = anbi_auto_gap value = 50 }
 		subtract_variable = { which = anbi_auto_gap which = anbi_auto_proj }
-		anbi_daxugo_harem_pleasure_pay_gap = yes
-		add_legitimacy = 100
-		add_legitimacy = -50
+		anbi_harem_pleasure_pay_gap = yes
+		if = {
+			limit = { check_variable = { which = anbi_auto_gap_ok value = 1 } }
+			while = {
+				limit = { NOT = { legitimacy = 50 } }
+				add_legitimacy = 1
+			}
+		}
 	}
 }
 
 # 周期编排：清报告旗 → 导出正统度 → 统计净变化 → 逐宫执行委托项 → 结算 → 计拍
-anbi_daxugo_harem_auto_cycle_run = {
+anbi_harem_auto_cycle_run = {
+	
 	clr_country_flag = anbi_daxugo_harem_yanshen_auto_report
 	clr_country_flag = anbi_daxugo_harem_kai_auto_report
 	clr_country_flag = anbi_daxugo_harem_tanxiang_auto_report
@@ -3522,18 +3451,18 @@ anbi_daxugo_harem_auto_cycle_run = {
 	clr_country_flag = anbi_daxugo_harem_khet_auto_report
 	clr_country_flag = anbi_daxugo_harem_burwar_auto_report
 	export_to_variable = { which = anbi_auto_leg0 value = trigger_value:legitimacy }
-	if = { limit = { anbi_daxugo_harem_auto_yanshen_any = yes } anbi_daxugo_harem_menu_automanage_cycle = { palace = yanshen } }
-	if = { limit = { anbi_daxugo_harem_auto_kai_any = yes } anbi_daxugo_harem_menu_automanage_cycle = { palace = kai } }
-	if = { limit = { anbi_daxugo_harem_auto_tanxiang_any = yes } anbi_daxugo_harem_menu_automanage_cycle = { palace = tanxiang } }
-	if = { limit = { anbi_daxugo_harem_auto_jinan_any = yes } anbi_daxugo_harem_menu_automanage_cycle = { palace = jinan } }
-	if = { limit = { anbi_daxugo_harem_auto_rahen_any = yes } anbi_daxugo_harem_menu_automanage_cycle = { palace = rahen } }
-	if = { limit = { anbi_daxugo_harem_auto_harimari_any = yes } anbi_daxugo_harem_menu_automanage_cycle = { palace = harimari } }
-	if = { limit = { anbi_daxugo_harem_auto_khet_any = yes } anbi_daxugo_harem_menu_automanage_cycle = { palace = khet } }
-	if = { limit = { anbi_daxugo_harem_auto_burwar_any = yes } anbi_daxugo_harem_menu_automanage_cycle = { palace = burwar } }
-	anbi_daxugo_harem_auto_count_cost = yes
+	if = { limit = { anbi_harem_auto_yanshen_any = yes } anbi_harem_auto_cycle = { palace = yanshen } }
+	if = { limit = { anbi_harem_auto_kai_any = yes } anbi_harem_auto_cycle = { palace = kai } }
+	if = { limit = { anbi_harem_auto_tanxiang_any = yes } anbi_harem_auto_cycle = { palace = tanxiang } }
+	if = { limit = { anbi_harem_auto_jinan_any = yes } anbi_harem_auto_cycle = { palace = jinan } }
+	if = { limit = { anbi_harem_auto_rahen_any = yes } anbi_harem_auto_cycle = { palace = rahen } }
+	if = { limit = { anbi_harem_auto_harimari_any = yes } anbi_harem_auto_cycle = { palace = harimari } }
+	if = { limit = { anbi_harem_auto_khet_any = yes } anbi_harem_auto_cycle = { palace = khet } }
+	if = { limit = { anbi_harem_auto_burwar_any = yes } anbi_harem_auto_cycle = { palace = burwar } }
+	anbi_harem_auto_cost = yes
 	set_variable = { which = anbi_auto_proj which = anbi_auto_leg0 }
 	subtract_variable = { which = anbi_auto_proj which = anbi_auto_leg_cost }
-	anbi_daxugo_harem_auto_settle = yes
+	anbi_harem_auto_settle = yes
 	export_to_variable = { which = anbi_auto_leg_end value = trigger_value:legitimacy }
 	add_country_modifier = {
 		name = anbi_daxugo_harem_autocycle_clock
@@ -3543,7 +3472,7 @@ anbi_daxugo_harem_auto_cycle_run = {
 
 
 #参数：VAL=增减量（1:1，无换算）；上下限由 mechanic 的 min/max 钳制，不另存镜像变量
-anbi_daxugo_pleasure_add = {
+anbi_harem_pleasure_add = {
 	hidden_effect = {
 		add_government_power = {
 			mechanic_type = anbi_daxugo_harem_pleasure_mechanic
@@ -3554,29 +3483,29 @@ anbi_daxugo_pleasure_add = {
 }
 
 # 正统度已满时，把同额增量转成礼乐值（仅大徐后宫政体）
-anbi_daxugo_legitimacy_overflow = {
+anbi_harem_legit_overflow = {
 	if = {
 		limit = {
 			has_reform = anbi_daxugo_pleasure_reform
 			legitimacy = 100
 		}
-		anbi_daxugo_pleasure_add = { VAL = $VAL$ }
+		anbi_harem_pleasure_add = { VAL = $VAL$ }
 	}
 }
 
 # ── 感情线（2026-12-01）────────────────────────────────────────────────
 # 参数 WHICH=1 禾黎 / 2 乌眸。进入后宫殿置灰、托管冻结、立绘换专属。
-anbi_daxugo_romance_start = {
+anbi_harem_romance_start = {
 	custom_tooltip = anbi_daxugo_romance_start_ct
 	if = {
-		limit = { NOT = { anbi_daxugo_romance_busy = yes } }
+		limit = { NOT = { anbi_harem_romance_active = yes } }
 		set_country_flag = anbi_daxugo_romance_on
 		hidden_effect = {
 			set_variable = { which = anbi_daxugo_harem_menu_action_type value = 4 } #感情线锁定：种类切到 special
 			clr_country_flag = anbi_daxugo_romance_trial
 			set_ruler_flag = anbi_daxugo_romance_ruler
 			set_variable = { which = anbi_daxugo_romance value = $WHICH$ }
-			anbi_harem_gal_clear = yes
+			anbi_harem_clear = yes
 			set_country_flag = anbi_harem_gal_romance_on
 			set_variable = { which = anbi_harem_gal_romance_count value = $WHICH$ }
 			add_ruler_modifier = {
@@ -3587,7 +3516,7 @@ anbi_daxugo_romance_start = {
 	}
 }
 
-anbi_daxugo_romance_end = {
+anbi_harem_romance_end = {
 	hidden_effect = {
 		clr_country_flag = anbi_daxugo_romance_on
 		clr_country_flag = anbi_daxugo_romance_trial
@@ -3598,12 +3527,12 @@ anbi_daxugo_romance_end = {
 		clr_country_flag = anbi_harem_gal_romance_on
 		remove_country_modifier = anbi_daxugo_romance_modifier
 	}
-	anbi_daxugo_harem_restore_palette = yes
+	anbi_harem_restore_pal = yes
 }
 
 # 按 anbi_daxugo_harem_menu_selected 还原宫殿立绘（与 8 个 button_<palace> 的 effect 同口径）
-anbi_daxugo_harem_restore_palette = {
-	anbi_harem_gal_clear = yes
+anbi_harem_restore_pal = {
+	anbi_harem_clear = yes
 	if = {
 		limit = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } }
 		set_country_flag = anbi_harem_gal_public_on
@@ -3654,14 +3583,14 @@ anbi_daxugo_harem_restore_palette = {
 # 参数走国家变量：anbi_daxugo_harem_menu_selected（宫殿号 1~8）。
 
 # ── 选中宫殿 ─────────────────────────────────────────────────────────────
-# 只做「按宫殿号还原池旗」；清立绘（anbi_harem_gal_clear）留在按钮侧，
+# 只做「按宫殿号还原池旗」；清立绘（anbi_harem_clear）留在按钮侧，
 # 因为 burwar 原本就没有这一步 —— 差异放在明面上，不在公共效果里猜。
 #   1~5 共用 public 池（只换计数变量）；6 虎人按 active 变量五选一；
 #   7 赫特单池；8 布勒按 pool 变量三选一
 # 宫殿按钮入口：维稳 / 特殊行动不区分宫殿，点宫殿即把行动种类切回后宫（婚姻）
-anbi_daxugo_harem_menu_palace_focus = {
+anbi_harem_palace_focus = {
 	if = {
-		limit = { anbi_daxugo_romance_active = yes }
+		limit = { anbi_harem_romance_active = yes }
 		hidden_effect = {
 			set_variable = { which = anbi_daxugo_harem_menu_action_type value = 4 } #感情线锁定：保持 special
 		}
@@ -3680,7 +3609,7 @@ anbi_daxugo_harem_menu_palace_focus = {
 	}
 }
 
-anbi_daxugo_harem_menu_palace_select = {
+anbi_harem_palace_select = {
 	hidden_effect = {
 		if = {
 			limit = { is_variable_equal = { which = anbi_daxugo_harem_menu_selected value = 1 } }
@@ -3741,24 +3670,26 @@ anbi_daxugo_harem_menu_palace_select = {
 # ── 托管开始 ─────────────────────────────────────────────────────────────
 # 64 个 *_start 按钮共用：挂托管修正 + 首次开启时触发一次结算事件。
 # 调用前按钮先设自己的 *_automanaged 旗（旗名逐按钮不同，留在 gui 侧）。
-anbi_daxugo_harem_menu_gear_start = {
-	4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
-	if = {
-		limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
-		country_event = { id = anbi_daxugo.104 }
+anbi_harem_gear_start = {
+	hidden_effect = {
+		4871 = { add_province_triggered_modifier = anbi_daxugo_harem_automanage_global }
+		if = {
+			limit = { NOT = { has_country_modifier = anbi_daxugo_harem_autocycle_clock } }
+			country_event = { id = anbi_daxugo.104 }
+		}
 	}
 }
 
 # 故土烟化脉冲：explore_the_gaoxiaguo 完成后每 3 年一次，按区域成片转文化（宗教不动）
-anbi_daxugo_yanshen_pulse_effect = {
-	anbi_daxugo_yanshen_pulse_area = yes
+anbi_harem_yanify_pulse = {
+	anbi_harem_yanify_pulse_area = yes
 	random_subject_country = {
 		limit = { is_subject_of_type = anbi_daxugo_fanwang }
-		anbi_daxugo_yanshen_pulse_area = yes
+		anbi_harem_yanify_pulse_area = yes
 	}
 }
 
-anbi_daxugo_yanshen_pulse_area = {
+anbi_harem_yanify_pulse_area = {
 	random_owned_area = {
 		limit = {
 			owned_by = ROOT
@@ -3781,7 +3712,7 @@ anbi_daxugo_yanshen_pulse_area = {
 }
 
 #后宫五类特权：按已完成宫殿计数自动授予（幂等；年度脉冲可补旧档）
-anbi_daxugo_harem_grant_palace_privileges = {
+anbi_harem_grant_privs = {
 	if = {
 		limit = {
 			tag = Y98
@@ -3825,10 +3756,10 @@ anbi_daxugo_harem_grant_palace_privileges = {
 	}
 }
 
-anbi_daxugo_harem_engineering_tax_add = {
+anbi_harem_eng_tax_add = {
 	if = {
 		limit = { check_variable = { which = anbi_daxugo_harem_engineering_tax value = 10 } }
-		anbi_daxugo_pleasure_add = { VAL = 1000 }
+		anbi_harem_pleasure_add = { VAL = 1000 }
 	}
 	else = {
 		custom_tooltip = anbi_daxugo_harem_engineering_shangxu_tt
@@ -3838,10 +3769,10 @@ anbi_daxugo_harem_engineering_tax_add = {
 	}
 }
 
-anbi_daxugo_harem_engineering_production_add = {
+anbi_harem_eng_prod_add = {
 	if = {
 		limit = { check_variable = { which = anbi_daxugo_harem_engineering_production value = 10 } }
-		anbi_daxugo_pleasure_add = { VAL = 1000 }
+		anbi_harem_pleasure_add = { VAL = 1000 }
 	}
 	else = {
 		custom_tooltip = anbi_daxugo_harem_engineering_shangxu_production_tt
@@ -3851,10 +3782,10 @@ anbi_daxugo_harem_engineering_production_add = {
 	}
 }
 
-anbi_daxugo_harem_engineering_trade_add = {
+anbi_harem_eng_trade_add = {
 	if = {
 		limit = { check_variable = { which = anbi_daxugo_harem_engineering_trade value = 10 } }
-		anbi_daxugo_pleasure_add = { VAL = 1000 }
+		anbi_harem_pleasure_add = { VAL = 1000 }
 	}
 	else = {
 		custom_tooltip = anbi_daxugo_harem_engineering_shangxu_trade_tt
@@ -3862,4 +3793,193 @@ anbi_daxugo_harem_engineering_trade_add = {
 			change_variable = { which = anbi_daxugo_harem_engineering_trade value = 1 }
 		}
 	}
+}
+
+anbi_harem_yanify_convert = {
+	if = {
+		limit = {
+			owned_by = ROOT
+			anbi_harem_yanify_can_$conversion$ = yes
+		}
+		if = {
+			limit = { has_harimari_majority_trigger = yes }
+			change_culture = serene_harimari
+		}
+		else_if = {
+			limit = { has_orcish_majority_trigger = yes }
+			change_culture = yan_half_orc
+		}
+		else_if = {
+			limit = { has_half_orcish_majority_trigger = yes }
+			change_culture = yan_half_orc
+		}
+		else_if = {
+			limit = { has_hobgoblin_majority_trigger = yes }
+			change_culture = dragon_command
+		}
+		else = {
+			if = {
+				limit = {
+					OR = {
+						area = jiantsiang_area
+						area = yiguan_area
+						area = jianzhong_area
+						area = beikyuan_area
+						area = linghui_area
+						area = xuanbing_area
+						area = beidugang_area
+					}
+				}
+				change_culture = jiangyang
+			}
+			if = {
+				limit = {
+					superregion = gozengun_superregion
+				}
+				if = {
+					limit = {
+						owner = { has_country_flag = bianfang_shuokyuan_appeared }
+					}
+					change_culture = shuokyuan
+				}
+				else = { change_culture = jiangyang }
+			}
+			if = {
+				limit = {
+					OR = {
+						region = xianjie_region
+						area = khadisrapur_area
+						area = munlanan_area
+						area = kradhungur_area
+						area = tamvihar_area
+						area = khamarutar_area
+						area = ghatasak_area
+						area = khasardul_area
+						area = marudhoj_area
+						area = nadida_area
+						area = pharata_area
+						area = yodhilakra_area
+						area = sir_area
+						area = nakara_area
+						area = tilathi_area
+						area = raghajandi_area
+						area = tughayasa_area
+						area = thadarsaghol_area
+						area = khirnadhiman_area
+						area = sarisung_area
+						area = rangadevi_area
+					}
+				}
+				change_culture = szitu
+			}
+			if = {
+				limit = {
+					OR = {
+						region = thidinkai_region
+						region = bomdan_region
+						area = semphrerong_area
+						area = phangban_area
+						area = li_btei_area
+						area = reanthung_area
+						area = lower_telebei_area
+						area = cmor_krueng_area
+						area = khindi_area
+					}
+				}
+				if = {
+					limit = {
+						owner = { has_country_flag = bianfang_naamzau_appeared }
+					}
+					change_culture = naamzau
+				}
+				else = { change_culture = jiangyang }
+			}
+			if = {
+				limit = {
+					OR = {
+						region = ringlet_isles_region
+						region = lupulan_rainforest_region
+					}
+				}
+				if = {
+					limit = {
+						owner = { has_country_flag = bianfang_pinghoi_appeared }
+					}
+					change_culture = pinghoi
+				}
+				else = { change_culture = naamjyut }
+			}
+			if = {
+				limit = {
+					OR = {
+						area = avhavubhiya_area
+						area = shenral_area
+						area = harimars_cradle_area
+						area = sarkhashabid_area
+						area = ascension_cape_area
+						area = bharagha_area
+						area = tujgal_area
+						area = rhamirta_area
+						area = inner_rahen_area
+						area = satarsaya_area
+						area = middle_dhenbasana_area
+						area = lower_dhenbasana_area
+						area = dhenbasana_estuary_area
+						area = kharunyana_estuary_area
+						region = rakhadesh_region
+						area = west_rajnadhaga_area
+						area = khadirnadi_area
+						area = east_rajnadhaga_area
+						area = tiltaghar_area
+						area = middle_nadimraj_area
+						area = bidhilar_area
+						area = kramitra_area
+						area = ghavaghuundakhan_area
+						area = maharaaja_area
+						area = dhurajaghan_area
+						area = khiraspid_area
+						area = buhaanjirgal_area
+						area = maldeelakhan_area
+						area = banjisbid_area
+						area = banjiraal_area
+					}
+				}
+				if = {
+					limit = {
+						owner = { has_country_flag = bianfang_luoxian_appeared }
+					}
+					change_culture = luoxian
+				}
+				else = { change_culture = jiangyang }
+			}
+		}
+		owner = { set_country_flag = anbi_harem_yanify_done }
+	}
+}
+
+anbi_harem_yanify_marry = {
+	clr_country_flag = anbi_harem_yanify_done
+	if = {
+		limit = {
+			any_owned_province = {
+				anbi_harem_yanify_cand_$palace$ = yes
+			}
+		}
+		random_owned_area = {
+			limit = {
+				anbi_harem_yanify_cand_$palace$ = yes
+			}
+			save_event_target_as = anbi_harem_yanify_target
+		}
+		event_target:anbi_harem_yanify_target = {
+			area = {
+				anbi_harem_yanify_convert = { conversion = $conversion$ }
+			}
+		}
+	}
+	if = {
+		limit = { NOT = { has_country_flag = anbi_harem_yanify_done } }
+		anbi_harem_pleasure_add = { VAL = 1000 }
+	}
+	clr_country_flag = anbi_harem_yanify_done
 }

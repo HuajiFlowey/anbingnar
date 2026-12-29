@@ -225,6 +225,6 @@ Y98_new_ideas = {
 		missionaries = 1
 	}
 	anbi_Y98_terror_birds_under_the_heaven = {
-		trade_goods_size_modifier = 0.1
+		global_trade_goods_size_modifier = 0.1
 	}
 }
